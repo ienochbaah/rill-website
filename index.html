@@ -855,6 +855,21 @@ a.founder:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-r
 @media(max-width:900px){.rill-nav{gap:10px}.rill-nav a{font-size:11px}.rill-header-inner .brand-desc{display:none}.rill-hero-grid{gap:25px}.rill-hero-art{min-height:320px}}
 @media(max-width:700px){.rill-header-inner{height:66px}.rill-nav{display:none}.rill-header-inner .brand-wordmark{width:88px}.rill-header-cta{padding:11px 14px;font-size:12px}.rill-hero-grid{grid-template-columns:1fr;padding-top:65px;padding-bottom:42px;gap:35px}.rill-hero h1{font-size:clamp(3.7rem,16vw,5.5rem)}.rill-hero-art{min-height:265px}.rill-art-ring{width:230px;height:230px}.rill-art-word{font-size:6rem}.rill-art-chip-two{font-size:7px}.rill-hero-bottom{font-size:8px;gap:15px}.rill-section{padding:65px 0}.rill-section-heading,.rill-price-promo,.rill-area-inner,.rill-about-grid{grid-template-columns:1fr;gap:22px}.rill-section-heading{margin-bottom:28px}.rill-service-grid,.rill-process-grid,.rill-two-cards{grid-template-columns:1fr}.rill-service-card{min-height:260px}.rill-process-grid article{padding:20px 0;border-bottom:1px solid #d8ddd5}.rill-band-inner,.rill-commercial-inner{align-items:flex-start;flex-direction:column;gap:28px}.rill-commercial-list{width:100%}.rill-price-promo{gap:35px}.rill-price-visual{min-height:230px}.rill-inner-hero{padding:72px 0 60px}.rill-inner-hero h1{font-size:clamp(3rem,13vw,4.8rem)}.rill-footer-top{grid-template-columns:1fr 1fr;gap:35px 22px}.rill-footer-brand{grid-column:1/-1}.rill-footer-bottom{flex-direction:column;gap:9px;margin-top:35px}.rill-mobile-cta{display:grid;grid-template-columns:1fr 1fr;position:fixed;z-index:80;bottom:0;left:0;right:0;padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:9px;background:rgba(7,11,5,.97);border-top:1px solid rgba(255,255,255,.14)}.rill-mobile-cta a{text-align:center;padding:13px 10px;border-radius:6px;font-size:12px;font-weight:850}.rill-mobile-cta a:first-child{border:1px solid rgba(255,255,255,.3);color:#fff}.rill-mobile-cta a:last-child{background:#3E79B8;color:#fff}body{padding-bottom:68px}}
 
+
+/* RILL booking and price guide refinements */
+.rill-book-layout .rill-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 28px}
+.rill-book-layout .rill-service-card{min-height:0;padding:14px 16px;display:flex;flex-direction:row;align-items:flex-start;gap:11px;cursor:pointer;border-radius:8px}
+.rill-book-layout .rill-service-card input{width:18px;height:18px;flex:0 0 auto;margin:3px 0 0;accent-color:#3E79B8}
+.rill-book-layout .rill-service-card span{display:grid;gap:5px;min-width:0}
+.rill-book-layout .rill-service-card b{font-size:14px;line-height:1.35}
+.rill-book-layout .rill-service-card small{font-size:12px;color:#626960}
+.rill-book-layout .rill-estimate-result{padding:24px;background:#f4f6f2;border:1px solid #dfe3dc;border-radius:12px;margin:24px 0}
+#rill-estimate-lines p{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #dfe3dc;font-size:13px}
+.rill-price-group{margin:34px 0}.rill-price-group h2{font-size:26px;margin-bottom:12px}
+.rill-price-row{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:5px 18px;padding:15px 0;border-bottom:1px solid #dfe3dc}
+.rill-price-row strong{color:#1b5688;text-align:right;font-variant-numeric:tabular-nums}
+.rill-price-row small{grid-column:1/-1;color:#6a716a;font-size:12px}
+@media(max-width:760px){.rill-book-layout .rill-service-grid{grid-template-columns:1fr}.rill-price-row{grid-template-columns:1fr}.rill-price-row strong{text-align:left}}
 </style>
 <script src="assets/rill-config.js"></script><script src="assets/rill-pricing.js"></script><script src="assets/rill-pages.js"></script>
 </head>
