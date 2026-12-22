@@ -137,12 +137,13 @@ el.scrollIntoView({behavior:"smooth",block:"start"});
 }
 function detail(k,v){return '<div class="detail"><span>'+escapeText(k)+'</span><strong>'+escapeText(safe(v))+'</strong></div>'}
 async function saveRecord(id){
-var status=$("status-"+id).value,notes=$("notes-"+id).value,btn=$("save-"+id),msg=$("record-message");btn.disabled=true;btn.textContent="Saving…";clearMessage(msg);
+var status=$("status-"+id).value,notes=$("notes-"+id).value,btn=$("save-"+id),msg=$("record-message"),previous=allRows.find(function(r){return r.id===id});btn.disabled=true;btn.textContent="Saving…";clearMessage(msg);
 var res=await client.from("booking_requests").update({status:status,admin_notes:notes}).eq("id",id).select().single();
 btn.disabled=false;btn.textContent="Save update";
 if(res.error){message(msg,"Update failed: "+res.error.message,true);return}
 var i=allRows.findIndex(function(r){return r.id===id});if(i>=0)allRows[i]=res.data;
-message(msg,"Booking updated successfully.");render();openRecord(id);
+if(previous&&previous.status!==status){try{var session=await client.auth.getSession();var notice=await client.functions.invoke("rill-booking-notify",{body:{action:"status_update",booking_id:id,status:status},headers:session.data.session?{Authorization:"Bearer "+session.data.session.access_token}:{}});if(notice.error)throw notice.error;message(msg,"Booking updated. Customer notification sent.");}catch(e){message(msg,"Booking updated, but customer email notification failed. Check the notification setup before relying on email.",true);}}else{message(msg,"Booking details saved.");}
+render();openRecord(id);
 }
 async function start(){
 if(!window.supabase||!cfg.supabaseUrl||!cfg.supabaseAnonKey){message($("login-message"),"The Supabase connection settings could not be loaded. Please contact the site administrator.",true);return}
