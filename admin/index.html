@@ -143,7 +143,7 @@ var res=await client.from("booking_requests").update({status:status,admin_notes:
 btn.disabled=false;btn.textContent="Save update";
 if(res.error){message(msg,"Update failed: "+res.error.message,true);return}
 var i=allRows.findIndex(function(r){return r.id===id});if(i>=0)allRows[i]=res.data;
-if(previous&&previous.status!==status){try{var session=await client.auth.getSession();var notice=await client.functions.invoke("rill-booking-notify",{body:{action:"status_update",booking_id:id,status:status},headers:session.data.session?{Authorization:"Bearer "+session.data.session.access_token}:{}});if(notice.error)throw notice.error;message(msg,"Booking updated. Customer notification sent.");}catch(e){message(msg,"Booking updated, but customer email notification failed. Check the notification setup before relying on email.",true);}}else{message(msg,"Booking details saved.");}
+if(previous&&previous.status!==status){try{var session=await client.auth.getSession();var notice=await client.functions.invoke("rill-booking-notify",{body:{action:"status_update",booking_id:id,status:status},headers:session.data.session?{Authorization:"Bearer "+session.data.session.access_token}:{}});if(notice.error)throw notice.error;if(notice.data&&Array.isArray(notice.data.sent)&&notice.data.sent.length)message(msg,"Booking updated. Customer email sent.");else message(msg,"Booking updated. No customer email was sent because no email address is on the request.");}catch(e){message(msg,"Booking updated, but customer email notification failed. Check the notification setup before relying on email.",true);}}else{message(msg,"Booking details saved.");}
 render();openRecord(id);
 }
 async function start(){
