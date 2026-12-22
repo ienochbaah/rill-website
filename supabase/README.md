@@ -13,6 +13,15 @@
 ## Service areas
 The `rill_service_areas` table is the intended single source of truth for the service-area directory and travel-fee matrix. The seed contains only the 19 names already present in the earlier site draft. Their broad group labels are for website navigation only; coverage status and travel fees are provisional and must be checked by RILL. Add the remaining verified communities through an admin-only workflow before advertising a 160-area directory. Do not bulk-add guessed communities or publish unapproved travel fees.
 
+## Private route-based travel adjustment
+1. Deploy `supabase/functions/rill-travel-estimate` as a Supabase Edge Function.
+2. Add the exact Kasoa Overhead map-pin coordinates as server-side secrets, never in website JavaScript: `RILL_ORIGIN_LAT` and `RILL_ORIGIN_LNG`.
+3. The website sends customer GPS/map-pin coordinates to the function. The origin stays in Supabase secrets and is never returned to the browser.
+4. The provisional fee formula is one-way road distance: first 5 km free, then GH₵1 per additional kilometre (rounded up), capped at GH₵30 per booking. It is added once to the combined multi-service estimate, not once per service.
+5. The function defaults to the public OSRM demo routing endpoint for development/pilot testing only. Before production, configure `RILL_ROUTE_BASE_URL` to a routing service you are entitled to use with appropriate reliability and usage limits. The demo endpoint has no production service guarantee.
+6. The estimate is indicative. RILL confirms the final travel charge and availability before accepting the booking. If routing fails, the form requests manual confirmation rather than inventing a fee.
+7. Requests without a GPS/map pin can still be submitted with a typed address; RILL confirms the travel adjustment manually.
+
 ## Admin access
 1. Create the RILL administrator in Supabase Authentication.
 2. Copy that user's UUID and add it to `public.rill_admins`:
@@ -24,8 +33,8 @@ A successful insert stores a request. It does not automatically send an email, S
 
 ## Current implementation status
 - Customer-first homepage, mobile navigation, booking page, service matching, service catalogue, multi-service estimate, FAQ and service-area directory are included.
-- GPS capture and interactive map pin selection use browser geolocation and OpenStreetMap/Leaflet. GPS is optional; manual address entry remains available.
+- GPS capture and interactive map pin selection use browser geolocation and OpenStreetMap/Leaflet. GPS is optional; manual address entry remains available. Pinned locations can request a private server-side road-distance estimate.
 - Service matching is catalogue-backed keyword/synonym matching. It is not an external generative-AI service and never creates a new service or price.
-- Travel figures and service prices are indicative draft values. Location fees should be verified and moved to the Supabase area matrix before launch.
+- Service prices remain indicative draft values. The location-based travel formula is provisional and requires owner approval and production routing-provider configuration before launch.
 - Online booking is disabled until Supabase credentials are entered in `assets/rill-config.js`.
 - Photo selection is not uploaded or saved in this build; do not promise photo attachments until storage and upload handling are added.
