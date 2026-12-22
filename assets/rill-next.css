@@ -46,3 +46,5 @@
 .rill-footer small{font-size:11px}.rill-footer-bottom{font-size:12px;line-height:1.7}
 .rn-page-hero p,.rn-book-step>p{font-size:16px;line-height:1.7}
 @media(max-width:700px){.rill-header-inner .brand-desc{font-size:8px;max-width:112px;white-space:normal}.rill-header-inner .brand-wordmark{width:86px}.rill-header-inner .brand{min-width:0;gap:9px}.rill-header-inner .rill-nav{right:0;left:0;width:100%}}
+
+/* RILL booking and header refresh — deployment checkpoint */
