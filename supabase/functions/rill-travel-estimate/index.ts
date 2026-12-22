@@ -1,6 +1,7 @@
 // Supabase Edge Function: private route-based RILL travel estimate.
-// Required secrets: RILL_ORIGIN_LAT and RILL_ORIGIN_LNG (Kasoa Overhead pin).
-// Optional secrets: RILL_ROUTE_BASE_URL, RILL_ALLOWED_ORIGIN.
+// Configure either RILL_ORIGIN_LAT + RILL_ORIGIN_LNG, or RILL_ORIGIN_MAPS_URL
+// (the private Kasoa Overhead Google Maps pin link). Optional: RILL_ROUTE_BASE_URL,
+// RILL_ALLOWED_ORIGIN.
 // Never expose the origin coordinates to the customer-facing website.
 Deno.serve(async (req: Request) => {
   const allowedOrigin = Deno.env.get("RILL_ALLOWED_ORIGIN")?.trim();
@@ -18,16 +19,14 @@ Deno.serve(async (req: Request) => {
   if (!originAllowed) return json({ ok: false, error: "Origin not allowed" }, 403, corsHeaders);
   if (req.method !== "POST") return json({ ok: false, error: "Method not allowed" }, 405, corsHeaders);
 
-  const rawLat = Deno.env.get("RILL_ORIGIN_LAT");
-  const rawLng = Deno.env.get("RILL_ORIGIN_LNG");
-  if (!rawLat?.trim() || !rawLng?.trim()) {
-    return json({ ok: false, error: "Travel estimate is not configured" }, 503, corsHeaders);
+  let origin: { lat: number; lng: number };
+  try {
+    origin = await getPrivateOrigin();
+  } catch {
+    return json({ ok: false, error: "Private route origin is not configured or could not be resolved" }, 503, corsHeaders);
   }
-  const originLat = Number(rawLat);
-  const originLng = Number(rawLng);
-  if (!validCoordinate(originLat, originLng) || originLat < 4 || originLat > 12 || originLng < -4 || originLng > 2) {
-    return json({ ok: false, error: "Private route origin is incorrectly configured" }, 503, corsHeaders);
-  }
+  const originLat = origin.lat;
+  const originLng = origin.lng;
 
   let body: { latitude?: number; longitude?: number };
   try { body = await req.json(); } catch {
@@ -59,6 +58,45 @@ Deno.serve(async (req: Request) => {
   }
 });
 
+async function getPrivateOrigin(): Promise<{ lat: number; lng: number }> {
+  const rawLat = Deno.env.get("RILL_ORIGIN_LAT")?.trim();
+  const rawLng = Deno.env.get("RILL_ORIGIN_LNG")?.trim();
+  if (rawLat && rawLng) {
+    const lat = Number(rawLat);
+    const lng = Number(rawLng);
+    if (isGhanaCoordinate(lat, lng)) return { lat, lng };
+    throw new Error("Invalid private origin coordinates");
+  }
+  const mapsUrl = Deno.env.get("RILL_ORIGIN_MAPS_URL")?.trim();
+  if (!mapsUrl) throw new Error("No private origin configured");
+  const parsed = new URL(mapsUrl);
+  if (parsed.protocol !== "https:" || !["maps.app.goo.gl", "goo.gl", "www.google.com", "google.com", "maps.google.com"].includes(parsed.hostname)) {
+    throw new Error("Origin link must be a Google Maps HTTPS link");
+  }
+  const response = await fetch(mapsUrl, { redirect: "follow", signal: AbortSignal.timeout(10000) });
+  const finalUrl = response.url || mapsUrl;
+  const candidates = [finalUrl, decodeURIComponent(finalUrl)];
+  const patterns = [
+    /@(-?\\d+(?:\\.\\d+)?),(-?\\d+(?:\\.\\d+)?)/,
+    /!3d(-?\\d+(?:\\.\\d+)?)!4d(-?\\d+(?:\\.\\d+)?)/,
+    /[?&](?:q|query|destination)=(-?\\d+(?:\\.\\d+)?)[,%20]+(-?\\d+(?:\\.\\d+)?)/,
+  ];
+  for (const candidate of candidates) {
+    for (const pattern of patterns) {
+      const match = candidate.match(pattern);
+      if (match) {
+        const lat = Number(match[1]);
+        const lng = Number(match[2]);
+        if (isGhanaCoordinate(lat, lng)) return { lat, lng };
+      }
+    }
+  }
+  throw new Error("Google Maps link did not expose coordinates");
+}
+
+function isGhanaCoordinate(lat: number, lng: number): boolean {
+  return validCoordinate(lat, lng) && lat >= 4 && lat <= 12 && lng >= -4 && lng <= 2;
+}
 function validCoordinate(lat: number, lng: number): boolean {
   return Number.isFinite(lat) && Number.isFinite(lng) &&
     Math.abs(lat) <= 90 && Math.abs(lng) <= 180;
