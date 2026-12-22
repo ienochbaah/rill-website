@@ -1,2 +1,5 @@
 [functions.rill-booking-notify]
 verify_jwt = false
+
+[functions.rill-travel-estimate]
+verify_jwt = false
