@@ -29,7 +29,7 @@ Deno.serve(async (req: Request) => {
   if (body.action === "status_update") {
     const token = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
     if (!token) return reply({ error: "Administrator sign-in required" }, 401);
-    const userClient = createClient(supabaseUrl, Deno.env.get("SUPABASE_ANON_KEY") || serviceKey);
+    const userClient = createClient(supabaseUrl, serviceKey);
     const { data: authData, error: authError } = await userClient.auth.getUser(token);
     if (authError || !authData.user) return reply({ error: "Invalid administrator session" }, 401);
     const { data: membership } = await admin.from("rill_admins").select("user_id").eq("user_id", authData.user.id).maybeSingle();
