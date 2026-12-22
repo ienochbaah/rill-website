@@ -47,6 +47,7 @@ alter table public.booking_requests add constraint booking_requests_request_type
 create table if not exists public.rill_service_areas(
  id uuid primary key default gen_random_uuid(),
  region text not null,
+ area_group text not null default 'Other areas',
  municipality text,
  area_name text not null unique,
  travel_fee numeric(10,2) not null default 0 check(travel_fee>=0),
@@ -56,30 +57,31 @@ create table if not exists public.rill_service_areas(
  updated_at timestamptz not null default now()
 );
 
-insert into public.rill_service_areas(region,municipality,area_name,travel_fee,coverage_status) values
-('Central Region','Awutu Senya East','Kasoa',0,'review_required'),
-('Central Region','Awutu Senya East','Opeikuma',10,'review_required'),
-('Central Region','Awutu Senya East','Ofaakor',10,'review_required'),
-('Central Region','Awutu Senya East','Nyanyano',10,'review_required'),
-('Central Region','Awutu Senya East','Buduburam',10,'review_required'),
-('Greater Accra','Weija-Gbawe','Weija',20,'review_required'),
-('Greater Accra','Ablekuma West','Mallam',25,'review_required'),
-('Greater Accra','Weija-Gbawe','McCarthy Hill',35,'review_required'),
-('Greater Accra','Ablekuma West','Dansoman',30,'review_required'),
-('Greater Accra','Ablekuma North','Odorkor',35,'review_required'),
-('Greater Accra','Ablekuma Central','Kaneshie',35,'review_required'),
-('Greater Accra','Accra Metropolitan','Accra Central',40,'review_required'),
-('Greater Accra','Ga East','Madina',45,'review_required'),
-('Greater Accra','Adentan','Adenta',45,'review_required'),
-('Greater Accra','Ayawaso West','East Legon',45,'review_required'),
-('Greater Accra','Tema Metropolitan','Tema',45,'review_required'),
-('Greater Accra','Tema West','Spintex',45,'review_required'),
-('Greater Accra','Ga North','Achimota',40,'review_required'),
-('Greater Accra','Ablekuma North','Lapaz',40,'review_required')
+insert into public.rill_service_areas(region,area_group,area_name,travel_fee,coverage_status) values
+('Central Region','Kasoa & nearby','Kasoa',0,'review_required'),
+('Central Region','Kasoa & nearby','Opeikuma',10,'review_required'),
+('Central Region','Kasoa & nearby','Ofaakor',10,'review_required'),
+('Central Region','Kasoa & nearby','Nyanyano',10,'review_required'),
+('Central Region','Kasoa & nearby','Buduburam',10,'review_required'),
+('Greater Accra','Accra West & Central','Weija',20,'review_required'),
+('Greater Accra','Accra West & Central','Mallam',25,'review_required'),
+('Greater Accra','Accra West & Central','McCarthy Hill',35,'review_required'),
+('Greater Accra','Accra West & Central','Dansoman',30,'review_required'),
+('Greater Accra','Accra West & Central','Odorkor',35,'review_required'),
+('Greater Accra','Accra West & Central','Kaneshie',35,'review_required'),
+('Greater Accra','Accra West & Central','Accra Central',40,'review_required'),
+('Greater Accra','Greater Accra — other locations','Madina',45,'review_required'),
+('Greater Accra','Greater Accra — other locations','Adenta',45,'review_required'),
+('Greater Accra','Greater Accra — other locations','East Legon',45,'review_required'),
+('Greater Accra','Greater Accra — other locations','Tema',45,'review_required'),
+('Greater Accra','Greater Accra — other locations','Spintex',45,'review_required'),
+('Greater Accra','Greater Accra — other locations','Achimota',40,'review_required'),
+('Greater Accra','Greater Accra — other locations','Lapaz',40,'review_required')
 on conflict(area_name) do nothing;
 
 alter table public.rill_admins enable row level security;
 alter table public.booking_requests enable row level security;
+alter table public.rill_service_areas add column if not exists area_group text not null default 'Other areas';
 alter table public.rill_service_areas enable row level security;
 
 drop policy if exists "admins can read own admin membership" on public.rill_admins;
