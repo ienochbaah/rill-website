@@ -78,6 +78,7 @@ function message(el,text,error){el.textContent=text;el.classList.remove("hidden"
 function clearMessage(el){el.textContent="";el.classList.add("hidden");el.classList.remove("error")}
 function safe(v){return v===null||v===undefined||v===""?"—":String(v)}
 function date(v){if(!v)return "—";var d=new Date(v);return isNaN(d)?"—":d.toLocaleString("en-GH",{dateStyle:"medium",timeStyle:"short"})}
+function bookingRef(r){return "RILL-"+new Date(r.created_at||Date.now()).toISOString().slice(0,10).replace(/-/g,"")+"-"+String(r.id||"").replace(/-/g,"").slice(-6).toUpperCase()}
 function money(v){return v===null||v===undefined?"—":"GH₵"+Number(v).toFixed(2)}
 function escapeText(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function showLogin(){ $("login-panel").classList.remove("hidden");$("app").classList.add("hidden");$("signout").classList.add("hidden");$("signed-email").textContent=""}
@@ -124,7 +125,7 @@ var host=$("request-list"),previous=host.querySelector("#record-detail");if(prev
 var coords=(r.latitude!==null&&r.longitude!==null)?'<a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps?q='+encodeURIComponent(r.latitude+","+r.longitude)+'">Open customer pin in Maps</a>':"No GPS/map pin supplied";
 var services=Array.isArray(r.selected_services)?r.selected_services.map(function(s){return typeof s==="string"?s:(s.label||s.name||s.id||"")}).filter(Boolean).join(", "):"";
 var el=document.createElement("section");el.id="record-detail";el.className="record";
-el.innerHTML='<div class="record-head"><div><div class="eyebrow">Booking detail</div><h2>'+escapeText(r.name)+'</h2><div class="sub">'+escapeText(r.id)+'</div></div><button class="btn" id="close-detail" type="button">Close</button></div>'+
+el.innerHTML='<div class="record-head"><div><div class="eyebrow">Booking detail</div><h2>'+escapeText(r.name)+'</h2><div class="sub">Reference: '+escapeText(bookingRef(r))+'</div></div><button class="btn" id="close-detail" type="button">Close</button></div>'+
 '<div class="detail-grid">'+
 detail("Phone",r.phone)+detail("Email",r.email)+detail("Request type",r.request_type)+detail("Service",r.service)+detail("Selected services",services)+detail("Property type",r.property_type)+detail("Area",r.location)+detail("Address",r.address)+detail("Urgency",r.urgency)+detail("Preferred date",r.preferred_date)+detail("Preferred time",r.preferred_time)+detail("Received",date(r.created_at))+
 detail("Estimate",r.estimate_low!==null||r.estimate_high!==null?money(r.estimate_low)+" – "+money(r.estimate_high):"Not provided")+detail("Travel fee estimate",money(r.location_fee))+detail("Road distance",r.route_distance_km===null?"Not calculated":Number(r.route_distance_km).toFixed(1)+" km")+
