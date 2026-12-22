@@ -27,6 +27,7 @@ create table if not exists public.booking_requests(
  estimate_low numeric(10,2),
  estimate_high numeric(10,2),
  location_fee numeric(10,2) not null default 0,
+ route_distance_km numeric(8,2),
  estimate_label text,
  status text not null default 'new' check(status in('new','reviewing','contacted','scheduled','completed','closed')),
  admin_notes text
@@ -36,6 +37,7 @@ alter table public.booking_requests add column if not exists selected_services j
 alter table public.booking_requests add column if not exists address text;
 alter table public.booking_requests add column if not exists preferred_time text;
 alter table public.booking_requests add column if not exists location_fee numeric(10,2) not null default 0;
+alter table public.booking_requests add column if not exists route_distance_km numeric(8,2);
 alter table public.booking_requests add column if not exists latitude double precision;
 alter table public.booking_requests add column if not exists longitude double precision;
 alter table public.booking_requests add column if not exists location_method text;
@@ -102,7 +104,7 @@ create policy "admins can manage service areas" on public.rill_service_areas for
 revoke all on public.rill_admins from anon,authenticated;
 grant select on public.rill_admins to authenticated;
 revoke all on public.booking_requests from anon,authenticated;
-grant insert(name,phone,email,request_type,service,selected_services,property_type,location,address,latitude,longitude,location_method,urgency,preferred_time,description,preferred_date,estimate_low,estimate_high,location_fee,estimate_label) on public.booking_requests to anon,authenticated;
+grant insert(name,phone,email,request_type,service,selected_services,property_type,location,address,latitude,longitude,location_method,urgency,preferred_time,description,preferred_date,estimate_low,estimate_high,location_fee,route_distance_km,estimate_label) on public.booking_requests to anon,authenticated;
 grant select,update on public.booking_requests to authenticated;
 grant select on public.rill_service_areas to anon,authenticated;
 grant insert,update,delete on public.rill_service_areas to authenticated;
