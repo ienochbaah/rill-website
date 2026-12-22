@@ -53,7 +53,7 @@ Deno.serve(async (req: Request) => {
     // Current operations use public transport, so RILL manually confirms those fares.
     // Enable the future service-van schedule only by setting RILL_TRAVEL_MODE=service_van.
     const travelMode = (Deno.env.get("RILL_TRAVEL_MODE") || "public_transport").trim().toLowerCase();
-    const requiresConfirmation = travelMode !== "service_van" || distanceKm > 50;
+    const requiresConfirmation = travelMode !== "service_van" || metres > 50000;
     const fee = requiresConfirmation ? null : Math.min(150, Math.max(0, Math.ceil((distanceKm - 5) * (150 / 45))));
     return json({ ok: true, distance_km: distanceKm, travel_fee: fee, travel_mode: travelMode, requires_confirmation: requiresConfirmation, currency: "GHS", indicative: true }, 200, corsHeaders);
   } catch {
