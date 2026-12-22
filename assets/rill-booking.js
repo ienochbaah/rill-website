@@ -1,10 +1,11 @@
 (function(){
 "use strict";
 function init(){
- var form=document.getElementById("rill-booking-form");
- if(!form||form.dataset.rillSupabaseBound==="1")return;
- form.dataset.rillSupabaseBound="1";
- form.addEventListener("submit",async function(e){
+ if(document.documentElement.dataset.rillBookingBound==="1")return;
+ document.documentElement.dataset.rillBookingBound="1";
+ document.addEventListener("submit",async function(e){
+  var form=e.target;
+  if(!form||form.id!=="rill-booking-form")return;
   var cfg=window.RILL_CFG||{};
   if(!cfg.supabaseUrl||!cfg.supabaseAnonKey)return; /* keep the existing WhatsApp fallback until configured */
   e.preventDefault();e.stopImmediatePropagation();
