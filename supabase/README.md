@@ -11,7 +11,7 @@
 6. Submit a test booking and confirm a row appears in `public.booking_requests`.
 
 ## Service areas
-The `rill_service_areas` table is the intended single source of truth for the service-area directory and travel-fee matrix. The seed contains only the 19 names already present in the earlier site draft. Their municipality assignments, coverage status and travel fees are provisional and must be checked by RILL. Add the remaining verified communities through an admin-only workflow before advertising a 160-area directory. Do not bulk-add guessed communities or publish unapproved travel fees.
+The `rill_service_areas` table is the intended single source of truth for the service-area directory and travel-fee matrix. The seed contains only the 19 names already present in the earlier site draft. Their broad group labels are for website navigation only; coverage status and travel fees are provisional and must be checked by RILL. Add the remaining verified communities through an admin-only workflow before advertising a 160-area directory. Do not bulk-add guessed communities or publish unapproved travel fees.
 
 ## Admin access
 1. Create the RILL administrator in Supabase Authentication.
