@@ -12,6 +12,9 @@ window.RILL_PRICING={draft:true,currency:"GHS",rates:[
 {id:"difficult-blockage",label:"Difficult or recurring blockage",low:400,high:800,group:"Drainage",note:"May require specialist equipment or further investigation.",publicNote:"Specialist equipment or investigation may be required."},
 {id:"cctv",label:"CCTV drain inspection",low:250,high:400,group:"Inspection",note:"Inspection scope and access affect cost.",publicNote:"Scope and access affect cost."},
 {id:"cctv-report",label:"CCTV inspection with recorded report",low:400,high:700,group:"Inspection",note:"Includes inspection and recorded findings; confirm report scope.",publicNote:"Report scope to be agreed before work."},
+{id:"polytank",label:"Polytank connection",low:300,high:600,group:"Installations",note:"Tank location, pipework and fittings affect cost.",publicNote:"Tank location and fittings affect cost."},
+{id:"toilet-flush",label:"Toilet flush repair",low:150,high:250,group:"Repairs",note:"Replacement parts are additional.",publicNote:"Replacement parts are additional."},
+{id:"inspection-clean",label:"Drain inspection and cleaning",low:450,high:900,group:"Drainage",note:"Scope and severity affect cost.",publicNote:"Scope and severity affect cost."},
 {id:"maintenance",label:"Maintenance visit",low:250,high:900,group:"Maintenance",note:"Depends on property size, number of systems and visit scope.",publicNote:"Depends on property size and scope."},
 {id:"installation-quote",label:"New installation / first fix / second fix / renovation",low:null,high:null,group:"Projects",note:"Requires a scoped quotation."},
 {id:"other",label:"Other plumbing work",low:null,high:null,group:"Other",note:"Requires review and a quotation."}
