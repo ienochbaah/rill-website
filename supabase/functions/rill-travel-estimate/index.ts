@@ -50,9 +50,11 @@ Deno.serve(async (req: Request) => {
     }
 
     const distanceKm = Math.round((metres / 1000) * 10) / 10;
-    // Provisional one-way fee: first 5 km free, then GH₵1/km rounded up, capped at GH₵30.
-    const fee = Math.min(30, Math.max(0, Math.ceil(distanceKm - 5)));
-    return json({ ok: true, distance_km: distanceKm, travel_fee: fee, currency: "GHS", indicative: true }, 200, corsHeaders);
+    // Proposed service-van schedule: first 5 km free; scale progressively to GH₵150 at 50 km.
+    // Beyond 50 km, return the route distance but require RILL to confirm a custom charge.
+    const requiresConfirmation = distanceKm > 50;
+    const fee = requiresConfirmation ? null : Math.min(150, Math.max(0, Math.ceil((distanceKm - 5) * (150 / 45))));
+    return json({ ok: true, distance_km: distanceKm, travel_fee: fee, requires_confirmation: requiresConfirmation, currency: "GHS", indicative: true }, 200, corsHeaders);
   } catch {
     return json({ ok: false, error: "Could not calculate a driving route" }, 502, corsHeaders);
   }
