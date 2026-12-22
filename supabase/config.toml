@@ -1,0 +1,2 @@
+[functions.rill-booking-notify]
+verify_jwt = false
