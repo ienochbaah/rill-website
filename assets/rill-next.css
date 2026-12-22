@@ -16,3 +16,11 @@
 .rn-menu-toggle{display:none;border:1px solid #ccd4db;background:#fff;width:44px;height:42px;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}.rn-menu-toggle span:not(.sr-only){display:block;width:18px;height:2px;background:#101923}.rn-nav-open{display:flex!important}
 @media(max-width:850px){.rn-heading{display:block}.rn-heading>p{margin-top:16px}.rn-band-inner{grid-template-columns:1fr}.rn-divisions{grid-template-columns:1fr}.rn-divisions>a{border-right:0;border-bottom:1px solid var(--rn-line);margin:0;padding:24px 0}.rn-divisions p{min-height:0}.rn-steps{grid-template-columns:repeat(2,1fr)}.rn-book-grid{grid-template-columns:1fr}.rn-estimate{position:static;order:-1}.rn-care,.rn-locations{grid-template-columns:1fr}.rn-care-mark{min-height:150px}.rn-menu-toggle{display:flex}.rill-header-inner{position:relative}.rill-header-inner .rill-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:18px;box-shadow:0 15px 28px #0002;flex-direction:column;gap:16px;z-index:99}.rill-header-inner .rill-header-cta{margin-left:auto}}
 @media(max-width:600px){.rn-brandline{margin-bottom:44px}.rn-searchbar{display:grid}.rn-searchbar a{min-height:48px;justify-content:center}.rn-steps{grid-template-columns:1fr 1fr}.rn-fields,.rn-service-list{grid-template-columns:1fr}.rn-catalog-head{display:grid}.rn-catalog-head input{max-width:none;width:100%}.rn-smart-input{display:grid}.rn-smart-input button{min-height:45px}.rn-location-actions button{flex:1}.rn-page-hero{padding:42px 0}.rn-estimate{padding:18px}}
+
+/* Header and footer breathing room */
+.site-header .brand-wordmark{width:clamp(138px,15vw,168px);height:auto}
+.site-header .brand-desc{font-size:10px;letter-spacing:.13em;line-height:1.7;font-weight:800}
+.rill-footer{padding-top:76px;padding-bottom:40px}
+.rill-footer-top{padding-bottom:54px;gap:56px}
+.rill-footer-bottom{padding-top:28px;line-height:1.8}
+@media(max-width:850px){.site-header .brand-wordmark{width:138px}.rill-footer{padding-top:58px}.rill-footer-top{padding-bottom:36px;gap:34px}}
