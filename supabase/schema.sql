@@ -57,6 +57,8 @@ create table if not exists public.rill_service_areas(
  updated_at timestamptz not null default now()
 );
 
+alter table public.rill_service_areas add column if not exists area_group text not null default 'Other areas';
+
 insert into public.rill_service_areas(region,area_group,area_name,travel_fee,coverage_status) values
 ('Central Region','Kasoa & nearby','Kasoa',0,'review_required'),
 ('Central Region','Kasoa & nearby','Opeikuma',10,'review_required'),
