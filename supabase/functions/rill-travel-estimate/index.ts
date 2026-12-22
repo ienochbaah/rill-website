@@ -77,9 +77,9 @@ async function getPrivateOrigin(): Promise<{ lat: number; lng: number }> {
   const finalUrl = response.url || mapsUrl;
   const candidates = [finalUrl, decodeURIComponent(finalUrl)];
   const patterns = [
-    /@(-?\\d+(?:\\.\\d+)?),(-?\\d+(?:\\.\\d+)?)/,
-    /!3d(-?\\d+(?:\\.\\d+)?)!4d(-?\\d+(?:\\.\\d+)?)/,
-    /[?&](?:q|query|destination)=(-?\\d+(?:\\.\\d+)?)[,%20]+(-?\\d+(?:\\.\\d+)?)/,
+    /@(-?\d+(?:\\.\d+)?),(-?\d+(?:\\.\d+)?)/,
+    /!3d(-?\d+(?:\\.\d+)?)!4d(-?\d+(?:\\.\d+)?)/,
+    /[?&](?:q|query|destination)=(-?\d+(?:\\.\d+)?)[,%20]+(-?\d+(?:\\.\d+)?)/,
   ];
   for (const candidate of candidates) {
     for (const pattern of patterns) {
