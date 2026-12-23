@@ -60,12 +60,12 @@ function start(){boot();var root=document.getElementById("bundleRoot")||document
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 
 function enterpriseSitewide(){
-var path=(decodeURIComponent((location.hash||"").replace(/^#/,"").split("#")[0]||location.pathname||"")).toLowerCase(),isBook=/(^|\/)book(?:\/|$)/.test(path),isAdmin=/(^|\/)admin(?:\/|$)/.test(path),isEmailPage=/(^|\/)(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care|about|corporate-capabilities|company-profile|safety-quality|service-standard|workmanship-warranty|offers)(?:\/|$)/.test(path);
+var path=(decodeURIComponent((location.hash||"").replace(/^#/,"").split("#")[0]||location.pathname||"")).toLowerCase(),isBook=/(^|\/)book(?:\/|$)/.test(path),isAdmin=/(^|\/)admin(?:\/|$)/.test(path),isEmailPage=/(^|\/)(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care|about|corporate-capabilities|company-profile|safety-quality|service-standard|workmanship-warranty|offers)(?:\/|$)/.test(path),showEmailNote=/(^|\/)(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care)(?:\/|$)/.test(path);
 if(isAdmin)return;
 var root=document.getElementById("bundleRoot")||document.body;
 if(!root||!root.children.length)return;
 var main=root.querySelector("main")||root;
-if(!main.querySelector("#rill-enterprise-note")&&isEmailPage){
+if(!main.querySelector("#rill-enterprise-note")&&showEmailNote){
 var note=document.createElement("div");note.id="rill-enterprise-note";note.className="rn-enterprise-note";note.setAttribute("role","status");
 note.innerHTML="<strong>How to reach RILL</strong><span>Service bookings and quotations belong in Book RILL. Careers, supplier, partnership, procurement and other company enquiries will use our official email channels when they are ready.</span>";
 var first=main.querySelector("h1");if(first&&first.parentNode)first.parentNode.insertBefore(note,first.nextSibling);else main.insertBefore(note,main.firstChild);
