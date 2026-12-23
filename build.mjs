@@ -52,12 +52,11 @@ function canonical(route) {
   return SITE + BASE + route;
 }
 
-function scriptTags(page) {
+function scriptTags() {
   const tags = [];
+  tags.push('<script src="' + BASE + 'assets/rill-config.js" defer></script>');
+  tags.push('<script src="' + BASE + 'assets/rill-pricing.js" defer></script>');
   tags.push('<script src="' + BASE + 'assets/rill360.js" defer></script>');
-  if (page.needsBooking) {
-    tags.push('<script src="' + BASE + 'assets/rill-config.js" defer></script>');
-  }
   tags.push('<script src="' + BASE + 'assets/site.js" defer></script>');
   return tags.join("\n  ");
 }
@@ -69,7 +68,9 @@ await fs.cp(path.join(ROOT, "admin"), path.join(DIST, "admin"), { recursive: tru
 await fs.mkdir(path.join(DIST, "assets"), { recursive: true });
 
 await fs.copyFile(path.join(ROOT, "assets/rill-config.js"), path.join(DIST, "assets/rill-config.js"));
-await fs.copyFile(path.join(SRC, "data/pricing.json"), path.join(DIST, "assets/pricing.json"));
+const pricing = JSON.parse(await fs.readFile(path.join(SRC, "data/pricing.json"), "utf8"));
+await fs.writeFile(path.join(DIST, "assets/pricing.json"), JSON.stringify(pricing, null, 2) + "\\n", "utf8");
+await fs.writeFile(path.join(DIST, "assets/rill-pricing.js"), "window.RILL_PRICING = " + JSON.stringify(pricing) + ";\\n", "utf8");
 await fs.copyFile(path.join(SRC, "data/services.json"), path.join(DIST, "assets/services.json"));
 
 const footer = (await fs.readFile(path.join(SRC, "footer.html"), "utf8")).replaceAll("{{BASE}}", BASE);
@@ -93,7 +94,7 @@ for (const page of pages) {
     .replaceAll("{{BASE}}", BASE)
     .replaceAll("{{CONTENT}}", body)
     .replaceAll("{{FOOTER}}", footer)
-    .replaceAll("{{SCRIPTS}}", scriptTags(page));
+    .replaceAll("{{SCRIPTS}}", scriptTags());
 
   const outputPath = path.join(DIST, output);
   await fs.mkdir(path.dirname(outputPath), { recursive: true });
