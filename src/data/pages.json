@@ -338,8 +338,8 @@
   {
     "route": "services/plumbing/plumbing-maintenance/",
     "source": "services/plumbing/plumbing-maintenance/index.html",
-    "title": "Plumbing Maintenance | RILL",
-    "description": "Planned checks that find small problems before they become expensive ones — particularly useful for rented and managed property.",
+    "title": "RILL360 Plumbing Maintenance | Estates & Commercial Buildings",
+    "description": "Scheduled plumbing maintenance for estates, apartment blocks and commercial buildings. Homeowners can book one RILL Plumbing Check.",
     "bodyClass": "",
     "needsBooking": false
   },
