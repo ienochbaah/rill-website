@@ -26,8 +26,8 @@ function init(){
    service:selected.join(", "),selected_services:chosen.map(function(x){return {id:x.id,label:x.label,group:x.group,low:x.low,high:x.high};}),
    property_type:val("rill-property")||null,location:areaName||null,address:val("rill-address"),
    preferred_time:val("rill-time"),description:val("rill-description")+"\nTravel zone: "+(zone||"custom_or_unlisted"),
-   preferred_date:val("rill-date")||null,estimate_low:areaKnown?low:null,estimate_high:hasQuote||!areaKnown?null:high,
-   location_fee:areaKnown?travel:0,estimate_label:hasQuote?(known.length&&areaKnown?"Indicative subtotal plus quotation after review; travel allowance included":"Quotation after area confirmation; travel allowance included"):(areaKnown?"Indicative combined service estimate; travel allowance included":"Estimate pending area confirmation")
+   preferred_date:val("rill-date")||null,estimate_low:known.length&&areaKnown?low:null,estimate_high:hasQuote||!known.length||!areaKnown?null:high,
+   location_fee:areaKnown?travel:0,estimate_label:hasQuote?(known.length&&areaKnown?"Indicative subtotal plus quotation after review; travel allowance included":(!known.length&&areaKnown?"Quotation after review; travel allowance included":"Quotation after area confirmation; travel allowance included")):(areaKnown?"Indicative combined service estimate; travel allowance included":"Estimate pending area confirmation")
   };
   if(!form.reportValidity())return;
   button.disabled=true;button.textContent="Sending request…";status.textContent="Submitting your request securely to RILL…";
