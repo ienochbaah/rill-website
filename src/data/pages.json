@@ -618,8 +618,8 @@
   {
     "route": "tools/maintenance-planner/",
     "source": "tools/maintenance-planner/index.html",
-    "title": "Property Maintenance Planner | RILL — free interactive tool",
-    "description": "A free interactive property maintenance planner. Answer a few questions about your property and get a general maintenance starter checklist. Runs in your browser, nothing stored.",
+    "title": "RILL360 Property Planner | RILL",
+    "description": "The free property maintenance planner is part of the central RILL360 guide.",
     "bodyClass": "",
     "needsBooking": false
   },
