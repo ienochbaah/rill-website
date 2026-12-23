@@ -86,7 +86,7 @@ window.RILL360_BOOT=function(){
   amount.textContent=result.ok?money(result.price)+(t==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Price to be confirmed";
   amount.classList.toggle("no-price",result.custom||!result.ok);
   copy.innerHTML=result.html||("<p>"+(result.note||"Choose your property details and area.")+"</p>");
-  disclaimer.textContent=result.note||"Travel allowance included. Materials and major works are quoted and approved separately.";
+  disclaimer.textContent=(result.note?result.note+" ":"")+"Indicative service price; the final confirmed price includes one flat travel allowance for covered areas. Materials and major works are quoted and approved separately.";
   var travel=root.querySelector(".travel");if(travel)travel.textContent=z==="covered"?"One flat travel allowance is included in the final confirmed price.":"Coverage and the flat travel allowance are confirmed before the final price.";
  }
  function summary(){
@@ -100,7 +100,7 @@ window.RILL360_BOOT=function(){
  function customerSummary(){
   var d=latest&&latest.result||{},areaName=area.value==="__notlisted"?"Not listed":area.value;
   var estimate=d.ok?money(d.price)+(latest.type==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation after RILL review";
-  return ["RILL360 enquiry","Property type: "+(latest.type==="estate"?"Estate or apartment block":latest.type==="commercial"?"Commercial building / business":"Homeowner / landlord"),"Area: "+areaName,"Recommended: "+(d.plan||"To be confirmed"),"Estimate: "+estimate,"Travel allowance included.","Name: "+document.getElementById("r360-name").value.trim(),"Phone / WhatsApp: "+document.getElementById("r360-phone").value.trim(),"Property: "+document.getElementById("r360-property-name").value.trim(),"Preferred date / walkthrough: "+document.getElementById("r360-date").value.trim(),"Access notes: "+document.getElementById("r360-access").value.trim(),"Current issues: "+Array.from(root.querySelectorAll("#r360-issues input:checked")).map(function(x){return x.value}).join(", ")].join("\n");
+  return ["RILL360 enquiry","Property type: "+(latest.type==="estate"?"Estate or apartment block":latest.type==="commercial"?"Commercial building / business":"Homeowner / landlord"),"Area: "+areaName,"Recommended: "+(d.plan||"To be confirmed"),"Indicative service subtotal: "+estimate,"Travel allowance included.","Name: "+document.getElementById("r360-name").value.trim(),"Phone / WhatsApp: "+document.getElementById("r360-phone").value.trim(),"Property: "+document.getElementById("r360-property-name").value.trim(),"Preferred date / walkthrough: "+document.getElementById("r360-date").value.trim(),"Access notes: "+document.getElementById("r360-access").value.trim(),"Current issues: "+Array.from(root.querySelectorAll("#r360-issues input:checked")).map(function(x){return x.value}).join(", ")].join("\n");
  }
  type.addEventListener("change",renderFields);area.addEventListener("change",update);if(areaSearch){areaSearch.addEventListener("input",function(){var q=areaSearch.value.trim().toLowerCase();Array.from(area.options).forEach(function(o){o.hidden=!!q&&o.value!==""&&o.value!=="__notlisted"&&o.textContent.toLowerCase().indexOf(q)<0;});});}
  send.addEventListener("click",async function(){
@@ -120,7 +120,7 @@ window.RILL360_BOOT=function(){
    var response=await fetch(base+"/rest/v1/booking_requests",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfgClient.supabaseAnonKey,"Prefer":"return=minimal"},body:JSON.stringify(payload)});
    if(!response.ok)throw new Error("Request could not be saved ("+response.status+").");
    var customerEstimate=d.ok?money(d.price)+(customerType==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation after RILL review";
-   status.textContent="Request received by RILL. Estimate: "+customerEstimate+". The final confirmed price will include one flat travel allowance for covered areas. This is not an appointment confirmation; RILL will review the details and contact you to confirm the next step.";
+   status.textContent="Request received by RILL. Indicative service subtotal: "+customerEstimate+". The final confirmed price will include one flat travel allowance for covered areas. This is not an appointment confirmation; RILL will review the details and contact you to confirm the next step.";
    send.textContent="Request received ✓";
   }catch(err){
    status.textContent="We could not save the online RILL360 request. It has not been sent. Please try again later or use Call RILL.";
