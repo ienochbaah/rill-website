@@ -28,7 +28,7 @@ var aliases={
 "renovation":["plumbing renovation","renovation plumbing"],"elec-fault":["electrical fault","power keeps tripping","no power in room","socket not working","switch not working"],"socket-install":["install socket","new socket","add power outlet","wall socket"],"switch-install":["install switch","light switch","new switch"],"lighting-install":["install light","light fitting","ceiling light","outdoor lighting"],"fan-install":["install ceiling fan","fan installation"],"wiring":["rewire house","new wiring","electrical wiring","house wiring"],"db-inspection":["breaker box","distribution board","circuit breaker","electrical panel"],"electrical-maintenance":["electrical maintenance","electrical inspection"],"electrical-project":["new electrical installation","electrical project","first fix electrical","second fix electrical"],"ac-repair":["ac not cooling","air conditioner not cold","ac repair","ac blowing warm air"],"ac-install":["install air conditioner","new ac","split unit installation","ac installation"],"ac-service":["ac servicing","clean air conditioner","aircon service","ac maintenance"],"ac-replace":["replace air conditioner","change ac","new split unit"],"refrigeration":["fridge not cooling","freezer not freezing","refrigerator repair","cold room issue"],"cooling-maintenance":["cooling maintenance","commercial ac maintenance","refrigeration maintenance"],"cooling-project":["commercial cooling","cooling project","multiple air conditioners"]
 };
 function money(n){return "GH₵"+Math.round(n).toLocaleString("en-GH");}
-function boot(){header();if(document.getElementById("rill-smart-search"))booking();if(document.getElementById("rn-faq-search"))faq();if(document.getElementById("rn-area-search"))areas();var hs=document.getElementById("rn-home-search");if(hs&&!hs.dataset.ready){hs.dataset.ready="1";document.getElementById("rn-home-search-go").addEventListener("click",function(){sessionStorage.setItem("rill-service-query",hs.value);});}}
+function boot(){header();enterpriseSitewide();if(document.getElementById("rill-smart-search"))booking();if(document.getElementById("rn-faq-search"))faq();if(document.getElementById("rn-area-search"))areas();var hs=document.getElementById("rn-home-search");if(hs&&!hs.dataset.ready){hs.dataset.ready="1";document.getElementById("rn-home-search-go").addEventListener("click",function(){sessionStorage.setItem("rill-service-query",hs.value);});}}
 function header(){var h=document.querySelector(".rill-header-inner"),nav=h&&h.querySelector(".rill-nav");if(!h||!nav)return;nav.id="rn-main-nav";var cta=h.querySelector(".rill-header-cta,.rill-header-book,.header-btn");if(cta)cta.remove();var brand=h.querySelector(".brand");if(brand&&!brand.querySelector(".brand-desc")){var d=document.createElement("span");d.className="brand-desc";d.textContent="PLUMBING · ELECTRICAL · COOLING";brand.append(d);}[["areas/index.html","Service areas"],["faqs/index.html","FAQs"]].forEach(function(item){if(!Array.prototype.some.call(nav.querySelectorAll("a"),function(a){return a.textContent.trim()===item[1];})){var a=document.createElement("a");a.href=item[0];a.textContent=item[1];nav.append(a);}});var b=h.querySelector(".rn-menu-toggle");if(!b){b=document.createElement("button");b.type="button";b.className="rn-menu-toggle";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","rn-main-nav");b.setAttribute("aria-label","Toggle navigation");b.innerHTML="<span></span><span></span><span></span>";h.insertBefore(b,nav);}b.onclick=function(){var o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(o));nav.classList.toggle("rn-nav-open",o);};document.querySelectorAll(".rn-brandline").forEach(function(x){x.remove();});}
 function booking(){
 var list=document.getElementById("rill-service-list");if(!list||list.dataset.ready)return;list.dataset.ready="1";
@@ -58,4 +58,46 @@ function faq(){var i=document.getElementById("rn-faq-search");if(i.dataset.ready
 function areas(){var i=document.getElementById("rn-area-search");if(i.dataset.ready)return;i.dataset.ready="1";i.addEventListener("input",function(){var q=i.value.toLowerCase();document.querySelectorAll(".rn-area-group").forEach(function(g){var n=0;g.querySelectorAll("span").forEach(function(s){var yes=s.textContent.toLowerCase().indexOf(q)>-1;s.hidden=!yes;if(yes)n++;});g.hidden=!!q&&!n;});});document.querySelectorAll(".rn-area-group>button").forEach(function(b){b.addEventListener("click",function(){var p=b.nextElementSibling,open=p.hidden;p.hidden=!open;b.setAttribute("aria-expanded",String(open));});});var cfg=window.RILL_CFG||{};if(cfg.supabaseUrl&&cfg.supabaseAnonKey){fetch(cfg.supabaseUrl.replace(/\/+$/,"")+"/rest/v1/rill_service_areas?select=region,area_group,area_name,coverage_status&is_active=eq.true&order=region,area_group,area_name",{headers:{apikey:cfg.supabaseAnonKey,Authorization:"Bearer "+cfg.supabaseAnonKey}}).then(function(r){if(!r.ok)throw new Error();return r.json();}).then(function(rows){if(!rows.length)return;var root=document.getElementById("rn-area-directory");root.innerHTML="";var groups={};rows.forEach(function(x){var k=[x.region,x.area_group||"Other areas"].join(" — ");(groups[k]||(groups[k]=[])).push(x);});Object.keys(groups).forEach(function(k){var section=document.createElement("div");section.className="rn-area-group";var b=document.createElement("button");b.type="button";b.setAttribute("aria-expanded","true");b.textContent=k;var list=document.createElement("div");list.className="rn-area-items";groups[k].forEach(function(x){var s=document.createElement("span");s.textContent=x.area_name;list.append(s);});b.addEventListener("click",function(){list.hidden=!list.hidden;b.setAttribute("aria-expanded",String(!list.hidden));});section.append(b,list);root.append(section);});i.dispatchEvent(new Event("input"));}).catch(function(){});}}
 function start(){boot();var root=document.getElementById("bundleRoot")||document.body;new MutationObserver(function(){boot();}).observe(root,{childList:true,subtree:true});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
+
+function enterpriseSitewide(){
+var path=(location.pathname||"").toLowerCase(),isBook=/\/book(?:\/|$)/.test(path),isAdmin=/\/admin(?:\/|$)/.test(path);
+if(isAdmin)return;
+var root=document.getElementById("bundleRoot")||document.body;
+if(!root||!root.children.length)return;
+var main=root.querySelector("main")||root;
+if(!main.querySelector("#rill-enterprise-note")&&!isBook){
+var note=document.createElement("div");note.id="rill-enterprise-note";note.className="rn-enterprise-note";note.setAttribute("role","status");
+note.innerHTML="<strong>How to reach RILL</strong><span>Service bookings and quotations belong in Book RILL. Careers, supplier, partnership, procurement and other company enquiries will use our official email channels when they are ready.</span>";
+var first=main.querySelector("h1");if(first&&first.parentNode)first.parentNode.insertBefore(note,first.nextSibling);else main.insertBefore(note,main.firstChild);
+}
+if(!isBook){
+root.querySelectorAll('a[href*="wa.me/"],a[href*="api.whatsapp.com"],a[href*="whatsapp.com"]').forEach(function(a){
+if(a.dataset.rillEmailRoute==="1")return;a.dataset.rillEmailRoute="1";
+a.href="#rill-email-coming-soon";a.removeAttribute("target");a.removeAttribute("rel");
+a.textContent=/career|apply|job|apprent|supplier|partner|procure|tender|corporate|media|community|general|enquir/i.test((a.textContent||"")+" "+(a.closest("section")?a.closest("section").textContent.slice(0,250):""))?"Email enquiry channel coming soon":"Use the online service request";
+a.classList.add("rn-email-route");
+});
+root.querySelectorAll("form:not(#rill-booking-form)").forEach(function(f){
+if(f.dataset.rillEmailForm==="1")return;f.dataset.rillEmailForm="1";
+var submit=f.querySelector('button[type="submit"],input[type="submit"],button:not([type])');
+if(submit){submit.disabled=true;submit.setAttribute("aria-disabled","true");submit.title="Official RILL email channels are not configured yet";}
+var msg=document.createElement("p");msg.className="rn-form-coming-soon";msg.textContent="This enquiry form is not accepting submissions yet. RILL’s official email channels are being prepared. Please check back shortly.";
+f.appendChild(msg);
+f.addEventListener("submit",function(e){e.preventDefault();e.stopImmediatePropagation();msg.textContent="This form is not live yet. Your details have not been sent.";},true);
+});
+}
+if(!document.getElementById("rn-site-actions")){
+var bar=document.createElement("div");bar.id="rn-site-actions";bar.className="rn-site-actions";
+bar.innerHTML='<a href="tel:+233531399010" class="rn-call-action">Call RILL</a><a href="'+(isBook?"#rill-booking-form":"book/index.html")+'" class="rn-book-action">'+(isBook?"Send request":"Book RILL")+'</a>';
+document.body.appendChild(bar);
+}
+if(!isBook){
+root.querySelectorAll('a[href*="book/index.html"],a[href^="../book/"],a[href^="../../book/"]').forEach(function(a){
+if(a.dataset.rillPrefill==="1")return;a.dataset.rillPrefill="1";
+a.addEventListener("click",function(){var h=root.querySelector("h1");var title=h?h.textContent.trim():"";if(title&&/plumb|repair|install|drain|tap|pipe|pump|toilet|water/i.test(title)){try{sessionStorage.setItem("rill-service-query",title);}catch(e){}}});
+});
+}
+}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#rill-email-coming-soon"]');if(!a)return;e.preventDefault();var box=document.createElement("div");box.id="rn-email-modal";box.className="rn-email-modal";box.innerHTML='<div class="rn-email-dialog" role="dialog" aria-modal="true" aria-labelledby="rn-email-title"><button type="button" class="rn-email-close" aria-label="Close">×</button><span class="rn-overline">RILL ENQUIRIES</span><h2 id="rn-email-title">Official email channels are being prepared.</h2><p>We are setting up the right contact channels for careers, suppliers, partnerships, procurement and general company enquiries. This enquiry has not been sent.</p><button type="button" class="rn-btn rn-primary rn-email-ok">Close</button></div>';document.body.appendChild(box);box.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){box.remove();});});});
+
 })();
