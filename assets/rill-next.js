@@ -116,7 +116,6 @@ var first=main.querySelector("h1");if(first&&first.parentNode)first.parentNode.i
 }
 document.querySelectorAll(".rill-mobile-cta").forEach(function(x){x.remove();});
 document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.textContent="Call RILL";a.setAttribute("aria-label","Call RILL");});
-document.querySelectorAll('a[href*="divisions/plumbing"]').forEach(function(a){a.textContent="RILL Plumbing";});document.querySelectorAll('a[href*="divisions/electrical"]').forEach(function(a){a.textContent="RILL Electrical";});document.querySelectorAll('a[href*="divisions/cooling"]').forEach(function(a){a.textContent="RILL Cooling";});
 document.querySelectorAll('a[href*="book/index.html"],a[href*="request-a-quote"],a[href*="property-assessment"]').forEach(function(a){a.href="/rill-website/book/index.html";a.textContent="Book RILL";});
 document.querySelectorAll('a[href="#rill-email-coming-soon"]').forEach(function(a){a.href="tel:+233531399010";a.textContent="Call RILL";});
 document.querySelectorAll("a.rill-btn,a.rn-btn,a.btn,a.btn-primary,a.btn-wa").forEach(function(a){
