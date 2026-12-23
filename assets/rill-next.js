@@ -39,7 +39,7 @@ nav.id="rn-main-nav";
 nav.innerHTML=
 '<a class="rn-nav-home" href="'+base+'">Home</a>'+
 '<details class="rn-nav-group"><summary>Our divisions</summary><div class="rn-nav-submenu"><a href="'+base+'divisions/plumbing/index.html">RILL Plumbing <small>Operational</small></a><a href="'+base+'divisions/electrical/index.html">RILL Electrical <small>In development</small></a><a href="'+base+'divisions/cooling/index.html">RILL Cooling <small>In development</small></a></div></details>'+
-'<a href="'+base+'rill-care/index.html">RILL Care</a><a href="'+base+'areas/index.html">Service areas</a>'+
+'<a href="'+base+'rill360/index.html">RILL360</a><a href="'+base+'areas/index.html">Service areas</a>'+
 '<details class="rn-nav-group"><summary>For business</summary><div class="rn-nav-submenu"><a href="'+base+'commercial/index.html">Commercial support</a><a href="'+base+'industries/index.html">Industries</a><a href="'+base+'projects/index.html">Projects</a><a href="'+base+'corporate-capabilities/index.html">Corporate capabilities</a><a href="'+base+'procurement/index.html">Procurement & tenders</a><a href="'+base+'partnerships/index.html">Partners & suppliers</a></div></details>'+
 '<details class="rn-nav-group"><summary>Company</summary><div class="rn-nav-submenu"><a href="'+base+'about/index.html">About RILL</a><a href="'+base+'how-we-work/index.html">How we work</a><a href="'+base+'service-standard/index.html">Service standard</a><a href="'+base+'safety-quality/index.html">Safety & quality</a><a href="'+base+'careers/index.html">Careers</a><a href="'+base+'contact/index.html">Contact</a></div></details>'+
 '<details class="rn-nav-group"><summary>Insights</summary><div class="rn-nav-submenu"><a href="'+base+'learning-centre/index.html">Learning Centre</a><a href="'+base+'faqs/index.html">FAQs</a><a href="'+base+'pricing-guide/index.html">Pricing guide</a></div></details>';
@@ -121,7 +121,7 @@ document.querySelectorAll('a[href="#rill-email-coming-soon"]').forEach(function(
 document.querySelectorAll("a.rill-btn,a.rn-btn,a.btn,a.btn-primary,a.btn-wa").forEach(function(a){
 if(a.closest("#rn-site-actions")||a.id==="rn-care-book"||a.getAttribute("href")==="#rill-care-checker")return;
 if((a.getAttribute("href")||"").indexOf("tel:")===0){a.textContent="Call RILL";return;}
-if((a.getAttribute("href")||"").indexOf("rill-care/index.html")>-1){a.textContent="Book RILL";return;}
+if((a.getAttribute("href")||"").indexOf("rill360/index.html")>-1){a.textContent="Book RILL";return;}
 a.href="/rill-website/book/index.html";a.textContent="Book RILL";
 });
 document.querySelectorAll(".rill-footer-ctas").forEach(function(x){x.innerHTML='<a href="tel:+233531399010">Call RILL</a><a href="/rill-website/book/index.html">Book RILL</a>';});
