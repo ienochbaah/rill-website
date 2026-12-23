@@ -65,7 +65,7 @@ if(isAdmin)return;
 var root=document.getElementById("bundleRoot")||document.body;
 if(!root||!root.children.length)return;
 var main=root.querySelector("main")||root;
-if(!main.querySelector("#rill-enterprise-note")&&!isBook){
+if(!main.querySelector("#rill-enterprise-note")&&isEmailPage){
 var note=document.createElement("div");note.id="rill-enterprise-note";note.className="rn-enterprise-note";note.setAttribute("role","status");
 note.innerHTML="<strong>How to reach RILL</strong><span>Service bookings and quotations belong in Book RILL. Careers, supplier, partnership, procurement and other company enquiries will use our official email channels when they are ready.</span>";
 var first=main.querySelector("h1");if(first&&first.parentNode)first.parentNode.insertBefore(note,first.nextSibling);else main.insertBefore(note,main.firstChild);
@@ -77,7 +77,7 @@ a.href="#rill-email-coming-soon";a.removeAttribute("target");a.removeAttribute("
 a.textContent=/career|apply|job|apprent|supplier|partner|procure|tender|corporate|media|community|general|enquir/i.test((a.textContent||"")+" "+(a.closest("section")?a.closest("section").textContent.slice(0,250):""))?"Email enquiry channel coming soon":"Use the online service request";
 a.classList.add("rn-email-route");
 });
-root.querySelectorAll("form:not(#rill-booking-form)").forEach(function(f){
+if(isEmailPage)root.querySelectorAll("form:not(#rill-booking-form)").forEach(function(f){
 if(f.dataset.rillEmailForm==="1")return;f.dataset.rillEmailForm="1";
 var submit=f.querySelector('button[type="submit"],input[type="submit"],button:not([type])');
 if(submit){submit.disabled=true;submit.setAttribute("aria-disabled","true");submit.title="Official RILL email channels are not configured yet";}
