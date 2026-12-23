@@ -555,23 +555,23 @@
     "route": "industries/real-estate-property-management/",
     "source": "industries/real-estate-property-management/index.html",
     "title": "Real Estate & Property Management | RILL",
-    "description": "Managing agents and portfolio owners who need one reliable contact across many properties, and a record they can hand to an owner or a committee.",
+    "description": "Scheduled plumbing maintenance for property owners, managers and property portfolios.",
     "bodyClass": "",
     "needsBooking": false
   },
   {
     "route": "industries/residential/",
     "source": "industries/residential/index.html",
-    "title": "Residential Properties | RILL",
-    "description": "Homes, apartments and rented accommodation, where a failure is disruptive, often urgent, and usually happens at the worst possible time.",
+    "title": "Residential Properties | RILL Plumbing Check",
+    "description": "A one-off RILL Plumbing Check for homeowners, landlords and diaspora property owners. No subscription.",
     "bodyClass": "",
     "needsBooking": false
   },
   {
     "route": "industries/apartments-estates/",
     "source": "industries/apartments-estates/index.html",
-    "title": "Apartments & Estates | RILL",
-    "description": "Multi-unit buildings where one failure affects several households, and where the person reporting the problem is rarely the person who owns the pipe.",
+    "title": "Apartments & Estates | RILL360",
+    "description": "Recurring maintenance agreements for estates and apartment blocks, with shared-system inspections, minor fixes, photo reports and Priority Response.",
     "bodyClass": "",
     "needsBooking": false
   },
@@ -586,24 +586,24 @@
   {
     "route": "industries/construction-development/",
     "source": "industries/construction-development/index.html",
-    "title": "Construction & Development | RILL",
-    "description": "Developers and contractors needing plumbing installation support on site, coordinated with the other trades and the programme.",
+    "title": "Construction & Development Plumbing | RILL",
+    "description": "Plumbing first fix, second fix, installations, renovations and project work scoped and quoted with approval.",
     "bodyClass": "",
     "needsBooking": false
   },
   {
     "route": "industries/hospitality/",
     "source": "industries/hospitality/index.html",
-    "title": "Hospitality | RILL",
-    "description": "Hotels and guest houses, where water and cooling are part of the guest experience and a failure becomes a review rather than a repair.",
+    "title": "Hospitality Plumbing Maintenance | RILL360",
+    "description": "Planned plumbing checks for restaurants, guest houses, hotels and high-use facilities.",
     "bodyClass": "",
     "needsBooking": false
   },
   {
     "route": "industries/institutions/",
     "source": "industries/institutions/index.html",
-    "title": "Institutions & Organisations | RILL",
-    "description": "Schools, clinics, offices and organisations where procurement has to be documented and work has to be planned around the people using the building.",
+    "title": "Institutional Plumbing Maintenance | RILL360",
+    "description": "Planned plumbing maintenance for schools, clinics, churches, offices and institutional properties.",
     "bodyClass": "",
     "needsBooking": false
   },
