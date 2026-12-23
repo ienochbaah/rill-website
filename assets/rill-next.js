@@ -94,7 +94,7 @@ document.body.appendChild(bar);
 if(!isBook){
 root.querySelectorAll('a[href*="book/index.html"],a[href^="../book/"],a[href^="../../book/"]').forEach(function(a){
 if(a.dataset.rillPrefill==="1")return;a.dataset.rillPrefill="1";
-a.addEventListener("click",function(){var area=a.getAttribute("data-rill-area");if(area){try{sessionStorage.setItem("rill-area-query",area);}catch(e){}}var req=a.getAttribute("data-rill-request-type");if(req){try{sessionStorage.setItem("rill-request-type-query",req);}catch(e){}}var h=root.querySelector("h1");var title=h?h.textContent.trim():"";if(title&&/plumb|repair|install|drain|tap|pipe|pump|toilet|water/i.test(title)){try{sessionStorage.setItem("rill-service-query",title);}catch(e){}}});
+a.addEventListener("click",function(){var area=a.getAttribute("data-rill-area");if(area){try{sessionStorage.setItem("rill-area-query",area);}catch(e){}}var req=a.getAttribute("data-rill-request-type");if(req){try{sessionStorage.setItem("rill-request-type-query",req);}catch(e){}}var h=root.querySelector("h1");var title=h?h.textContent.trim():"";if(!area&&title&&/plumb|repair|install|drain|tap|pipe|pump|toilet|water/i.test(title)){try{sessionStorage.setItem("rill-service-query",title);}catch(e){}}});
 });
 }
 }
