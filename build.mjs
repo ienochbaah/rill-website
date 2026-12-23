@@ -78,7 +78,13 @@ const footer = (await fs.readFile(path.join(SRC, "footer.html"), "utf8")).replac
 const sitemap = [];
 
 for (const page of pages) {
-  const content = await fs.readFile(path.join(SRC, "pages", page.source), "utf8");
+  let content = await fs.readFile(path.join(SRC, "pages", page.source), "utf8");
+  if (page.route.startsWith("areas/") && page.route !== "areas/") {
+    content = content.replace(/travel adjustment/gi, "flat travel allowance");
+    content = content.replaceAll("Request a plumbing visit", "Book RILL").replaceAll("Start a booking", "Book RILL").replaceAll("Get my estimate", "Book RILL");
+    content = content.replace(/This location is listed in RILL’s published service-area directory\.[\s\S]*?RILL confirms availability before accepting a visit\./, "This location has a RILL service-area guide. Each request is checked against the 50 km road-distance coverage limit from Kasoa, the work scope and availability. A listing is not a guarantee of immediate attendance. Areas outside standard coverage require review and a custom quotation before acceptance. One flat travel allowance is included in the final confirmed price for approved covered areas.");
+    content = content.replace(/RILL reviews requests from [^.]+ individually\.[\s\S]*?same-day attendance is guaranteed\./, "Each request is checked against the 50 km road-distance coverage limit from Kasoa, the work scope and availability. Areas outside standard coverage require review and a custom quotation before acceptance. One flat travel allowance is included in the final confirmed price for approved covered areas.");
+  }
   const body = rewriteLinks(content.replaceAll("{{BASE}}", BASE), page.route);
   const output = page.route === ""
     ? "index.html"
