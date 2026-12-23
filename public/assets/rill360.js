@@ -97,13 +97,43 @@ window.RILL360_BOOT=function(){
   return vals.join("\n");
  }
  type.addEventListener("change",renderFields);area.addEventListener("change",update);if(areaSearch){areaSearch.addEventListener("input",function(){var q=areaSearch.value.trim().toLowerCase();Array.from(area.options).forEach(function(o){o.hidden=!!q&&o.value!==""&&o.value!=="__notlisted"&&o.textContent.toLowerCase().indexOf(q)<0;});});}
- send.addEventListener("click",function(){
+
+ function customerSummary(){
+  var d=latest&&latest.result||{},areaName=area.value==="__notlisted"?"Not listed":area.value;
+  var estimate=d.ok?money(d.price)+(latest.type==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation after area confirmation";
+  return ["RILL360 enquiry","Property type: "+(latest.type==="estate"?"Estate or apartment block":latest.type==="commercial"?"Commercial building / business":"Homeowner / landlord"),"Area: "+areaName,"Recommended: "+(d.plan||"To be confirmed"),"Estimate: "+estimate,"Travel allowance included.","Name: "+document.getElementById("r360-name").value.trim(),"Phone / WhatsApp: "+document.getElementById("r360-phone").value.trim(),"Property: "+document.getElementById("r360-property-name").value.trim(),"Preferred date / walkthrough: "+document.getElementById("r360-date").value.trim(),"Access notes: "+document.getElementById("r360-access").value.trim(),"Current issues: "+Array.from(root.querySelectorAll("#r360-issues input:checked")).map(function(x){return x.value}).join(", ")].join("\n");
+ }
+ type.addEventListener("change",renderFields);area.addEventListener("change",update);if(areaSearch){areaSearch.addEventListener("input",function(){var q=areaSearch.value.trim().toLowerCase();Array.from(area.options).forEach(function(o){o.hidden=!!q&&o.value!==""&&o.value!=="__notlisted"&&o.textContent.toLowerCase().indexOf(q)<0;});});}
+ send.addEventListener("click",async function(){
   var name=document.getElementById("r360-name").value.trim(),phone=document.getElementById("r360-phone").value.trim(),consent=document.getElementById("r360-consent").checked;
   if(!name||!phone||!consent||!area.value){status.textContent="Please enter your name, phone number, select an area and agree to be contacted.";return}
   if(!latest||(!latest.result.ok&&!latest.result.custom)){status.textContent="Please complete the property details first.";return}
-  var msg=summary(),customerEstimate=latest.result.ok?money(latest.result.price)+(latest.type==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation / area confirmation";status.textContent="Your estimate: "+customerEstimate+". Travel allowance included. Opening WhatsApp with your request summary; send the message to complete your enquiry.";
-  window.open("https://wa.me/233531399010?text="+encodeURIComponent(msg),"_blank","noopener");
+  var cfgClient=window.RILL_CFG||{},d=latest.result,customerType=latest.type,issues=Array.from(root.querySelectorAll("#r360-issues input:checked")).map(function(x){return x.value});
+  var propertyType=customerType==="estate"?"Estate or apartment block":customerType==="commercial"?(document.getElementById("r360-business").value||"Commercial building"):"Residential property";
+  var selectedService={id:d.plan?d.plan.toLowerCase().replace(/[^a-z0-9]+/g,"-"):"rill360-custom",label:d.plan||"RILL360 custom quotation",group:"RILL360",low:d.ok?d.price:null,high:null,base_price:d.basePrice==null?null:d.basePrice,adders:d.adders==null?null:d.adders,internal_travel:d.internalTravel==null?null:d.internalTravel,visits_per_month:d.visitsPerMonth==null?null:d.visitsPerMonth};
+  var payload={name:name,phone:phone,email:null,request_type:customerType==="homeowner"?"Book a service":"Commercial enquiry",service:selectedService.label,selected_services:[selectedService],property_type:propertyType,location:area.value==="__notlisted"?"Not listed":area.value,address:document.getElementById("r360-property-name").value.trim()||null,preferred_time:null,description:summary(),preferred_date:document.getElementById("r360-date").value.trim()||null,estimate_low:d.ok?d.price:null,estimate_high:null,location_fee:d.internalTravel==null?0:d.internalTravel,route_distance_km:null,estimate_label:d.ok?"Indicative RILL360 estimate; travel allowance included":"Custom quotation after area confirmation; travel allowance included",latitude:null,longitude:null,location_method:"manual",urgency:issues.indexOf("Urgent fault")>=0?"Urgent":"Standard",photo_paths:[],status:"new"};
+  if(!cfgClient.supabaseUrl||!cfgClient.supabaseAnonKey){
+   status.textContent="Online enquiry is not connected. You can send the customer-facing request summary to RILL on WhatsApp.";
+   var fallback=document.createElement("a");fallback.href="https://wa.me/233531399010?text="+encodeURIComponent(customerSummary());fallback.target="_blank";fallback.rel="noopener";fallback.textContent=" Send via WhatsApp";status.appendChild(fallback);return;
+  }
+  send.disabled=true;send.textContent="Sending request…";status.textContent="Submitting your RILL360 enquiry securely…";
+  try{
+   var base=cfgClient.supabaseUrl.replace(/\/+$/,"");
+   var response=await fetch(base+"/rest/v1/booking_requests",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfgClient.supabaseAnonKey,"Authorization":"Bearer "+cfgClient.supabaseAnonKey,"Prefer":"return=representation"},body:JSON.stringify(payload)});
+   if(!response.ok)throw new Error("Request could not be saved ("+response.status+").");
+   var rows=await response.json(),saved=rows&&rows[0];if(!saved||!saved.id)throw new Error("RILL did not return a request reference.");
+   var reference="RILL-"+new Date(saved.created_at||Date.now()).toISOString().slice(0,10).replace(/-/g,"")+"-"+saved.id.replace(/-/g,"").slice(-6).toUpperCase();
+   var notify=await fetch(base+"/functions/v1/rill-booking-notify",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfgClient.supabaseAnonKey,"Authorization":"Bearer "+cfgClient.supabaseAnonKey},body:JSON.stringify({action:"new_booking",booking_id:saved.id})});
+   var customerEstimate=d.ok?money(d.price)+(customerType==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation after area confirmation";
+   status.textContent="Request received. Your RILL reference is "+reference+". Estimate: "+customerEstimate+". Travel allowance included. This is not an appointment confirmation; RILL will review the details and contact you to confirm the next step."+(notify.ok?"":" Your request is saved, but the email alert could not be sent; RILL can still review it in the admin dashboard.");
+   send.textContent="Request received ✓";
+  }catch(err){
+   status.textContent="We could not save the online enquiry. You can send the request to RILL by WhatsApp instead.";
+   send.disabled=false;send.textContent="Try sending again";
+   var fallback2=document.createElement("a");fallback2.href="https://wa.me/233531399010?text="+encodeURIComponent(customerSummary());fallback2.target="_blank";fallback2.rel="noopener";fallback2.textContent=" Send via WhatsApp";status.appendChild(fallback2);
+  }
  });
+
  root.querySelectorAll("#r360-issues input").forEach(function(x){x.addEventListener("change",update)});
  renderFields();
 };
