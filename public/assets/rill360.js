@@ -112,8 +112,7 @@ window.RILL360_BOOT=function(){
   var selectedService={id:d.plan?d.plan.toLowerCase().replace(/[^a-z0-9]+/g,"-"):"rill360-custom",label:d.plan||"RILL360 custom quotation",group:"RILL360",low:d.ok?d.price:null,high:null,base_price:d.basePrice==null?null:d.basePrice,adders:d.adders==null?null:d.adders,internal_travel:d.internalTravel==null?null:d.internalTravel,travel_per_visit:d.travelPerVisit==null?null:d.travelPerVisit,visits_per_month:(customerType==="homeowner"||(customerType==="commercial"&&document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"))?null:(d.visitsPerMonth==null?null:d.visitsPerMonth)};
   var payload={name:name,phone:phone,email:null,request_type:customerType==="homeowner"?"Book a service":"Commercial enquiry",service:selectedService.label,selected_services:[selectedService],property_type:propertyType,location:area.value==="__notlisted"?"Not listed":area.value,address:null,preferred_time:null,description:summary(),preferred_date:document.getElementById("r360-date").value.trim()||null,estimate_low:d.ok?d.price:null,estimate_high:null,location_fee:d.internalTravel==null?0:d.internalTravel,route_distance_km:null,estimate_label:d.ok?"Indicative RILL360 estimate; travel allowance included":"Custom quotation after review; travel allowance included",latitude:null,longitude:null,location_method:"manual",urgency:issues.indexOf("Urgent fault")>=0?"Urgent":"Standard request",photo_paths:[],status:"new"};
   if(!cfgClient.supabaseUrl||!cfgClient.supabaseAnonKey){
-   status.textContent="Online enquiry is not connected. You can send the customer-facing request summary to RILL on WhatsApp.";
-   var fallback=document.createElement("a");fallback.href="https://wa.me/233531399010?text="+encodeURIComponent(customerSummary());fallback.target="_blank";fallback.rel="noopener";fallback.textContent=" Send via WhatsApp";status.appendChild(fallback);return;
+   status.textContent="Online RILL360 requests are temporarily unavailable. Your request has not been sent. Please try again later or use Call RILL.";return;
   }
   send.disabled=true;send.textContent="Sending request…";status.textContent="Submitting your RILL360 enquiry securely…";
   try{
@@ -124,9 +123,8 @@ window.RILL360_BOOT=function(){
    status.textContent="Request received by RILL. Estimate: "+customerEstimate+". The final confirmed price will include one flat travel allowance for covered areas. This is not an appointment confirmation; RILL will review the details and contact you to confirm the next step.";
    send.textContent="Request received ✓";
   }catch(err){
-   status.textContent="We could not save the online enquiry. You can send the request to RILL by WhatsApp instead.";
+   status.textContent="We could not save the online RILL360 request. It has not been sent. Please try again later or use Call RILL.";
    send.disabled=false;send.textContent="Try sending again";
-   var fallback2=document.createElement("a");fallback2.href="https://wa.me/233531399010?text="+encodeURIComponent(customerSummary());fallback2.target="_blank";fallback2.rel="noopener";fallback2.textContent=" Send via WhatsApp";status.appendChild(fallback2);
   }
  });
 
