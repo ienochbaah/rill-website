@@ -49,7 +49,7 @@ function rewriteLinks(markup, route) {
 }
 
 function canonical(route) {
-  if (["property-maintenance/", "rill-care/", "pricing-guide/"].includes(route)) return SITE + BASE + "rill360/";
+  if (["property-maintenance/", "rill-care/", "pricing-guide/", "tools/maintenance-planner/"].includes(route)) return SITE + BASE + "rill360/";
   return SITE + BASE + route;
 }
 
