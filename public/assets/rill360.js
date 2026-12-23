@@ -118,7 +118,7 @@ window.RILL360_BOOT=function(){
   send.disabled=true;send.textContent="Sending request…";status.textContent="Submitting your RILL360 enquiry securely…";
   try{
    var base=cfgClient.supabaseUrl.replace(/\/+$/,"");
-   var response=await fetch(base+"/rest/v1/booking_requests",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfgClient.supabaseAnonKey,"Authorization":"Bearer "+cfgClient.supabaseAnonKey,"Prefer":"return=representation"},body:JSON.stringify(payload)});
+   var response=await fetch(base+"/rest/v1/booking_requests",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfgClient.supabaseAnonKey,"Prefer":"return=representation"},body:JSON.stringify(payload)});
    if(!response.ok)throw new Error("Request could not be saved ("+response.status+").");
    var rows=await response.json(),saved=rows&&rows[0];if(!saved||!saved.id)throw new Error("RILL did not return a request reference.");
    var reference="RILL-"+new Date(saved.created_at||Date.now()).toISOString().slice(0,10).replace(/-/g,"")+"-"+saved.id.replace(/-/g,"").slice(-6).toUpperCase();
