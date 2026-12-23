@@ -1,4 +1,4 @@
-name: Deploy RILL website to GitHub Pages
+name: Deploy RILL static website
 on:
   push:
     branches: [main]
@@ -11,24 +11,38 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build static HTML pages
+        run: npm run build
+      - name: Validate generated routes
+        run: |
+          test -f dist/index.html
+          test -f dist/book/index.html
+          test -f dist/divisions/plumbing/index.html
+          test -f dist/divisions/electrical/index.html
+          test -f dist/divisions/cooling/index.html
+          test -f dist/areas/index.html
+          test -f dist/rill360/index.html
+          test -f dist/404.html
+          grep -q 'RILL' dist/index.html
+          ! grep -q 'bundleRoot' dist/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    needs: build
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Validate site JavaScript
-        run: |
-          node --check assets/rill-next.js
-          node --check assets/rill-next-pages.js
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - name: Deploy
+      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

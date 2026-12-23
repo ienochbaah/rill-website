@@ -1,0 +1,807 @@
+{
+  "draft": false,
+  "currency": "GHS",
+  "rates": [
+    {
+      "id": "assessment",
+      "label": "Property / plumbing assessment",
+      "low": 150,
+      "high": 250,
+      "group": "Assessment",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "tap",
+      "label": "Tap / faucet repair",
+      "low": 150,
+      "high": 250,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "tap-install",
+      "label": "Tap / faucet installation",
+      "low": 150,
+      "high": 250,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "sink",
+      "label": "Sink waste repair / replacement",
+      "low": 150,
+      "high": 300,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "kitchen-sink",
+      "label": "Kitchen sink installation",
+      "low": 250,
+      "high": 450,
+      "group": "Installations",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "basin",
+      "label": "Washbasin installation",
+      "low": 250,
+      "high": 450,
+      "group": "Installations",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "mixer",
+      "label": "Basin mixer installation",
+      "low": 180,
+      "high": 300,
+      "group": "Installations",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "shower",
+      "label": "Shower mixer repair",
+      "low": 180,
+      "high": 350,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "shower-set",
+      "label": "Shower set installation",
+      "low": 200,
+      "high": 350,
+      "group": "Installations",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "hose",
+      "label": "Replace flexible hose",
+      "low": 100,
+      "high": 180,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "minor-leak",
+      "label": "Minor visible pipe leak repair",
+      "low": 180,
+      "high": 300,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pipe-repair",
+      "label": "Damaged pipe section repair",
+      "low": 250,
+      "high": 500,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "burst-pipe",
+      "label": "Burst pipe repair",
+      "low": 300,
+      "high": 650,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pipe-replace",
+      "label": "Replace pipe section",
+      "low": 250,
+      "high": 600,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "concealed-leak",
+      "label": "Concealed pipe leak investigation",
+      "low": 350,
+      "high": 700,
+      "group": "Inspection",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "concealed-repair",
+      "label": "Concealed pipe repair",
+      "low": 500,
+      "high": 1200,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "supply-line",
+      "label": "Install water supply line",
+      "low": 250,
+      "high": 600,
+      "group": "Installations",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "valve",
+      "label": "Replace isolation valve",
+      "low": 150,
+      "high": 300,
+      "group": "Repairs",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "stop-valve",
+      "label": "Install main stop valve",
+      "low": 180,
+      "high": 350,
+      "group": "Installations",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pressure",
+      "label": "Diagnose water pressure problem",
+      "low": 250,
+      "high": 500,
+      "group": "Inspection",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "flush",
+      "label": "Repair toilet flush mechanism",
+      "low": 180,
+      "high": 300,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "flush-replace",
+      "label": "Replace flush mechanism",
+      "low": 200,
+      "high": 350,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "cistern",
+      "label": "Repair leaking toilet cistern",
+      "low": 180,
+      "high": 300,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "wc-connection",
+      "label": "Repair leaking WC connection",
+      "low": 180,
+      "high": 350,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "toilet-unblock",
+      "label": "Unblock toilet",
+      "low": 200,
+      "high": 350,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "wc-install",
+      "label": "Install toilet / WC",
+      "low": 350,
+      "high": 600,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "wc-replace",
+      "label": "Replace existing toilet",
+      "low": 350,
+      "high": 650,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "concealed-cistern",
+      "label": "Install concealed cistern",
+      "low": 450,
+      "high": 800,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "urinal",
+      "label": "Install urinal",
+      "low": 300,
+      "high": 550,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "accessories",
+      "label": "Install bathroom accessories (per item)",
+      "low": 100,
+      "high": 250,
+      "group": "Sanitaryware",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "basin-unblock",
+      "label": "Unblock washbasin drain",
+      "low": 180,
+      "high": 300,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "kitchen-unblock",
+      "label": "Unblock kitchen sink drain",
+      "low": 200,
+      "high": 350,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "shower-unblock",
+      "label": "Unblock shower drain",
+      "low": 180,
+      "high": 300,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "floor-unblock",
+      "label": "Unblock floor drain",
+      "low": 180,
+      "high": 300,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "external-drain",
+      "label": "Clear external drain blockage",
+      "low": 250,
+      "high": 500,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "mechanical-drain",
+      "label": "Mechanical drain cleaning",
+      "low": 300,
+      "high": 600,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "recurring",
+      "label": "Difficult / recurring blockage",
+      "low": 450,
+      "high": 900,
+      "group": "Drainage",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "drain-inspect",
+      "label": "Drain inspection",
+      "low": 200,
+      "high": 350,
+      "group": "Inspection",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "cctv",
+      "label": "CCTV drain inspection",
+      "low": 350,
+      "high": 600,
+      "group": "Inspection",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "cctv-report",
+      "label": "CCTV inspection with recorded report",
+      "low": 500,
+      "high": 800,
+      "group": "Inspection",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "tank",
+      "label": "Polytank connection",
+      "low": 350,
+      "high": 650,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "tank-fittings",
+      "label": "Install water tank fittings",
+      "low": 200,
+      "high": 400,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "float",
+      "label": "Install / replace float valve",
+      "low": 150,
+      "high": 300,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pump",
+      "label": "Booster pump installation",
+      "low": 350,
+      "high": 650,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pump-replace",
+      "label": "Water pump replacement",
+      "low": 300,
+      "high": 550,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pump-diagnose",
+      "label": "Water pump fault diagnosis",
+      "low": 200,
+      "high": 350,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "pump-control",
+      "label": "Pump control system installation",
+      "low": 300,
+      "high": 600,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "overflow",
+      "label": "Tank overflow line installation",
+      "low": 200,
+      "high": 400,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "distribution",
+      "label": "Tank distribution line installation",
+      "low": 300,
+      "high": 700,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "tank-clean",
+      "label": "Water tank cleaning",
+      "low": 300,
+      "high": 700,
+      "group": "Water systems",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "heater",
+      "label": "Electric water heater installation",
+      "low": 400,
+      "high": 700,
+      "group": "Hot water",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "heater-replace",
+      "label": "Water heater replacement",
+      "low": 350,
+      "high": 650,
+      "group": "Hot water",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "heater-diagnose",
+      "label": "Water heater plumbing fault diagnosis",
+      "low": 200,
+      "high": 350,
+      "group": "Hot water",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "heater-connection",
+      "label": "Water heater connection repair",
+      "low": 200,
+      "high": 400,
+      "group": "Hot water",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "maintenance",
+      "label": "General plumbing maintenance visit",
+      "low": 250,
+      "high": 400,
+      "group": "Maintenance",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "maintenance-small",
+      "label": "Small property maintenance",
+      "low": 350,
+      "high": 600,
+      "group": "Maintenance",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "maintenance-medium",
+      "label": "Medium property maintenance",
+      "low": 600,
+      "high": 1000,
+      "group": "Maintenance",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "maintenance-large",
+      "label": "Large property maintenance",
+      "low": 1000,
+      "high": null,
+      "group": "Maintenance",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "preventive",
+      "label": "Preventive plumbing inspection",
+      "low": 250,
+      "high": 450,
+      "group": "Maintenance",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "first-fix",
+      "label": "Residential plumbing first fix",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "second-fix",
+      "label": "Residential plumbing second fix",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "new-build",
+      "label": "Complete new-build plumbing",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "bathroom-project",
+      "label": "Bathroom plumbing installation",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "kitchen-project",
+      "label": "Kitchen plumbing installation",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "renovation",
+      "label": "Plumbing renovation",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "repiping",
+      "label": "Pipework replacement / repiping",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "commercial",
+      "label": "Commercial plumbing installation",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "commercial-repair",
+      "label": "Commercial plumbing repairs",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "upgrade",
+      "label": "Plumbing system upgrades",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "alterations",
+      "label": "Plumbing alterations and extensions",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "water-system",
+      "label": "Water supply system installation",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "drain-system",
+      "label": "Drainage system installation",
+      "low": null,
+      "high": null,
+      "group": "Projects",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "handover",
+      "label": "Property handover plumbing inspection",
+      "low": 300,
+      "high": 600,
+      "group": "Inspection",
+      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
+      "publicNote": "Materials and any additional work are quoted separately."
+    },
+    {
+      "id": "elec-fault",
+      "label": "Electrical fault diagnosis",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "socket-install",
+      "label": "Socket / outlet installation",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "switch-install",
+      "label": "Switch installation",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "lighting-install",
+      "label": "Lighting installation",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "fan-install",
+      "label": "Ceiling fan installation",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "wiring",
+      "label": "Wiring and rewiring project",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "db-inspection",
+      "label": "Distribution board inspection",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "electrical-maintenance",
+      "label": "Electrical maintenance enquiry",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "electrical-project",
+      "label": "New electrical installation / project",
+      "low": null,
+      "high": null,
+      "group": "Electrical",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "ac-repair",
+      "label": "Air conditioner fault diagnosis",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "ac-install",
+      "label": "Air conditioner installation",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "ac-service",
+      "label": "Air conditioner servicing",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "ac-replace",
+      "label": "Air conditioner replacement",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "refrigeration",
+      "label": "Refrigeration repair enquiry",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "cooling-maintenance",
+      "label": "Cooling system maintenance",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    },
+    {
+      "id": "cooling-project",
+      "label": "Cooling installation project",
+      "low": null,
+      "high": null,
+      "group": "Cooling",
+      "note": "Availability is confirmed by RILL after review.",
+      "publicNote": "Enquiry only. RILL confirms service availability and provides a quotation after review."
+    }
+  ]
+}

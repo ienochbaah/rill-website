@@ -1,0 +1,2138 @@
+[
+  {
+    "route": "404.html",
+    "source": "404.html",
+    "title": "Page not found | RILL",
+    "description": "The page you were looking for does not exist. Use the links to find what you need.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "",
+    "source": "home.html",
+    "title": "RILL | Whenever you need it, go RILL",
+    "description": "Plumbing, electrical and cooling support for homes and businesses in Greater Accra and Kasoa-area communities. Tell RILL what you need and request a service online.",
+    "bodyClass": "rill-home-active",
+    "needsBooking": false
+  },
+  {
+    "route": "downloads/",
+    "source": "downloads/index.html",
+    "title": "Downloads & Checklists | RILL",
+    "description": "Free RILL downloads: company profile, property maintenance calendar, maintenance planner and pricing guide.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/",
+    "source": "learning-centre/index.html",
+    "title": "Learning Centre | RILL — practical property care guides",
+    "description": "Practical guides on plumbing, air conditioning, electrical safety, property care and maintenance planning, written for property owners, landlords and managers in Ghana.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/split-ac-servicing-accra/",
+    "source": "learning-centre/split-ac-servicing-accra/index.html",
+    "title": "Keeping split AC units working in Accra's climate | RILL Learning Centre",
+    "description": "Dust, humidity and heavy use. What genuinely helps, and what is a waste of money.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/water-quality-storage/",
+    "source": "learning-centre/water-quality-storage/index.html",
+    "title": "Stored water: keeping it clean | RILL Learning Centre",
+    "description": "What happens to water in a tank, and the simple things that keep it usable.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/water-tanks-booster-pumps/",
+    "source": "learning-centre/water-tanks-booster-pumps/index.html",
+    "title": "Water tanks and booster pumps: what to check and when | RILL Learning Centre",
+    "description": "The part of a building that fails most often and gets checked least.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/ac-buying-guide/",
+    "source": "learning-centre/ac-buying-guide/index.html",
+    "title": "Choosing an air conditioner: capacity, type and what to ignore | RILL Learning Centre",
+    "description": "Why an oversized unit cools worse than a correctly sized one, and what the sales spec sheet does not tell you.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/workmanship-and-aftercare/",
+    "source": "learning-centre/workmanship-and-aftercare/index.html",
+    "title": "What to do when work is not right | RILL Learning Centre",
+    "description": "How to raise a concern, what to expect, and why raising it early matters.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/choosing-a-plumber/",
+    "source": "learning-centre/choosing-a-plumber/index.html",
+    "title": "How to choose a plumber in Ghana | RILL Learning Centre",
+    "description": "What to ask, what to check, and the warning signs that a quote is going to become a problem.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/choosing-sanitaryware/",
+    "source": "learning-centre/choosing-sanitaryware/index.html",
+    "title": "Choosing sanitaryware that survives real use | RILL Learning Centre",
+    "description": "Price is the least useful way to compare a toilet or a basin. These are the things that decide whether it lasts.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/cold-room-basics/",
+    "source": "learning-centre/cold-room-basics/index.html",
+    "title": "Cold rooms and walk-in freezers: what keeps them working | RILL Learning Centre",
+    "description": "Commercial refrigeration fails for a small number of predictable reasons. Understanding them helps you prevent the expensive ones.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/commercial-kitchen-plumbing/",
+    "source": "learning-centre/commercial-kitchen-plumbing/index.html",
+    "title": "Plumbing in commercial kitchens | RILL Learning Centre",
+    "description": "Grease, volume and why a domestic approach fails in a commercial setting.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/construction-plumbing-coordination/",
+    "source": "learning-centre/construction-plumbing-coordination/index.html",
+    "title": "Plumbing coordination on construction and renovation projects | RILL Learning Centre",
+    "description": "First fix, second fix, and the sequencing that keeps a programme on track.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/distribution-board-rcds/",
+    "source": "learning-centre/distribution-board-rcds/index.html",
+    "title": "Understanding your distribution board and RCDs | RILL Learning Centre",
+    "description": "What the switches do, what the test button is for, and why a tripping breaker is information.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/electrical-load-and-capacity/",
+    "source": "learning-centre/electrical-load-and-capacity/index.html",
+    "title": "Load, capacity and why your building trips | RILL Learning Centre",
+    "description": "What load balancing means, and why adding equipment to an old installation causes problems.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/electrical-safety-at-home/",
+    "source": "learning-centre/electrical-safety-at-home/index.html",
+    "title": "Electrical safety at home: the checks that matter | RILL Learning Centre",
+    "description": "Simple things you can check yourself, and the warning signs that mean stop.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/hotel-maintenance-planning/",
+    "source": "learning-centre/hotel-maintenance-planning/index.html",
+    "title": "Maintenance planning for hotels and guest houses | RILL Learning Centre",
+    "description": "Working around occupancy, and why a room out of service costs more than the repair.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/humidity-and-damp/",
+    "source": "learning-centre/humidity-and-damp/index.html",
+    "title": "Damp, humidity and the difference between them | RILL Learning Centre",
+    "description": "Why painting over a damp patch never works, and how to work out where the water is coming from.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/landlord-maintenance-obligations/",
+    "source": "learning-centre/landlord-maintenance-obligations/index.html",
+    "title": "A landlord's guide to property maintenance | RILL Learning Centre",
+    "description": "What to check between tenancies, what to fix before it becomes a complaint, and how to keep records.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/low-water-pressure-causes/",
+    "source": "learning-centre/low-water-pressure-causes/index.html",
+    "title": "Low water pressure: the causes worth checking first | RILL Learning Centre",
+    "description": "Before you assume the pump is failing, work through these in order. Most low-pressure problems are simpler than they look.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/main-water-shut-off-valve/",
+    "source": "learning-centre/main-water-shut-off-valve/index.html",
+    "title": "How to find and use your main water shut-off valve | RILL Learning Centre",
+    "description": "The single most useful thing to know about your plumbing — and most people find out during an emergency.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/managing-multi-property-maintenance/",
+    "source": "learning-centre/managing-multi-property-maintenance/index.html",
+    "title": "Managing maintenance across a portfolio | RILL Learning Centre",
+    "description": "Why job-by-job contracting breaks down at scale, and what to do instead.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/plumbing-emergency-checklist/",
+    "source": "learning-centre/plumbing-emergency-checklist/index.html",
+    "title": "Plumbing emergency checklist: what to do in the first ten minutes | RILL Learning Centre",
+    "description": "A short, printable sequence for a leak, a burst pipe or an overflowing tank.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/preparing-for-the-rains/",
+    "source": "learning-centre/preparing-for-the-rains/index.html",
+    "title": "Preparing a property for the rainy season | RILL Learning Centre",
+    "description": "The checks worth doing before the rains, and why they are cheaper than the repairs after.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/pricing-and-quotations/",
+    "source": "learning-centre/pricing-and-quotations/index.html",
+    "title": "How plumbing quotations work | RILL Learning Centre",
+    "description": "What a good quotation contains, why prices vary, and what to ask before you approve one.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/property-maintenance-calendar-guide/",
+    "source": "learning-centre/property-maintenance-calendar-guide/index.html",
+    "title": "How to use a property maintenance calendar | RILL Learning Centre",
+    "description": "What a calendar is for, what it is not, and how to adapt one to your building.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/property-maintenance-planning/",
+    "source": "learning-centre/property-maintenance-planning/index.html",
+    "title": "A practical approach to property maintenance planning | RILL Learning Centre",
+    "description": "How to move from reacting to failures to a schedule you can actually keep.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/reading-a-quotation/",
+    "source": "learning-centre/reading-a-quotation/index.html",
+    "title": "How to read a plumbing quotation properly | RILL Learning Centre",
+    "description": "A quotation is only useful if you can tell what is included. These are the parts that decide whether you are comparing like with like.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "learning-centre/recurring-drain-blockages/",
+    "source": "learning-centre/recurring-drain-blockages/index.html",
+    "title": "What causes recurring drain blockages | RILL Learning Centre",
+    "description": "If the same drain blocks every few months, the blockage is a symptom. Clearing it again will not fix it.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "safety-quality/",
+    "source": "safety-quality/index.html",
+    "title": "Safety & Quality | RILL",
+    "description": "RILL's approach to safe work, risk awareness, protective equipment and workmanship quality.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "emergency-support/",
+    "source": "emergency-support/index.html",
+    "title": "Urgent Plumbing Support | Call RILL",
+    "description": "Urgent plumbing requests in RILL's service areas. Call to check technician availability or send an online emergency request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "faqs/",
+    "source": "faqs/index.html",
+    "title": "RILL FAQs | Booking, pricing and service questions",
+    "description": "Answers to common questions about RILL services, booking, pricing, locations and RILL Care.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "offers/",
+    "source": "offers/index.html",
+    "title": "Announcements | RILL",
+    "description": "RILL company announcements, service changes and any current offers. Nothing is running at present, and we do not publish filler.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "partnerships/",
+    "source": "partnerships/index.html",
+    "title": "RILL Partnerships & Suppliers | Work with RILL",
+    "description": "Supplier, manufacturer, distributor and technical partnership enquiries for RILL.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "search/",
+    "source": "search/index.html",
+    "title": "Search | RILL",
+    "description": "Search RILL services, divisions, industries, Learning Centre articles and company information.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "pricing-guide/",
+    "source": "pricing-guide/index.html",
+    "title": "Pricing & Quotations Guide | RILL",
+    "description": "How RILL prices work: initial enquiry, information required, when an assessment is necessary, how scope is established, materials and labour, logistics, quotation validity, variations and approval.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "privacy/",
+    "source": "privacy/index.html",
+    "title": "Privacy Notice | RILL",
+    "description": "How RILL handles personal information: what we collect, why, how enquiry forms work, careers applications, third-party services, data handling, retention and how to contact us about privacy.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "procurement/",
+    "source": "procurement/index.html",
+    "title": "RILL Procurement & Tenders | Formal Enquiries",
+    "description": "Procurement, requests for quotation, tender and subcontracting enquiries for RILL.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "service-standard/",
+    "source": "service-standard/index.html",
+    "title": "The RILL Service Standard | Clear, considered work",
+    "description": "The service commitments RILL aims to bring to every customer interaction and plumbing job.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/drainage-waste/",
+    "source": "services/plumbing/drainage-waste/index.html",
+    "title": "Drainage & Waste Systems | RILL",
+    "description": "Waste water leaving the building reliably — through traps, waste pipes, gullies and drains that are correctly sized, correctly falled and clear.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/plumbing-installations/",
+    "source": "services/plumbing/plumbing-installations/index.html",
+    "title": "Plumbing Installations | RILL",
+    "description": "New plumbing for new buildings, extensions and renovations — planned so it works with the rest of the build rather than against it.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/plumbing-maintenance/",
+    "source": "services/plumbing/plumbing-maintenance/index.html",
+    "title": "Plumbing Maintenance | RILL",
+    "description": "Planned checks that find small problems before they become expensive ones — particularly useful for rented and managed property.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/plumbing-repairs/",
+    "source": "services/plumbing/plumbing-repairs/index.html",
+    "title": "Plumbing Repairs | RILL",
+    "description": "Finding the actual fault and fixing it, rather than treating the symptom and waiting for it to return.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/renovations/",
+    "source": "services/plumbing/renovations/index.html",
+    "title": "Renovations | RILL",
+    "description": "Plumbing for renovations, extensions and fit-outs — planned around the new layout and installed so the finished work is sound behind the walls and floors.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/sanitaryware-fixtures/",
+    "source": "services/plumbing/sanitaryware-fixtures/index.html",
+    "title": "Sanitaryware & Fixture Installation | RILL",
+    "description": "WCs, basins, showers, baths, taps and mixers — installed so they are secure, sealed properly and do not leak where you cannot see.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/water-supply-pipework/",
+    "source": "services/plumbing/water-supply-pipework/index.html",
+    "title": "Water Supply & Pipework | RILL",
+    "description": "Getting water from the tank or the mains to the tap at a usable pressure, through pipework that does not leak, rattle or fail at the joints.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/plumbing/water-tanks-booster-pumps/",
+    "source": "services/plumbing/water-tanks-booster-pumps/index.html",
+    "title": "Water Tanks & Booster Pumps | RILL",
+    "description": "Storage and pressure — the part of a plumbing system that most often explains why water arrives weakly, intermittently, or not at all.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "services/cooling/ac-installation-servicing/",
+    "source": "services/cooling/ac-installation-servicing/index.html",
+    "title": "AC Installation & Servicing | RILL · Coming in a future phase",
+    "description": "Air conditioning installation and servicing are planned for a future RILL Cooling launch. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/cooling/cold-rooms-freezers/",
+    "source": "services/cooling/cold-rooms-freezers/index.html",
+    "title": "Cold Rooms & Walk-in Freezers | RILL · Coming in a future phase",
+    "description": "Commercial cold storage support is part of RILL's planned cooling capability. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/cooling/industrial-refrigeration/",
+    "source": "services/cooling/industrial-refrigeration/index.html",
+    "title": "Industrial Refrigeration | RILL · Coming in a future phase",
+    "description": "Industrial refrigeration support is planned for a future RILL Cooling division. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/cooling/preventive-maintenance/",
+    "source": "services/cooling/preventive-maintenance/index.html",
+    "title": "Cooling Preventive Maintenance | RILL · Coming in a future phase",
+    "description": "Scheduled cooling maintenance is planned for a future RILL division. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/electrical/commercial-electrical-systems/",
+    "source": "services/electrical/commercial-electrical-systems/index.html",
+    "title": "Commercial Electrical Systems | RILL · Coming in a future phase",
+    "description": "Electrical systems for commercial premises, planned for a future RILL division. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/electrical/distribution-boards-panels/",
+    "source": "services/electrical/distribution-boards-panels/index.html",
+    "title": "Distribution Boards & Panels | RILL · Coming in a future phase",
+    "description": "Distribution boards, panels and circuit protection are part of RILL's planned electrical capability. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/electrical/electrical-installation/",
+    "source": "services/electrical/electrical-installation/index.html",
+    "title": "Electrical Installation | RILL · Coming in a future phase",
+    "description": "New electrical installations for buildings, extensions and fit-outs are planned for a future launch. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/electrical/electrical-maintenance/",
+    "source": "services/electrical/electrical-maintenance/index.html",
+    "title": "Electrical Maintenance | RILL · Coming in a future phase",
+    "description": "Planned electrical inspection and maintenance will be considered when RILL Electrical launches. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "services/electrical/electrical-repairs/",
+    "source": "services/electrical/electrical-repairs/index.html",
+    "title": "Electrical Repairs | RILL · Coming in a future phase",
+    "description": "Electrical fault diagnosis and repair are planned capabilities, not currently bookable through RILL. This service is not currently accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "property-assessment/",
+    "source": "property-assessment/index.html",
+    "title": "Request a Property Assessment | Book RILL",
+    "description": "Request a property or plumbing assessment through RILL Booking.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "property-maintenance/",
+    "source": "property-maintenance/index.html",
+    "title": "Property Maintenance | RILL · Plumbing maintenance requests",
+    "description": "RILL property maintenance requests for plumbing checks, repairs and planned work. Other divisions are not yet operational.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "book/",
+    "source": "book/index.html",
+    "title": "Book RILL Plumbing",
+    "description": "Book a plumbing repair, installation or maintenance visit with RILL.",
+    "bodyClass": "rill-inner-page rill-booking-page",
+    "needsBooking": true
+  },
+  {
+    "route": "request-a-quote/",
+    "source": "request-a-quote/index.html",
+    "title": "Request a Plumbing Quote | Book RILL",
+    "description": "Request a plumbing quotation through RILL's secure online service request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "careers/",
+    "source": "careers/index.html",
+    "title": "Careers at RILL | Build with us",
+    "description": "Career and apprenticeship opportunities at RILL. Recruitment enquiries will open through official email channels.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "terms/",
+    "source": "terms/index.html",
+    "title": "Terms & Conditions | RILL",
+    "description": "RILL terms and conditions covering quotations, validity, scope, variations, payments, scheduling, cancellations, property access, workmanship, warranties, customer responsibilities and dispute handling.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "how-we-work/",
+    "source": "how-we-work/index.html",
+    "title": "How RILL Works | From request to aftercare",
+    "description": "The RILL process for service requests, review, quotations, scheduling, delivery and aftercare.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "resources/property-maintenance-calendar/",
+    "source": "resources/property-maintenance-calendar/index.html",
+    "title": "Property Maintenance Calendar | RILL — free printable guide",
+    "description": "A free twelve-month property maintenance calendar covering plumbing, drainage, water storage, pumps, air conditioning and general property condition. Printable and saveable as PDF.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "community/",
+    "source": "community/index.html",
+    "title": "Community & Social Responsibility | RILL",
+    "description": "RILL's developing approach to community support, practical skills and responsible business.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "company-profile/",
+    "source": "company-profile/index.html",
+    "title": "Company Profile & Corporate Capability | RILL",
+    "description": "RILL company profile and corporate capability for property managers, real estate companies, commercial clients, contractors, institutions and procurement departments. Divisions, capabilities, coverage and operating approach.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "contact/",
+    "source": "contact/index.html",
+    "title": "Contact RILL | Call or book a plumbing service",
+    "description": "Contact RILL by phone for urgent plumbing or use the online booking system for service requests and quotations.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/",
+    "source": "industries/index.html",
+    "title": "Industries We Serve | RILL",
+    "description": "RILL's property and plumbing support for residential, commercial, property management, hospitality, construction and institutional customers.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/real-estate-property-management/",
+    "source": "industries/real-estate-property-management/index.html",
+    "title": "Real Estate & Property Management | RILL",
+    "description": "Managing agents and portfolio owners who need one reliable contact across many properties, and a record they can hand to an owner or a committee.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/residential/",
+    "source": "industries/residential/index.html",
+    "title": "Residential Properties | RILL",
+    "description": "Homes, apartments and rented accommodation, where a failure is disruptive, often urgent, and usually happens at the worst possible time.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/apartments-estates/",
+    "source": "industries/apartments-estates/index.html",
+    "title": "Apartments & Estates | RILL",
+    "description": "Multi-unit buildings where one failure affects several households, and where the person reporting the problem is rarely the person who owns the pipe.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/commercial/",
+    "source": "industries/commercial/index.html",
+    "title": "Commercial Properties | RILL",
+    "description": "Offices, shops and commercial buildings where downtime has a direct cost and where work often has to fit around trading hours.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/construction-development/",
+    "source": "industries/construction-development/index.html",
+    "title": "Construction & Development | RILL",
+    "description": "Developers and contractors needing plumbing installation support on site, coordinated with the other trades and the programme.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/hospitality/",
+    "source": "industries/hospitality/index.html",
+    "title": "Hospitality | RILL",
+    "description": "Hotels and guest houses, where water and cooling are part of the guest experience and a failure becomes a review rather than a repair.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "industries/institutions/",
+    "source": "industries/institutions/index.html",
+    "title": "Institutions & Organisations | RILL",
+    "description": "Schools, clinics, offices and organisations where procurement has to be documented and work has to be planned around the people using the building.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "rill-care/",
+    "source": "rill-care/index.html",
+    "title": "RILL360 | Complete Property Care by RILL",
+    "description": "RILL Care is now RILL360. Explore RILL's planned property maintenance programme.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "tools/maintenance-planner/",
+    "source": "tools/maintenance-planner/index.html",
+    "title": "Property Maintenance Planner | RILL — free interactive tool",
+    "description": "A free interactive property maintenance planner. Answer a few questions about your property and get a general maintenance starter checklist. Runs in your browser, nothing stored.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "tools/service-area-checker/",
+    "source": "tools/service-area-checker/index.html",
+    "title": "RILL Service Area Checker | Request areas and availability",
+    "description": "Check RILL's listed request areas. Every location is reviewed for technician availability and travel before a visit is confirmed.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "cookies/",
+    "source": "cookies/index.html",
+    "title": "Cookie Information | RILL",
+    "description": "What cookies and similar technologies this website uses. This site does not set cookies for advertising or tracking.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "corporate-capabilities/",
+    "source": "corporate-capabilities/index.html",
+    "title": "RILL Corporate Capabilities | Property and plumbing support",
+    "description": "RILL's current operating capability and planned service divisions for property owners and organisations.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "corporate-enquiries/",
+    "source": "corporate-enquiries/index.html",
+    "title": "Corporate & Property Management Enquiries | RILL",
+    "description": "Corporate, portfolio and property management enquiries for RILL plumbing support.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "about/",
+    "source": "about/index.html",
+    "title": "About RILL | Whenever you need it, go RILL",
+    "description": "Learn about RILL, its service approach and the plumbing-first operating plan in Ghana.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "workmanship-warranty/",
+    "source": "workmanship-warranty/index.html",
+    "title": "Workmanship & Aftercare | RILL",
+    "description": "How to raise a workmanship concern and how RILL reviews aftercare requests.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "accessibility/",
+    "source": "accessibility/index.html",
+    "title": "Accessibility | RILL",
+    "description": "How this website is built for accessibility: keyboard navigation, readable typography, sufficient contrast, form labels, error messages and reduced-motion support.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "divisions/",
+    "source": "divisions/index.html",
+    "title": "RILL Divisions | RILL Plumbing, RILL Electrical and RILL Cooling",
+    "description": "RILL's technical divisions and current operating status.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "divisions/plumbing/",
+    "source": "divisions/plumbing/index.html",
+    "title": "RILL Plumbing | Repairs, installations and maintenance",
+    "description": "RILL Plumbing is the currently operational RILL division, providing plumbing repairs, installations, drainage, water systems, maintenance and renovation work.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "divisions/cooling/",
+    "source": "divisions/cooling/index.html",
+    "title": "RILL Cooling | In development",
+    "description": "RILL Cooling is a planned service division and is not yet accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "divisions/electrical/",
+    "source": "divisions/electrical/index.html",
+    "title": "RILL Electrical | In development",
+    "description": "RILL Electrical is a planned service division and is not yet accepting bookings.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/",
+    "source": "areas/index.html",
+    "title": "RILL Service Areas | 162 named areas across seven corridors",
+    "description": "Browse 162 named RILL service-area guides across seven corridors, plus nearby Kasoa-side request areas. Availability is confirmed for every request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/central-accra/",
+    "source": "areas/central-accra/index.html",
+    "title": "Individual Service Areas | RILL",
+    "description": "RILL now publishes individual service area guides. Check the current area directory for the locations RILL reviews.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/dansoman-kaneshie/",
+    "source": "areas/dansoman-kaneshie/index.html",
+    "title": "Individual Service Areas | RILL",
+    "description": "RILL now publishes individual service area guides. Check the current area directory for the locations RILL reviews.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/east-legon/",
+    "source": "areas/east-legon/index.html",
+    "title": "Plumber in East Legon | RILL",
+    "description": "RILL reviews plumbing service requests in East Legon as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/haatso/",
+    "source": "areas/haatso/index.html",
+    "title": "Plumber in Haatso | RILL",
+    "description": "RILL reviews plumbing service requests in Haatso as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kasoa/",
+    "source": "areas/kasoa/index.html",
+    "title": "Plumber in Kasoa | RILL Plumbing",
+    "description": "RILL reviews plumbing repair, installation and maintenance requests in Kasoa. Availability and travel are confirmed for each request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kokrobite-bortianor/",
+    "source": "areas/kokrobite-bortianor/index.html",
+    "title": "Individual Service Areas | RILL",
+    "description": "RILL now publishes individual service area guides. Check the current area directory for the locations RILL reviews.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/madina-adenta/",
+    "source": "areas/madina-adenta/index.html",
+    "title": "Plumber in Madina & Adenta | RILL Plumbing & Property Services",
+    "description": "Plumbing repairs, water supply, drainage, tanks and pumps in Madina, Adenta, Frafraha and the northeastern corridor. Call 0531 399 010.",
+    "bodyClass": "",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ofankor-pokuase/",
+    "source": "areas/ofankor-pokuase/index.html",
+    "title": "Individual Service Areas | RILL",
+    "description": "RILL now publishes individual service area guides. Check the current area directory for the locations RILL reviews.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/oyarifa-dodowa/",
+    "source": "areas/oyarifa-dodowa/index.html",
+    "title": "Individual Service Areas | RILL",
+    "description": "RILL now publishes individual service area guides. Check the current area directory for the locations RILL reviews.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/spintex/",
+    "source": "areas/spintex/index.html",
+    "title": "Plumber in Spintex Road | RILL",
+    "description": "RILL reviews plumbing service requests in Spintex Road as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/teshie-nungua/",
+    "source": "areas/teshie-nungua/index.html",
+    "title": "Individual Service Areas | RILL",
+    "description": "RILL now publishes individual service area guides. Check the current area directory for the locations RILL reviews.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/weija/",
+    "source": "areas/weija/index.html",
+    "title": "Plumber in Weija | RILL",
+    "description": "RILL reviews plumbing service requests in Weija as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/achimota/",
+    "source": "areas/achimota/index.html",
+    "title": "Plumber in Achimota | RILL",
+    "description": "RILL reviews plumbing service requests in Achimota as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/opeikuma/",
+    "source": "areas/opeikuma/index.html",
+    "title": "Plumber in Opeikuma | RILL",
+    "description": "RILL reviews plumbing service requests in Opeikuma as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ofaakor/",
+    "source": "areas/ofaakor/index.html",
+    "title": "Plumber in Ofaakor | RILL Plumbing",
+    "description": "RILL reviews plumbing repair, installation and maintenance requests in Ofaakor. Availability and travel are confirmed for each request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/nyanyano/",
+    "source": "areas/nyanyano/index.html",
+    "title": "Plumber in Nyanyano | RILL Plumbing",
+    "description": "RILL reviews plumbing repair, installation and maintenance requests in Nyanyano. Availability and travel are confirmed for each request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/buduburam/",
+    "source": "areas/buduburam/index.html",
+    "title": "Plumber in Buduburam | RILL Plumbing",
+    "description": "RILL reviews plumbing repair, installation and maintenance requests in Buduburam. Availability and travel are confirmed for each request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mallam/",
+    "source": "areas/mallam/index.html",
+    "title": "Plumber in Mallam | RILL",
+    "description": "RILL reviews plumbing service requests in Mallam as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/dansoman/",
+    "source": "areas/dansoman/index.html",
+    "title": "Plumber in Dansoman | RILL Plumbing",
+    "description": "RILL reviews plumbing repair, installation and maintenance requests in Dansoman. Availability and travel are confirmed for each request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kaneshie/",
+    "source": "areas/kaneshie/index.html",
+    "title": "Plumber in Kaneshie | RILL",
+    "description": "RILL reviews plumbing service requests in Kaneshie as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mccarthy-hill/",
+    "source": "areas/mccarthy-hill/index.html",
+    "title": "Plumber in McCarthy Hill | RILL",
+    "description": "RILL reviews plumbing service requests in McCarthy Hill as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/odorkor/",
+    "source": "areas/odorkor/index.html",
+    "title": "Plumber in Odorkor | RILL",
+    "description": "RILL reviews plumbing service requests in Odorkor as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/accra-central/",
+    "source": "areas/accra-central/index.html",
+    "title": "Plumber in Accra Central | RILL",
+    "description": "RILL reviews plumbing service requests in Accra Central as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/lapaz/",
+    "source": "areas/lapaz/index.html",
+    "title": "Plumber in Lapaz | RILL",
+    "description": "RILL reviews plumbing service requests in Lapaz as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/madina/",
+    "source": "areas/madina/index.html",
+    "title": "Plumber in Madina | RILL",
+    "description": "RILL reviews plumbing service requests in Madina as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/adenta/",
+    "source": "areas/adenta/index.html",
+    "title": "Plumber in Adenta | RILL",
+    "description": "RILL reviews plumbing service requests in Adenta as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tema/",
+    "source": "areas/tema/index.html",
+    "title": "Plumber in Tema | RILL Plumbing",
+    "description": "RILL reviews plumbing repair, installation and maintenance requests in Tema. Availability and travel are confirmed for each request.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kasoa-new-market/",
+    "source": "areas/kasoa-new-market/index.html",
+    "title": "Plumber in Kasoa New Market | RILL",
+    "description": "RILL reviews plumbing service requests in Kasoa New Market as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/cp-checkpoint/",
+    "source": "areas/cp-checkpoint/index.html",
+    "title": "Plumber in CP (Checkpoint) | RILL",
+    "description": "RILL reviews plumbing service requests in CP (Checkpoint) as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/brigades/",
+    "source": "areas/brigades/index.html",
+    "title": "Plumber in Brigades | RILL",
+    "description": "RILL reviews plumbing service requests in Brigades as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/american-town/",
+    "source": "areas/american-town/index.html",
+    "title": "Plumber in American Town | RILL",
+    "description": "RILL reviews plumbing service requests in American Town as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/walantu/",
+    "source": "areas/walantu/index.html",
+    "title": "Plumber in Walantu | RILL",
+    "description": "RILL reviews plumbing service requests in Walantu as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/liberia-camp-buduburam/",
+    "source": "areas/liberia-camp-buduburam/index.html",
+    "title": "Plumber in Liberia Camp (Buduburam) | RILL",
+    "description": "RILL reviews plumbing service requests in Liberia Camp (Buduburam) as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/millennium-city/",
+    "source": "areas/millennium-city/index.html",
+    "title": "Plumber in Millennium City | RILL",
+    "description": "RILL reviews plumbing service requests in Millennium City as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/iron-city/",
+    "source": "areas/iron-city/index.html",
+    "title": "Plumber in Iron City | RILL",
+    "description": "RILL reviews plumbing service requests in Iron City as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kakraba/",
+    "source": "areas/kakraba/index.html",
+    "title": "Plumber in Kakraba | RILL",
+    "description": "RILL reviews plumbing service requests in Kakraba as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/amanfrom/",
+    "source": "areas/amanfrom/index.html",
+    "title": "Plumber in Amanfrom | RILL",
+    "description": "RILL reviews plumbing service requests in Amanfrom as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/zongo/",
+    "source": "areas/zongo/index.html",
+    "title": "Plumber in Zongo | RILL",
+    "description": "RILL reviews plumbing service requests in Zongo as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/galilea/",
+    "source": "areas/galilea/index.html",
+    "title": "Plumber in Galilea | RILL",
+    "description": "RILL reviews plumbing service requests in Galilea as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ngleshie-amanfro/",
+    "source": "areas/ngleshie-amanfro/index.html",
+    "title": "Plumber in Ngleshie Amanfro | RILL",
+    "description": "RILL reviews plumbing service requests in Ngleshie Amanfro as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/nyanyano-kakraba/",
+    "source": "areas/nyanyano-kakraba/index.html",
+    "title": "Plumber in Nyanyano Kakraba | RILL",
+    "description": "RILL reviews plumbing service requests in Nyanyano Kakraba as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/top-town/",
+    "source": "areas/top-town/index.html",
+    "title": "Plumber in Top Town | RILL",
+    "description": "RILL reviews plumbing service requests in Top Town as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/fetteh-kakraba/",
+    "source": "areas/fetteh-kakraba/index.html",
+    "title": "Plumber in Fetteh Kakraba | RILL",
+    "description": "RILL reviews plumbing service requests in Fetteh Kakraba as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/bortianor/",
+    "source": "areas/bortianor/index.html",
+    "title": "Plumber in Bortianor | RILL",
+    "description": "RILL reviews plumbing service requests in Bortianor as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kokrobite/",
+    "source": "areas/kokrobite/index.html",
+    "title": "Plumber in Kokrobite | RILL",
+    "description": "RILL reviews plumbing service requests in Kokrobite as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/langma/",
+    "source": "areas/langma/index.html",
+    "title": "Plumber in Langma | RILL",
+    "description": "RILL reviews plumbing service requests in Langma as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tuba/",
+    "source": "areas/tuba/index.html",
+    "title": "Plumber in Tuba | RILL",
+    "description": "RILL reviews plumbing service requests in Tuba as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/gomoa-nyanyano/",
+    "source": "areas/gomoa-nyanyano/index.html",
+    "title": "Plumber in Gomoa Nyanyano | RILL",
+    "description": "RILL reviews plumbing service requests in Gomoa Nyanyano as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/gomoa-fetteh/",
+    "source": "areas/gomoa-fetteh/index.html",
+    "title": "Plumber in Gomoa Fetteh | RILL",
+    "description": "RILL reviews plumbing service requests in Gomoa Fetteh as part of Kasoa & Central Region Border Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/gbawe/",
+    "source": "areas/gbawe/index.html",
+    "title": "Plumber in Gbawe | RILL",
+    "description": "RILL reviews plumbing service requests in Gbawe as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/gbawe-zero/",
+    "source": "areas/gbawe-zero/index.html",
+    "title": "Plumber in Gbawe Zero | RILL",
+    "description": "RILL reviews plumbing service requests in Gbawe Zero as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tetegu/",
+    "source": "areas/tetegu/index.html",
+    "title": "Plumber in Tetegu | RILL",
+    "description": "RILL reviews plumbing service requests in Tetegu as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/scc/",
+    "source": "areas/scc/index.html",
+    "title": "Plumber in SCC | RILL",
+    "description": "RILL reviews plumbing service requests in SCC as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/bojo-beach-area/",
+    "source": "areas/bojo-beach-area/index.html",
+    "title": "Plumber in Bojo Beach area | RILL",
+    "description": "RILL reviews plumbing service requests in Bojo Beach area as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/broadcasting/",
+    "source": "areas/broadcasting/index.html",
+    "title": "Plumber in Broadcasting | RILL",
+    "description": "RILL reviews plumbing service requests in Broadcasting as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mallam-junction/",
+    "source": "areas/mallam-junction/index.html",
+    "title": "Plumber in Mallam Junction | RILL",
+    "description": "RILL reviews plumbing service requests in Mallam Junction as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/awoshie/",
+    "source": "areas/awoshie/index.html",
+    "title": "Plumber in Awoshie | RILL",
+    "description": "RILL reviews plumbing service requests in Awoshie as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/anyaa/",
+    "source": "areas/anyaa/index.html",
+    "title": "Plumber in Anyaa | RILL",
+    "description": "RILL reviews plumbing service requests in Anyaa as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ablekuma/",
+    "source": "areas/ablekuma/index.html",
+    "title": "Plumber in Ablekuma | RILL",
+    "description": "RILL reviews plumbing service requests in Ablekuma as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ablekuma-fan-milk/",
+    "source": "areas/ablekuma-fan-milk/index.html",
+    "title": "Plumber in Ablekuma Fan Milk | RILL",
+    "description": "RILL reviews plumbing service requests in Ablekuma Fan Milk as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kwashieman/",
+    "source": "areas/kwashieman/index.html",
+    "title": "Plumber in Kwashieman | RILL",
+    "description": "RILL reviews plumbing service requests in Kwashieman as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/darkuman/",
+    "source": "areas/darkuman/index.html",
+    "title": "Plumber in Darkuman | RILL",
+    "description": "RILL reviews plumbing service requests in Darkuman as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/nyamekye/",
+    "source": "areas/nyamekye/index.html",
+    "title": "Plumber in Nyamekye | RILL",
+    "description": "RILL reviews plumbing service requests in Nyamekye as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/santa-maria/",
+    "source": "areas/santa-maria/index.html",
+    "title": "Plumber in Santa Maria | RILL",
+    "description": "RILL reviews plumbing service requests in Santa Maria as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/dansoman-estates-control-last-stop-exhibition-sahara-sukura/",
+    "source": "areas/dansoman-estates-control-last-stop-exhibition-sahara-sukura/index.html",
+    "title": "Plumber in Dansoman Estates (Control, Last Stop, Exhibition, Sahara, Sukura) | RILL",
+    "description": "RILL reviews plumbing service requests in Dansoman Estates (Control, Last Stop, Exhibition, Sahara, Sukura) as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mamprobi/",
+    "source": "areas/mamprobi/index.html",
+    "title": "Plumber in Mamprobi | RILL",
+    "description": "RILL reviews plumbing service requests in Mamprobi as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/korle-bu/",
+    "source": "areas/korle-bu/index.html",
+    "title": "Plumber in Korle Bu | RILL",
+    "description": "RILL reviews plumbing service requests in Korle Bu as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/chorkor/",
+    "source": "areas/chorkor/index.html",
+    "title": "Plumber in Chorkor | RILL",
+    "description": "RILL reviews plumbing service requests in Chorkor as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/agege/",
+    "source": "areas/agege/index.html",
+    "title": "Plumber in Agege | RILL",
+    "description": "RILL reviews plumbing service requests in Agege as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/laterbiokorshie/",
+    "source": "areas/laterbiokorshie/index.html",
+    "title": "Plumber in Laterbiokorshie | RILL",
+    "description": "RILL reviews plumbing service requests in Laterbiokorshie as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mataheko/",
+    "source": "areas/mataheko/index.html",
+    "title": "Plumber in Mataheko | RILL",
+    "description": "RILL reviews plumbing service requests in Mataheko as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/banana-inn/",
+    "source": "areas/banana-inn/index.html",
+    "title": "Plumber in Banana Inn | RILL",
+    "description": "RILL reviews plumbing service requests in Banana Inn as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/russia/",
+    "source": "areas/russia/index.html",
+    "title": "Plumber in Russia | RILL",
+    "description": "RILL reviews plumbing service requests in Russia as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/sabon-zongo/",
+    "source": "areas/sabon-zongo/index.html",
+    "title": "Plumber in Sabon Zongo | RILL",
+    "description": "RILL reviews plumbing service requests in Sabon Zongo as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kaneshie-market/",
+    "source": "areas/kaneshie-market/index.html",
+    "title": "Plumber in Kaneshie Market | RILL",
+    "description": "RILL reviews plumbing service requests in Kaneshie Market as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kaneshie-first-light/",
+    "source": "areas/kaneshie-first-light/index.html",
+    "title": "Plumber in Kaneshie First Light | RILL",
+    "description": "RILL reviews plumbing service requests in Kaneshie First Light as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/north-kaneshie/",
+    "source": "areas/north-kaneshie/index.html",
+    "title": "Plumber in North Kaneshie | RILL",
+    "description": "RILL reviews plumbing service requests in North Kaneshie as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/awudome/",
+    "source": "areas/awudome/index.html",
+    "title": "Plumber in Awudome | RILL",
+    "description": "RILL reviews plumbing service requests in Awudome as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/bubuashie/",
+    "source": "areas/bubuashie/index.html",
+    "title": "Plumber in Bubuashie | RILL",
+    "description": "RILL reviews plumbing service requests in Bubuashie as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/abossey-okai/",
+    "source": "areas/abossey-okai/index.html",
+    "title": "Plumber in Abossey Okai | RILL",
+    "description": "RILL reviews plumbing service requests in Abossey Okai as part of Western Accra & Ridge Corridor. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/makola/",
+    "source": "areas/makola/index.html",
+    "title": "Plumber in Makola | RILL",
+    "description": "RILL reviews plumbing service requests in Makola as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/high-street/",
+    "source": "areas/high-street/index.html",
+    "title": "Plumber in High Street | RILL",
+    "description": "RILL reviews plumbing service requests in High Street as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ministries/",
+    "source": "areas/ministries/index.html",
+    "title": "Plumber in Ministries | RILL",
+    "description": "RILL reviews plumbing service requests in Ministries as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tudu/",
+    "source": "areas/tudu/index.html",
+    "title": "Plumber in Tudu | RILL",
+    "description": "RILL reviews plumbing service requests in Tudu as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/adabraka/",
+    "source": "areas/adabraka/index.html",
+    "title": "Plumber in Adabraka | RILL",
+    "description": "RILL reviews plumbing service requests in Adabraka as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/circle-kwame-nkrumah-interchange/",
+    "source": "areas/circle-kwame-nkrumah-interchange/index.html",
+    "title": "Plumber in Circle (Kwame Nkrumah Interchange) | RILL",
+    "description": "RILL reviews plumbing service requests in Circle (Kwame Nkrumah Interchange) as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kokomlemle/",
+    "source": "areas/kokomlemle/index.html",
+    "title": "Plumber in Kokomlemle | RILL",
+    "description": "RILL reviews plumbing service requests in Kokomlemle as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/north-industrial-area-south-industrial-area/",
+    "source": "areas/north-industrial-area-south-industrial-area/index.html",
+    "title": "Plumber in North Industrial Area / South Industrial Area | RILL",
+    "description": "RILL reviews plumbing service requests in North Industrial Area / South Industrial Area as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/jamestown/",
+    "source": "areas/jamestown/index.html",
+    "title": "Plumber in Jamestown | RILL",
+    "description": "RILL reviews plumbing service requests in Jamestown as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ussher-town/",
+    "source": "areas/ussher-town/index.html",
+    "title": "Plumber in Ussher Town | RILL",
+    "description": "RILL reviews plumbing service requests in Ussher Town as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/agbogbloshie/",
+    "source": "areas/agbogbloshie/index.html",
+    "title": "Plumber in Agbogbloshie | RILL",
+    "description": "RILL reviews plumbing service requests in Agbogbloshie as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/korle-gonno/",
+    "source": "areas/korle-gonno/index.html",
+    "title": "Plumber in Korle Gonno | RILL",
+    "description": "RILL reviews plumbing service requests in Korle Gonno as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/osu-oxford-street-ringway-estates/",
+    "source": "areas/osu-oxford-street-ringway-estates/index.html",
+    "title": "Plumber in Osu (Oxford Street, Ringway Estates) | RILL",
+    "description": "RILL reviews plumbing service requests in Osu (Oxford Street, Ringway Estates) as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/cantonments/",
+    "source": "areas/cantonments/index.html",
+    "title": "Plumber in Cantonments | RILL",
+    "description": "RILL reviews plumbing service requests in Cantonments as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/labone/",
+    "source": "areas/labone/index.html",
+    "title": "Plumber in Labone | RILL",
+    "description": "RILL reviews plumbing service requests in Labone as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ridge/",
+    "source": "areas/ridge/index.html",
+    "title": "Plumber in Ridge | RILL",
+    "description": "RILL reviews plumbing service requests in Ridge as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/north-ridge/",
+    "source": "areas/north-ridge/index.html",
+    "title": "Plumber in North Ridge | RILL",
+    "description": "RILL reviews plumbing service requests in North Ridge as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/west-ridge/",
+    "source": "areas/west-ridge/index.html",
+    "title": "Plumber in West Ridge | RILL",
+    "description": "RILL reviews plumbing service requests in West Ridge as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/airport-residential-area/",
+    "source": "areas/airport-residential-area/index.html",
+    "title": "Plumber in Airport Residential Area | RILL",
+    "description": "RILL reviews plumbing service requests in Airport Residential Area as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/airport-city/",
+    "source": "areas/airport-city/index.html",
+    "title": "Plumber in Airport City | RILL",
+    "description": "RILL reviews plumbing service requests in Airport City as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/roman-ridge/",
+    "source": "areas/roman-ridge/index.html",
+    "title": "Plumber in Roman Ridge | RILL",
+    "description": "RILL reviews plumbing service requests in Roman Ridge as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/dzorwulu/",
+    "source": "areas/dzorwulu/index.html",
+    "title": "Plumber in Dzorwulu | RILL",
+    "description": "RILL reviews plumbing service requests in Dzorwulu as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/abelenkpe/",
+    "source": "areas/abelenkpe/index.html",
+    "title": "Plumber in Abelenkpe | RILL",
+    "description": "RILL reviews plumbing service requests in Abelenkpe as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kanda/",
+    "source": "areas/kanda/index.html",
+    "title": "Plumber in Kanda | RILL",
+    "description": "RILL reviews plumbing service requests in Kanda as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/nima/",
+    "source": "areas/nima/index.html",
+    "title": "Plumber in Nima | RILL",
+    "description": "RILL reviews plumbing service requests in Nima as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/maamobi/",
+    "source": "areas/maamobi/index.html",
+    "title": "Plumber in Maamobi | RILL",
+    "description": "RILL reviews plumbing service requests in Maamobi as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/asylum-down/",
+    "source": "areas/asylum-down/index.html",
+    "title": "Plumber in Asylum Down | RILL",
+    "description": "RILL reviews plumbing service requests in Asylum Down as part of Central Accra & Prime Metropolitan Enclaves. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/shiashie/",
+    "source": "areas/shiashie/index.html",
+    "title": "Plumber in Shiashie | RILL",
+    "description": "RILL reviews plumbing service requests in Shiashie as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/american-house/",
+    "source": "areas/american-house/index.html",
+    "title": "Plumber in American House | RILL",
+    "description": "RILL reviews plumbing service requests in American House as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/adjiringanor/",
+    "source": "areas/adjiringanor/index.html",
+    "title": "Plumber in Adjiringanor | RILL",
+    "description": "RILL reviews plumbing service requests in Adjiringanor as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/trassaco-valley/",
+    "source": "areas/trassaco-valley/index.html",
+    "title": "Plumber in Trassaco Valley | RILL",
+    "description": "RILL reviews plumbing service requests in Trassaco Valley as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ogbojo/",
+    "source": "areas/ogbojo/index.html",
+    "title": "Plumber in Ogbojo | RILL",
+    "description": "RILL reviews plumbing service requests in Ogbojo as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mempeasem/",
+    "source": "areas/mempeasem/index.html",
+    "title": "Plumber in Mempeasem | RILL",
+    "description": "RILL reviews plumbing service requests in Mempeasem as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/okponglo/",
+    "source": "areas/okponglo/index.html",
+    "title": "Plumber in Okponglo | RILL",
+    "description": "RILL reviews plumbing service requests in Okponglo as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/legon-university-of-ghana/",
+    "source": "areas/legon-university-of-ghana/index.html",
+    "title": "Plumber in Legon (University of Ghana) | RILL",
+    "description": "RILL reviews plumbing service requests in Legon (University of Ghana) as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/agbogba/",
+    "source": "areas/agbogba/index.html",
+    "title": "Plumber in Agbogba | RILL",
+    "description": "RILL reviews plumbing service requests in Agbogba as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ashongman/",
+    "source": "areas/ashongman/index.html",
+    "title": "Plumber in Ashongman | RILL",
+    "description": "RILL reviews plumbing service requests in Ashongman as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ashongman-estates/",
+    "source": "areas/ashongman-estates/index.html",
+    "title": "Plumber in Ashongman Estates | RILL",
+    "description": "RILL reviews plumbing service requests in Ashongman Estates as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kwabenya/",
+    "source": "areas/kwabenya/index.html",
+    "title": "Plumber in Kwabenya | RILL",
+    "description": "RILL reviews plumbing service requests in Kwabenya as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/atomic/",
+    "source": "areas/atomic/index.html",
+    "title": "Plumber in Atomic | RILL",
+    "description": "RILL reviews plumbing service requests in Atomic as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/dome/",
+    "source": "areas/dome/index.html",
+    "title": "Plumber in Dome | RILL",
+    "description": "RILL reviews plumbing service requests in Dome as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/taifa/",
+    "source": "areas/taifa/index.html",
+    "title": "Plumber in Taifa | RILL",
+    "description": "RILL reviews plumbing service requests in Taifa as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/parakuo-estates/",
+    "source": "areas/parakuo-estates/index.html",
+    "title": "Plumber in Parakuo Estates | RILL",
+    "description": "RILL reviews plumbing service requests in Parakuo Estates as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/westlands/",
+    "source": "areas/westlands/index.html",
+    "title": "Plumber in Westlands | RILL",
+    "description": "RILL reviews plumbing service requests in Westlands as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/christian-village/",
+    "source": "areas/christian-village/index.html",
+    "title": "Plumber in Christian Village | RILL",
+    "description": "RILL reviews plumbing service requests in Christian Village as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kissieman/",
+    "source": "areas/kissieman/index.html",
+    "title": "Plumber in Kissieman | RILL",
+    "description": "RILL reviews plumbing service requests in Kissieman as part of East Legon & Northern Upscale Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/mile-7/",
+    "source": "areas/mile-7/index.html",
+    "title": "Plumber in Mile 7 | RILL",
+    "description": "RILL reviews plumbing service requests in Mile 7 as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/abeka/",
+    "source": "areas/abeka/index.html",
+    "title": "Plumber in Abeka | RILL",
+    "description": "RILL reviews plumbing service requests in Abeka as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tesano/",
+    "source": "areas/tesano/index.html",
+    "title": "Plumber in Tesano | RILL",
+    "description": "RILL reviews plumbing service requests in Tesano as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/alajo/",
+    "source": "areas/alajo/index.html",
+    "title": "Plumber in Alajo | RILL",
+    "description": "RILL reviews plumbing service requests in Alajo as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/kotobabi/",
+    "source": "areas/kotobabi/index.html",
+    "title": "Plumber in Kotobabi | RILL",
+    "description": "RILL reviews plumbing service requests in Kotobabi as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/pig-farm/",
+    "source": "areas/pig-farm/index.html",
+    "title": "Plumber in Pig Farm | RILL",
+    "description": "RILL reviews plumbing service requests in Pig Farm as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/new-town/",
+    "source": "areas/new-town/index.html",
+    "title": "Plumber in New Town | RILL",
+    "description": "RILL reviews plumbing service requests in New Town as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/nii-boi-town/",
+    "source": "areas/nii-boi-town/index.html",
+    "title": "Plumber in Nii Boi Town | RILL",
+    "description": "RILL reviews plumbing service requests in Nii Boi Town as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ofankor/",
+    "source": "areas/ofankor/index.html",
+    "title": "Plumber in Ofankor | RILL",
+    "description": "RILL reviews plumbing service requests in Ofankor as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ofankor-barrier/",
+    "source": "areas/ofankor-barrier/index.html",
+    "title": "Plumber in Ofankor Barrier | RILL",
+    "description": "RILL reviews plumbing service requests in Ofankor Barrier as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tantra-hill/",
+    "source": "areas/tantra-hill/index.html",
+    "title": "Plumber in Tantra Hill | RILL",
+    "description": "RILL reviews plumbing service requests in Tantra Hill as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tabora/",
+    "source": "areas/tabora/index.html",
+    "title": "Plumber in Tabora | RILL",
+    "description": "RILL reviews plumbing service requests in Tabora as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/chantan/",
+    "source": "areas/chantan/index.html",
+    "title": "Plumber in Chantan | RILL",
+    "description": "RILL reviews plumbing service requests in Chantan as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/sowutuom/",
+    "source": "areas/sowutuom/index.html",
+    "title": "Plumber in Sowutuom | RILL",
+    "description": "RILL reviews plumbing service requests in Sowutuom as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/pokuase/",
+    "source": "areas/pokuase/index.html",
+    "title": "Plumber in Pokuase | RILL",
+    "description": "RILL reviews plumbing service requests in Pokuase as part of Northwestern Highway & Suburban Expansion. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/zongo-junction/",
+    "source": "areas/zongo-junction/index.html",
+    "title": "Plumber in Zongo Junction | RILL",
+    "description": "RILL reviews plumbing service requests in Zongo Junction as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ritz-junction/",
+    "source": "areas/ritz-junction/index.html",
+    "title": "Plumber in Ritz Junction | RILL",
+    "description": "RILL reviews plumbing service requests in Ritz Junction as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/adenta-housing-down/",
+    "source": "areas/adenta-housing-down/index.html",
+    "title": "Plumber in Adenta Housing Down | RILL",
+    "description": "RILL reviews plumbing service requests in Adenta Housing Down as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/frafraha/",
+    "source": "areas/frafraha/index.html",
+    "title": "Plumber in Frafraha | RILL",
+    "description": "RILL reviews plumbing service requests in Frafraha as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/new-legon/",
+    "source": "areas/new-legon/index.html",
+    "title": "Plumber in New Legon | RILL",
+    "description": "RILL reviews plumbing service requests in New Legon as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ashiyie/",
+    "source": "areas/ashiyie/index.html",
+    "title": "Plumber in Ashiyie | RILL",
+    "description": "RILL reviews plumbing service requests in Ashiyie as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/amrahia/",
+    "source": "areas/amrahia/index.html",
+    "title": "Plumber in Amrahia | RILL",
+    "description": "RILL reviews plumbing service requests in Amrahia as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/ashaley-botwe/",
+    "source": "areas/ashaley-botwe/index.html",
+    "title": "Plumber in Ashaley Botwe | RILL",
+    "description": "RILL reviews plumbing service requests in Ashaley Botwe as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/oyarifa/",
+    "source": "areas/oyarifa/index.html",
+    "title": "Plumber in Oyarifa | RILL",
+    "description": "RILL reviews plumbing service requests in Oyarifa as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/teiman/",
+    "source": "areas/teiman/index.html",
+    "title": "Plumber in Teiman | RILL",
+    "description": "RILL reviews plumbing service requests in Teiman as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/abokobi/",
+    "source": "areas/abokobi/index.html",
+    "title": "Plumber in Abokobi | RILL",
+    "description": "RILL reviews plumbing service requests in Abokobi as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/pantang/",
+    "source": "areas/pantang/index.html",
+    "title": "Plumber in Pantang | RILL",
+    "description": "RILL reviews plumbing service requests in Pantang as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/danfa/",
+    "source": "areas/danfa/index.html",
+    "title": "Plumber in Danfa | RILL",
+    "description": "RILL reviews plumbing service requests in Danfa as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/otinibi/",
+    "source": "areas/otinibi/index.html",
+    "title": "Plumber in Otinibi | RILL",
+    "description": "RILL reviews plumbing service requests in Otinibi as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/oyibi/",
+    "source": "areas/oyibi/index.html",
+    "title": "Plumber in Oyibi | RILL",
+    "description": "RILL reviews plumbing service requests in Oyibi as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/apollonia/",
+    "source": "areas/apollonia/index.html",
+    "title": "Plumber in Apollonia | RILL",
+    "description": "RILL reviews plumbing service requests in Apollonia as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/dodowa/",
+    "source": "areas/dodowa/index.html",
+    "title": "Plumber in Dodowa | RILL",
+    "description": "RILL reviews plumbing service requests in Dodowa as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/valley-view-area/",
+    "source": "areas/valley-view-area/index.html",
+    "title": "Plumber in Valley View area | RILL",
+    "description": "RILL reviews plumbing service requests in Valley View area as part of Northeastern Corridor & Foothills. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/labadi-la/",
+    "source": "areas/labadi-la/index.html",
+    "title": "Plumber in Labadi (La) | RILL",
+    "description": "RILL reviews plumbing service requests in Labadi (La) as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/tse-addo/",
+    "source": "areas/tse-addo/index.html",
+    "title": "Plumber in Tse Addo | RILL",
+    "description": "RILL reviews plumbing service requests in Tse Addo as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/trade-fair/",
+    "source": "areas/trade-fair/index.html",
+    "title": "Plumber in Trade Fair | RILL",
+    "description": "RILL reviews plumbing service requests in Trade Fair as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/teshie/",
+    "source": "areas/teshie/index.html",
+    "title": "Plumber in Teshie | RILL",
+    "description": "RILL reviews plumbing service requests in Teshie as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/teshie-nungua-estates/",
+    "source": "areas/teshie-nungua-estates/index.html",
+    "title": "Plumber in Teshie-Nungua Estates | RILL",
+    "description": "RILL reviews plumbing service requests in Teshie-Nungua Estates as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/nungua/",
+    "source": "areas/nungua/index.html",
+    "title": "Plumber in Nungua | RILL",
+    "description": "RILL reviews plumbing service requests in Nungua as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/baatsona/",
+    "source": "areas/baatsona/index.html",
+    "title": "Plumber in Baatsona | RILL",
+    "description": "RILL reviews plumbing service requests in Baatsona as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/sakumono/",
+    "source": "areas/sakumono/index.html",
+    "title": "Plumber in Sakumono | RILL",
+    "description": "RILL reviews plumbing service requests in Sakumono as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/coca-cola-roundabout/",
+    "source": "areas/coca-cola-roundabout/index.html",
+    "title": "Plumber in Coca Cola Roundabout | RILL",
+    "description": "RILL reviews plumbing service requests in Coca Cola Roundabout as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/palace-mall-flower-pot-area/",
+    "source": "areas/palace-mall-flower-pot-area/index.html",
+    "title": "Plumber in Palace Mall / Flower Pot area | RILL",
+    "description": "RILL reviews plumbing service requests in Palace Mall / Flower Pot area as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/manet/",
+    "source": "areas/manet/index.html",
+    "title": "Plumber in Manet | RILL",
+    "description": "RILL reviews plumbing service requests in Manet as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/community-18/",
+    "source": "areas/community-18/index.html",
+    "title": "Plumber in Community 18 | RILL",
+    "description": "RILL reviews plumbing service requests in Community 18 as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/community-19/",
+    "source": "areas/community-19/index.html",
+    "title": "Plumber in Community 19 | RILL",
+    "description": "RILL reviews plumbing service requests in Community 19 as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/community-20/",
+    "source": "areas/community-20/index.html",
+    "title": "Plumber in Community 20 | RILL",
+    "description": "RILL reviews plumbing service requests in Community 20 as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/lashibi/",
+    "source": "areas/lashibi/index.html",
+    "title": "Plumber in Lashibi | RILL",
+    "description": "RILL reviews plumbing service requests in Lashibi as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "areas/klagon/",
+    "source": "areas/klagon/index.html",
+    "title": "Plumber in Klagon | RILL",
+    "description": "RILL reviews plumbing service requests in Klagon as part of Spintex, Coastal-East & Tema Industrial Belt. Availability, route and travel are confirmed before a visit is accepted.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "projects/",
+    "source": "projects/index.html",
+    "title": "RILL Projects & Technical Work | RILL",
+    "description": "RILL's plumbing project work for new builds, first fix, second fix, renovations, extensions and property upgrades.",
+    "bodyClass": "rill-inner-page",
+    "needsBooking": false
+  },
+  {
+    "route": "rill360/",
+    "source": "rill360/index.html",
+    "title": "RILL360 Membership | Complete Property Care by RILL",
+    "description": "Build a personalised RILL360 Home or Business membership with planned maintenance, member benefits, loyalty credits and a free property planner.",
+    "bodyClass": "rill-inner-page rill360-page",
+    "needsBooking": false
+  }
+]
