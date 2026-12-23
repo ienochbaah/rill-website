@@ -1530,8 +1530,8 @@
   {
     "route": "divisions/plumbing/",
     "source": "divisions/plumbing/index.html",
-    "title": "RILL Plumbing | Property & Commercial Plumbing",
-    "description": "Plumbing repairs, installations, maintenance, drainage, water systems and project work for properties and businesses.",
+    "title": "RILL Plumbing | Plumbing Repairs & Installations",
+    "description": "Plumbing repairs, installations, drainage, water systems, renovations and project plumbing for homes, estates and businesses.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -2058,8 +2058,8 @@
   {
     "route": "services/plumbing/plumbing-maintenance/",
     "source": "services/plumbing/plumbing-maintenance/index.html",
-    "title": "RILL360 Plumbing Maintenance | Estates & Commercial Buildings",
-    "description": "Scheduled plumbing maintenance for estates, apartment blocks and commercial buildings. Homeowners can book one RILL Plumbing Check.",
+    "title": "Plumbing Maintenance | RILL",
+    "description": "Planned plumbing inspections and upkeep for water supply, tanks, pumps, fixtures and drainage systems.",
     "bodyClass": "",
     "needsBooking": false
   },
