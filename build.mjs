@@ -69,8 +69,8 @@ await fs.mkdir(path.join(DIST, "assets"), { recursive: true });
 
 await fs.copyFile(path.join(ROOT, "assets/rill-config.js"), path.join(DIST, "assets/rill-config.js"));
 const pricing = JSON.parse(await fs.readFile(path.join(SRC, "data/pricing.json"), "utf8"));
-await fs.writeFile(path.join(DIST, "assets/pricing.json"), JSON.stringify(pricing, null, 2) + "\\n", "utf8");
-await fs.writeFile(path.join(DIST, "assets/rill-pricing.js"), "window.RILL_PRICING = " + JSON.stringify(pricing) + ";\\n", "utf8");
+await fs.writeFile(path.join(DIST, "assets/pricing.json"), JSON.stringify(pricing, null, 2) + "\n", "utf8");
+await fs.writeFile(path.join(DIST, "assets/rill-pricing.js"), "window.RILL_PRICING = " + JSON.stringify(pricing) + ";\n", "utf8");
 await fs.copyFile(path.join(SRC, "data/services.json"), path.join(DIST, "assets/services.json"));
 
 const footer = (await fs.readFile(path.join(SRC, "footer.html"), "utf8")).replaceAll("{{BASE}}", BASE);
