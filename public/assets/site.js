@@ -158,7 +158,7 @@ if((a.getAttribute("href")||"").indexOf("tel:")===0){a.textContent="Call RILL";r
 if((a.getAttribute("href")||"").indexOf("rill360/index.html")>-1){a.textContent="Book RILL";return;}
 a.href="/rill-website/book/index.html";a.textContent="Book RILL";
 });
-document.querySelectorAll(".rill-footer-ctas").forEach(function(x){x.innerHTML='<a href="tel:+233531399010">Call RILL</a><a href="/rill-website/rill360/#r360-estimator">Get my estimate</a><a href="/rill-website/rill360/#r360-homeowner">Book a Plumbing Check</a>';});
+document.querySelectorAll(".rill-footer-ctas").forEach(function(x){x.innerHTML='<a href="tel:+233531399010">Call RILL</a><a href="/rill-website/book/index.html">Book RILL</a>';});
 var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),node;
 while((node=walker.nextNode())){if(node.parentElement&&/^(SCRIPT|STYLE|INPUT|TEXTAREA|OPTION)$/i.test(node.parentElement.tagName))continue;node.nodeValue=node.nodeValue.replace(/(?:\+?233[\s-]*53[\s-]*139[\s-]*9010|0531[\s-]*399[\s-]*010)/g,"Call RILL");}
 if(!isBook){
