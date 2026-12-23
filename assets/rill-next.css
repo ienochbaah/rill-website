@@ -103,3 +103,54 @@ body{padding-bottom:76px}
 .rn-area-card[hidden]{display:none}
 @media(max-width:760px){.rn-area-items{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.rn-area-card{font-size:12px;padding:10px}}
 @media(max-width:420px){.rn-area-items{grid-template-columns:1fr}}
+
+/* RILL navigation and care checker system */
+.site-header .brand{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0}
+.site-header .brand-wordmark{display:block;width:clamp(138px,15vw,168px);height:auto}
+.site-header .brand-desc{display:block;max-width:290px;font-size:8px;letter-spacing:.085em;line-height:1.45;font-weight:850;color:#52606c;white-space:normal}
+.rill-header-inner .rill-header-cta{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:#111820;color:#fff;text-decoration:none;font-weight:850;border-radius:4px;white-space:nowrap}
+.rill-header-inner .rill-nav{align-items:center;gap:clamp(12px,1.7vw,24px)}
+.rill-nav>a,.rn-nav-group>summary{font-size:13px;font-weight:750;color:#1c2832;text-decoration:none;cursor:pointer;list-style:none}
+.rn-nav-group{position:relative}
+.rn-nav-group>summary::-webkit-details-marker{display:none}
+.rn-nav-group>summary:after{content:"⌄";font-size:12px;margin-left:6px;color:#6c7882}
+.rn-nav-submenu{display:none;position:absolute;top:calc(100% + 12px);left:0;min-width:230px;padding:9px;background:#fff;border:1px solid #e2e7eb;box-shadow:0 16px 34px #0a172222;z-index:150;flex-direction:column;gap:2px}
+.rn-nav-group[open] .rn-nav-submenu{display:flex}
+.rn-nav-submenu a{display:flex;justify-content:space-between;gap:12px;padding:10px 11px;color:#17212a;text-decoration:none;font-size:13px;font-weight:750;border-radius:3px}
+.rn-nav-submenu a:hover{background:#f1f5f8}
+.rn-nav-submenu small{font-size:10px;color:#64717c;font-weight:600;white-space:nowrap}
+.rn-menu-toggle{border-radius:4px}
+.rill-footer-brand .brand-wordmark{width:145px;height:auto}
+.rill-footer-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.rill-footer-ctas a{display:inline-flex;padding:11px 15px;background:#111820;color:#fff;text-decoration:none;font-size:13px;font-weight:800;border-radius:3px}
+.rill-footer-ctas a:first-child{background:transparent;color:inherit;border:1px solid #87919a}
+.rill-mobile-cta{display:none!important}
+.rn-care-checker{max-width:900px;padding:clamp(18px,3vw,32px);background:#fff;border:1px solid #e1e7ec;border-radius:6px}
+.rn-care-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rn-care-fields label{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:800}
+.rn-care-fields select{width:100%;min-height:48px;padding:10px 12px;border:1px solid #cfd8df;background:#fff;color:#17212a;border-radius:4px}
+.rn-care-systems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0;padding:18px;border:1px solid #e1e7ec}
+.rn-care-systems legend{padding:0 8px;font-size:14px;font-weight:850}
+.rn-care-systems label{display:flex;align-items:center;gap:9px;font-size:13px;color:#394854}
+.rn-care-systems input{accent-color:#2678bd;width:17px;height:17px}
+.rn-care-result{margin:20px 0;padding:20px;background:#f2f6f9;border-left:3px solid var(--rn-blue);min-height:90px}
+.rn-care-result>b{display:block;font-size:18px;line-height:1.35}
+.rn-care-result p{color:#586570;line-height:1.6;margin:9px 0 0}
+#rn-care-book:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:850px){
+.rill-header-inner .rill-nav{display:none;align-items:stretch;max-height:calc(100vh - 110px);overflow-y:auto;gap:6px}
+.rill-header-inner .rill-nav.rn-nav-open{display:flex!important}
+.rill-header-inner .rill-nav>a,.rn-nav-group>summary{display:block;padding:12px 10px;border-bottom:1px solid #edf0f2;font-size:14px}
+.rn-nav-group{width:100%}
+.rn-nav-submenu{display:flex;position:static;min-width:0;padding:3px 0 8px 13px;border:0;box-shadow:none;gap:0}
+.rn-nav-submenu a{padding:9px 10px}
+.rn-nav-group:not([open]) .rn-nav-submenu{display:none}
+.rill-header-inner .rill-header-cta{margin-left:auto}
+}
+@media(max-width:600px){
+.site-header .brand-wordmark{width:128px}
+.site-header .brand-desc{font-size:7px;max-width:200px;letter-spacing:.045em}
+.rill-header-inner .rill-header-cta{padding:11px 13px;font-size:12px}
+.rn-care-fields,.rn-care-systems{grid-template-columns:1fr}
+.rn-care-checker>.rn-btn{width:100%;justify-content:center}
+}
