@@ -290,8 +290,8 @@
   {
     "route": "pricing-guide/",
     "source": "pricing-guide/index.html",
-    "title": "Pricing & Quotations Guide | RILL",
-    "description": "How RILL prices work: initial enquiry, information required, when an assessment is necessary, how scope is established, materials and labour, logistics, quotation validity, variations and approval.",
+    "title": "RILL360 Pricing Guide | Estates, Commercial & Plumbing Check",
+    "description": "Published RILL360 estate and commercial maintenance prices, RILL Plumbing Check one-off prices, commercial audit fees and travel allowance policy.",
     "bodyClass": "",
     "needsBooking": false
   },
@@ -458,8 +458,8 @@
   {
     "route": "property-assessment/",
     "source": "property-assessment/index.html",
-    "title": "Request a Property Assessment | Book RILL",
-    "description": "Request a property or plumbing assessment through RILL Booking.",
+    "title": "Commercial Plumbing Audit | RILL",
+    "description": "Commercial Plumbing Audit pricing from GHS 500, including inspection, photo report, priced priority list and travel allowance included.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -578,8 +578,8 @@
   {
     "route": "industries/commercial/",
     "source": "industries/commercial/index.html",
-    "title": "Commercial Properties | RILL",
-    "description": "Offices, shops and commercial buildings where downtime has a direct cost and where work often has to fit around trading hours.",
+    "title": "Commercial Building Maintenance | RILL360",
+    "description": "Washroom uptime and planned plumbing maintenance for offices, schools, clinics, churches, restaurants, hotels, retail buildings and warehouses.",
     "bodyClass": "",
     "needsBooking": false
   },
@@ -650,8 +650,8 @@
   {
     "route": "corporate-enquiries/",
     "source": "corporate-enquiries/index.html",
-    "title": "Corporate & Property Management Enquiries | RILL",
-    "description": "Corporate, portfolio and property management enquiries for RILL plumbing support.",
+    "title": "Estates & Commercial Enquiries | RILL360",
+    "description": "Request a RILL360 estimate for estates, apartment blocks and commercial buildings, or book a Commercial Plumbing Audit.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -715,7 +715,7 @@
     "route": "areas/",
     "source": "areas/index.html",
     "title": "RILL Coverage Areas | Travel Allowance Included",
-    "description": "Select your area to receive a final estimate with travel allowance included for covered locations up to 50km from Kasoa. Other areas require confirmation.",
+    "description": "Select your area to receive an estimate with travel allowance included for covered locations up to 50km from Kasoa.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -2122,8 +2122,8 @@
   {
     "route": "projects/",
     "source": "projects/index.html",
-    "title": "RILL Projects & Technical Work | RILL",
-    "description": "RILL's plumbing project work for new builds, first fix, second fix, renovations, extensions and property upgrades.",
+    "title": "Plumbing Projects | RILL",
+    "description": "First fix, second fix, installations, renovations and property plumbing projects. Final quotations include travel allowance for covered areas.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -2131,7 +2131,7 @@
     "route": "rill360/",
     "source": "rill360/index.html",
     "title": "RILL360 | Property Maintenance for Estates & Commercial Buildings",
-    "description": "Scheduled property maintenance for estates, apartment blocks and commercial buildings. Homeowners can book one RILL Plumbing Check. Travel allowance included in estimates for covered areas.",
+    "description": "Scheduled property maintenance for estates, apartment blocks and commercial buildings. Homeowners can book one RILL Plumbing Check.",
     "bodyClass": "rill-inner-page rill360-page",
     "needsBooking": false
   }
