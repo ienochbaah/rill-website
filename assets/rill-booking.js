@@ -15,19 +15,19 @@ function init(){
   if(!selected.length){status.textContent="Please select at least one service.";return;}
   var rates=(window.RILL_PRICING&&window.RILL_PRICING.rates)||[];
   var chosen=rates.filter(function(x){return selected.indexOf(x.label)!==-1;});
-  var area=document.getElementById("rill-area"),opt=area&&area.options[area.selectedIndex],travel=opt&&opt.dataset.fee?Number(opt.dataset.fee):0;
+  var area=document.getElementById("rill-area-search"),areaName=area?area.value.trim():"",travelConfig=window.RILL360_CONFIG||{},zone=null;["zone1","zone2","zone3","zone4"].some(function(z){if((travelConfig.areas&&travelConfig.areas[z]||[]).some(function(n){return n.toLowerCase()===areaName.toLowerCase();})){zone=z;return true;}return false;});var travel=zone?Number(travelConfig.travelAllowancePerVisit[zone]||0):0,areaKnown=!!zone;
   var known=chosen.filter(function(x){return x.low!=null;});
-  var low=known.reduce(function(n,x){return n+Number(x.low||0);},0)+travel;
-  var high=known.reduce(function(n,x){return n+Number(x.high==null?x.low:x.high||0);},0)+travel;
+  var low=known.reduce(function(n,x){return n+Number(x.low||0);},0)+(areaKnown?travel:0);
+  var high=known.reduce(function(n,x){return n+Number(x.high==null?x.low:x.high||0);},0)+(areaKnown?travel:0);
   var hasQuote=chosen.some(function(x){return x.low==null;});
   var payload={
    name:val("rill-name"),phone:val("rill-phone"),email:val("rill-email")||null,
    request_type:val("rill-request-type")||"Book a service",
    service:selected.join(", "),selected_services:chosen.map(function(x){return {id:x.id,label:x.label,group:x.group,low:x.low,high:x.high};}),
-   property_type:val("rill-property")||null,location:val("rill-area"),address:val("rill-address"),
-   preferred_time:val("rill-time"),description:val("rill-description"),
-   preferred_date:val("rill-date")||null,estimate_low:low,estimate_high:hasQuote?null:high,
-   location_fee:travel,estimate_label:hasQuote?"Indicative subtotal plus quotation after review":"Indicative combined service estimate"
+   property_type:val("rill-property")||null,location:areaName||null,address:val("rill-address"),
+   preferred_time:val("rill-time"),description:val("rill-description")+"\nTravel zone: "+(zone||"custom_or_unlisted"),
+   preferred_date:val("rill-date")||null,estimate_low:areaKnown?low:null,estimate_high:hasQuote||!areaKnown?null:high,
+   location_fee:areaKnown?travel:0,estimate_label:hasQuote?(known.length&&areaKnown?"Indicative subtotal plus quotation after review; travel allowance included":"Quotation after area confirmation; travel allowance included"):(areaKnown?"Indicative combined service estimate; travel allowance included":"Estimate pending area confirmation")
   };
   if(!form.reportValidity())return;
   button.disabled=true;button.textContent="Sending request…";status.textContent="Submitting your request securely to RILL…";
