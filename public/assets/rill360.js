@@ -101,7 +101,7 @@ window.RILL360_BOOT=function(){
   var name=document.getElementById("r360-name").value.trim(),phone=document.getElementById("r360-phone").value.trim(),consent=document.getElementById("r360-consent").checked;
   if(!name||!phone||!consent||!area.value){status.textContent="Please enter your name, phone number, select an area and agree to be contacted.";return}
   if(!latest||(!latest.result.ok&&!latest.result.custom)){status.textContent="Please complete the property details first.";return}
-  var msg=summary();status.textContent="Opening WhatsApp with your request summary. Please send the message to complete your enquiry.";
+  var msg=summary(),customerEstimate=latest.result.ok?money(latest.result.price)+(latest.type==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation / area confirmation";status.textContent="Your estimate: "+customerEstimate+". Travel allowance included. Opening WhatsApp with your request summary; send the message to complete your enquiry.";
   window.open("https://wa.me/233531399010?text="+encodeURIComponent(msg),"_blank","noopener");
  });
  root.querySelectorAll("#r360-issues input").forEach(function(x){x.addEventListener("change",update)});
