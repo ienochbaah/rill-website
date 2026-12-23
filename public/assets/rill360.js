@@ -120,9 +120,6 @@ window.RILL360_BOOT=function(){
    var base=cfgClient.supabaseUrl.replace(/\/+$/,"");
    var response=await fetch(base+"/rest/v1/booking_requests",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfgClient.supabaseAnonKey,"Prefer":"return=minimal"},body:JSON.stringify(payload)});
    if(!response.ok)throw new Error("Request could not be saved ("+response.status+").");
-   var rows=await response.json(),saved=rows&&rows[0];if(!saved||!saved.id)throw new Error("RILL did not return a request reference.");
-   var reference="RILL-"+new Date(saved.created_at||Date.now()).toISOString().slice(0,10).replace(/-/g,"")+"-"+saved.id.replace(/-/g,"").slice(-6).toUpperCase();
-   
    var customerEstimate=d.ok?money(d.price)+(customerType==="homeowner"?" one-off":(document.getElementById("r360-audit")&&document.getElementById("r360-audit").value!=="agreement"?" one-off":"/month")):"Custom quotation after RILL review";
    status.textContent="Request received by RILL. Estimate: "+customerEstimate+". The final confirmed price will include one flat travel allowance for covered areas. This is not an appointment confirmation; RILL will review the details and contact you to confirm the next step.";
    send.textContent="Request received ✓";
