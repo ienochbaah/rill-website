@@ -810,3 +810,22 @@ a.founder:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-r
 .rill-price-row strong{color:#1b5688;text-align:right;font-variant-numeric:tabular-nums}
 .rill-price-row small{grid-column:1/-1;color:#6a716a;font-size:12px}
 @media(max-width:760px){.rill-book-layout .rill-service-grid{grid-template-columns:1fr}.rill-price-row{grid-template-columns:1fr}.rill-price-row strong{text-align:left}}
+
+
+/* RILL navigation and mobile actions: customer-first responsive controls */
+@media(max-width:700px){
+.site-header{position:relative;z-index:100}
+.rill-header-inner{position:relative;gap:8px}
+.rill-header-inner .brand{min-width:0;gap:8px;flex:1}
+.rill-header-inner .brand-wordmark{width:76px}
+.rill-header-inner .brand-desc{display:block;max-width:112px;font-size:6.5px;line-height:1.35;letter-spacing:.08em}
+.rill-header-cta{padding:9px 10px;font-size:11px;white-space:nowrap}
+.rn-menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:38px;height:38px;padding:8px;border:1px solid rgba(255,255,255,.28);border-radius:5px;background:transparent;cursor:pointer;flex:0 0 auto}
+.rn-menu-toggle span{display:block;width:100%;height:2px;background:#fff;border-radius:2px}
+.rill-nav.rn-nav-open{display:flex;position:absolute;top:calc(100% - 1px);left:0;right:0;max-height:calc(100vh - 76px);overflow:auto;flex-direction:column;align-items:stretch;gap:0;padding:12px 18px 18px;background:#070B05;border-top:1px solid rgba(255,255,255,.13);box-shadow:0 16px 24px rgba(0,0,0,.25)}
+.rill-nav.rn-nav-open>a,.rill-nav.rn-nav-open .rn-nav-group>summary{display:block;padding:12px 4px;font-size:14px;color:#fff}
+.rill-nav.rn-nav-open .rn-nav-submenu{display:flex;flex-direction:column;padding:4px 12px 10px;gap:10px}
+}
+@media(min-width:701px){.rn-menu-toggle{display:none}}
+#rn-site-actions{display:none}
+@media(max-width:700px){#rn-site-actions{display:grid;grid-template-columns:1fr 1fr;position:fixed;z-index:120;left:0;right:0;bottom:0;padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:9px;background:rgba(7,11,5,.98);border-top:1px solid rgba(255,255,255,.14)}#rn-site-actions a{text-align:center;padding:13px 10px;border-radius:6px;font-size:12px;font-weight:850;text-decoration:none}#rn-site-actions .rn-call-action{border:1px solid rgba(255,255,255,.3);color:#fff}#rn-site-actions .rn-book-action{background:#3E79B8;color:#fff}}
