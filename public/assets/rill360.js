@@ -79,7 +79,7 @@ window.RILL360_BOOT=function(){
    if(wash>3)base=cfg.homeownerCheck.washrooms[3]+(wash-3)*cfg.homeownerCheck.extraWashroom;
    var basePrice=base,adders=(kitchens-1)*cfg.homeownerCheck.extraKitchen+(annex?cfg.homeownerCheck.annex:0)+(cctv?cfg.homeownerCheck.cctvAddonDuringCheckFrom:0);
    base+=adders;
-   result={ok:true,price:base+zoneFee,basePrice:basePrice,adders:adders,travelPerVisit:zoneFee,visitsPerMonth:1,internalTravel:zoneFee,plan:"RILL Plumbing Check",html:"<ul class='included'><li>Whole-home plumbing check and minor tightening during the visit.</li><li>Photo report within 24 hours and priced priority list.</li><li>10% off eligible repair labour approved within 14 days.</li><li>GHS 100 booking deposit, credited toward the final price.</li><li>No subscription. One clear check.</li></ul>",note:"Materials and replacement parts are separate. No repair begins without your approval and price."}
+   result={ok:true,price:base+zoneFee,basePrice:basePrice,adders:adders,travelPerVisit:zoneFee,visitsPerMonth:1,internalTravel:zoneFee,plan:"RILL Plumbing Check",html:"<ul class='included'><li>Whole-home plumbing check and minor tightening during the visit.</li><li>Photo report within 24 hours and priced priority list.</li><li>Repairs identified during the check are quoted separately.</li><li>GHS 100 booking deposit, credited toward the final price.</li><li>No subscription. One clear check.</li></ul>",note:"Materials and replacement parts are separate. No repair begins without your approval and price."}
   }
   latest={type:t,zone:z,area:area.value,result:result,fee:zoneFee};
   planName.textContent=result.plan|| (result.custom?"Custom quotation / confirmation":"Select your area");
