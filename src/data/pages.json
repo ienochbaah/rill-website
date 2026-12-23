@@ -10,8 +10,8 @@
   {
     "route": "",
     "source": "home.html",
-    "title": "RILL | Whenever you need it, go RILL",
-    "description": "Plumbing, electrical and cooling support for homes and businesses in Greater Accra and Kasoa-area communities. Tell RILL what you need and request a service online.",
+    "title": "RILL | Property Maintenance for Estates, Businesses & Homes",
+    "description": "RILL360 property maintenance for estates, apartment blocks and commercial buildings, plus the one-off RILL Plumbing Check for homeowners.",
     "bodyClass": "rill-home-active",
     "needsBooking": false
   },
@@ -250,16 +250,16 @@
   {
     "route": "emergency-support/",
     "source": "emergency-support/index.html",
-    "title": "Urgent Plumbing Support | Call RILL",
-    "description": "Urgent plumbing requests in RILL's service areas. Call to check technician availability or send an online emergency request.",
+    "title": "RILL Emergency Support | 24-Hour Emergency Availability",
+    "description": "24-hour emergency availability for urgent plumbing faults. Active RILL360 estate and commercial clients receive Priority Response.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
   {
     "route": "faqs/",
     "source": "faqs/index.html",
-    "title": "RILL FAQs | Booking, pricing and service questions",
-    "description": "Answers to common questions about RILL services, booking, pricing, locations and RILL Care.",
+    "title": "RILL FAQs | RILL360 & Plumbing Check",
+    "description": "Answers about estate and commercial maintenance agreements, Priority Response, travel allowance, audits, CCTV and the RILL Plumbing Check.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -314,8 +314,8 @@
   {
     "route": "service-standard/",
     "source": "service-standard/index.html",
-    "title": "The RILL Service Standard | Clear, considered work",
-    "description": "The service commitments RILL aims to bring to every customer interaction and plumbing job.",
+    "title": "RILL Service Standard | Clear Scope & Approval",
+    "description": "RILL service standards for scheduled inspection, minor fixes, photo reporting, travel allowance and approval before major works.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -466,16 +466,16 @@
   {
     "route": "property-maintenance/",
     "source": "property-maintenance/index.html",
-    "title": "Property Maintenance | RILL · Plumbing maintenance requests",
-    "description": "RILL property maintenance requests for plumbing checks, repairs and planned work. Other divisions are not yet operational.",
+    "title": "RILL360 | Property Maintenance for Estates & Commercial Buildings",
+    "description": "Commercial-first scheduled maintenance for estates, apartment blocks and commercial buildings. One clear Plumbing Check for homeowners.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
   {
     "route": "book/",
     "source": "book/index.html",
-    "title": "Book RILL Plumbing",
-    "description": "Book a plumbing repair, installation or maintenance visit with RILL.",
+    "title": "Book RILL Plumbing | Travel Allowance Included",
+    "description": "Request a plumbing repair, installation, inspection or project estimate. Select your area to see one combined estimate with travel allowance included.",
     "bodyClass": "rill-inner-page rill-booking-page",
     "needsBooking": true
   },
@@ -490,8 +490,8 @@
   {
     "route": "careers/",
     "source": "careers/index.html",
-    "title": "Careers at RILL | Build with us",
-    "description": "Career and apprenticeship opportunities at RILL. Recruitment enquiries will open through official email channels.",
+    "title": "Careers & Apprenticeships | RILL",
+    "description": "Information about future RILL career and apprenticeship opportunities.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -546,8 +546,8 @@
   {
     "route": "industries/",
     "source": "industries/index.html",
-    "title": "Industries We Serve | RILL",
-    "description": "RILL's property and plumbing support for residential, commercial, property management, hospitality, construction and institutional customers.",
+    "title": "Industries RILL Supports | Estates & Commercial Buildings",
+    "description": "Property maintenance for estates, apartment blocks, offices, schools, clinics, churches, restaurants, hotels, retail buildings and warehouses.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -610,8 +610,8 @@
   {
     "route": "rill-care/",
     "source": "rill-care/index.html",
-    "title": "RILL360 | Complete Property Care by RILL",
-    "description": "RILL Care is now RILL360. Explore RILL's planned property maintenance programme.",
+    "title": "RILL360 | Property Maintenance",
+    "description": "Explore RILL360 maintenance agreements for estates and commercial buildings, plus the one-off RILL Plumbing Check.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -658,8 +658,8 @@
   {
     "route": "about/",
     "source": "about/index.html",
-    "title": "About RILL | Whenever you need it, go RILL",
-    "description": "Learn about RILL, its service approach and the plumbing-first operating plan in Ghana.",
+    "title": "About RILL | Property Maintenance & Plumbing",
+    "description": "RILL is being developed around practical property maintenance and plumbing for estates, commercial buildings and homeowners.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -682,16 +682,16 @@
   {
     "route": "divisions/",
     "source": "divisions/index.html",
-    "title": "RILL Divisions | RILL Plumbing, RILL Electrical and RILL Cooling",
-    "description": "RILL's technical divisions and current operating status.",
+    "title": "RILL Divisions | Plumbing, Electrical & Cooling",
+    "description": "RILL Plumbing, RILL Electrical and RILL Cooling: three technical divisions being developed under one RILL brand.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
   {
     "route": "divisions/plumbing/",
     "source": "divisions/plumbing/index.html",
-    "title": "RILL Plumbing | Repairs, installations and maintenance",
-    "description": "RILL Plumbing is the currently operational RILL division, providing plumbing repairs, installations, drainage, water systems, maintenance and renovation work.",
+    "title": "RILL Plumbing | Property & Commercial Plumbing",
+    "description": "Plumbing repairs, installations, maintenance, drainage, water systems and project work for properties and businesses.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -714,8 +714,8 @@
   {
     "route": "areas/",
     "source": "areas/index.html",
-    "title": "RILL Service Areas | 162 named areas across seven corridors",
-    "description": "Browse 162 named RILL service-area guides across seven corridors, plus nearby Kasoa-side request areas. Availability is confirmed for every request.",
+    "title": "RILL Coverage Areas | Travel Allowance Included",
+    "description": "Select your area to receive a final estimate with travel allowance included for covered locations up to 50km from Kasoa. Other areas require confirmation.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -2130,8 +2130,8 @@
   {
     "route": "rill360/",
     "source": "rill360/index.html",
-    "title": "RILL360 Membership | Complete Property Care by RILL",
-    "description": "Build a personalised RILL360 Home or Business membership with planned maintenance, member benefits, loyalty credits and a free property planner.",
+    "title": "RILL360 | Property Maintenance for Estates & Commercial Buildings",
+    "description": "Scheduled property maintenance for estates, apartment blocks and commercial buildings. Homeowners can book one RILL Plumbing Check. Travel allowance included in estimates for covered areas.",
     "bodyClass": "rill-inner-page rill360-page",
     "needsBooking": false
   }
