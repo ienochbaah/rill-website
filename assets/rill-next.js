@@ -116,6 +116,7 @@ var first=main.querySelector("h1");if(first&&first.parentNode)first.parentNode.i
 }
 document.querySelectorAll(".rill-mobile-cta").forEach(function(x){x.remove();});
 document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.textContent="Call RILL";a.setAttribute("aria-label","Call RILL");});
+document.querySelectorAll('a[href*="divisions/plumbing"]').forEach(function(a){a.textContent="RILL Plumbing";});document.querySelectorAll('a[href*="divisions/electrical"]').forEach(function(a){a.textContent="RILL Electrical";});document.querySelectorAll('a[href*="divisions/cooling"]').forEach(function(a){a.textContent="RILL Cooling";});
 document.querySelectorAll('a[href*="book/index.html"],a[href*="request-a-quote"],a[href*="property-assessment"]').forEach(function(a){a.href="/rill-website/book/index.html";a.textContent="Book RILL";});
 document.querySelectorAll('a[href="#rill-email-coming-soon"]').forEach(function(a){a.href="tel:+233531399010";a.textContent="Call RILL";});
 document.querySelectorAll("a.rill-btn,a.rn-btn,a.btn,a.btn-primary,a.btn-wa").forEach(function(a){
@@ -130,7 +131,7 @@ while((node=walker.nextNode())){if(node.parentElement&&/^(SCRIPT|STYLE|INPUT|TEX
 if(!isBook){
 root.querySelectorAll('a[href*="wa.me/"],a[href*="api.whatsapp.com"],a[href*="whatsapp.com"]').forEach(function(a){
 if(a.dataset.rillEmailRoute==="1")return;a.dataset.rillEmailRoute="1";
-a.removeAttribute("target");a.removeAttribute("rel");if(isEmailPage){a.href="#rill-email-coming-soon";a.textContent="Email enquiry channel coming soon";}else{a.href="book/index.html";a.textContent="Use the online service request";}
+a.removeAttribute("target");a.removeAttribute("rel");if(isEmailPage){a.href="tel:+233531399010";a.textContent="Call RILL";}else{a.href="/rill-website/book/index.html";a.textContent="Book RILL";}
 a.classList.add("rn-email-route");
 });
 if(isEmailPage)root.querySelectorAll("form:not(#rill-booking-form)").forEach(function(f){
