@@ -89,3 +89,6 @@
 .rn-care-split p,.rn-care-split li{color:#53606b;line-height:1.65}
 .rn-care-split ul{padding-left:20px}
 @media(max-width:720px){.rn-area-detail,.rn-care-split{grid-template-columns:1fr}}
+
+/* Reserve space for the persistent RILL action bar */
+body{padding-bottom:76px}
