@@ -60,7 +60,7 @@ function start(){boot();var root=document.getElementById("bundleRoot")||document
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 
 function enterpriseSitewide(){
-var path=(decodeURIComponent((location.hash||"").replace(/^#/,"").split("#")[0]||location.pathname||"")).toLowerCase(),isBook=/(^|\/)book(?:\/|$)/.test(path),isAdmin=/(^|\/)admin(?:\/|$)/.test(path),isEmailPage=/(^|\/)(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care)(?:\/|$)/.test(path);
+var path=(decodeURIComponent((location.hash||"").replace(/^#/,"").split("#")[0]||location.pathname||"")).toLowerCase(),isBook=/(^|\/)book(?:\/|$)/.test(path),isAdmin=/(^|\/)admin(?:\/|$)/.test(path),isEmailPage=/(^|\/)(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care|about|corporate-capabilities|company-profile|safety-quality|service-standard|workmanship-warranty|offers)(?:\/|$)/.test(path);
 if(isAdmin)return;
 var root=document.getElementById("bundleRoot")||document.body;
 if(!root||!root.children.length)return;
@@ -73,8 +73,7 @@ var first=main.querySelector("h1");if(first&&first.parentNode)first.parentNode.i
 if(!isBook){
 root.querySelectorAll('a[href*="wa.me/"],a[href*="api.whatsapp.com"],a[href*="whatsapp.com"]').forEach(function(a){
 if(a.dataset.rillEmailRoute==="1")return;a.dataset.rillEmailRoute="1";
-a.href="#rill-email-coming-soon";a.removeAttribute("target");a.removeAttribute("rel");
-a.textContent=/career|apply|job|apprent|supplier|partner|procure|tender|corporate|media|community|general|enquir/i.test((a.textContent||"")+" "+(a.closest("section")?a.closest("section").textContent.slice(0,250):""))?"Email enquiry channel coming soon":"Use the online service request";
+a.removeAttribute("target");a.removeAttribute("rel");if(isEmailPage){a.href="#rill-email-coming-soon";a.textContent="Email enquiry channel coming soon";}else{a.href="book/index.html";a.textContent="Use the online service request";}
 a.classList.add("rn-email-route");
 });
 if(isEmailPage)root.querySelectorAll("form:not(#rill-booking-form)").forEach(function(f){
