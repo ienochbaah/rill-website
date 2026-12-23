@@ -143,7 +143,7 @@ f.addEventListener("submit",function(e){e.preventDefault();e.stopImmediatePropag
 }
 if(!document.getElementById("rn-site-actions")){
 var bar=document.createElement("div");bar.id="rn-site-actions";bar.className="rn-site-actions";
-bar.innerHTML='<a href="tel:+233531399010" class="rn-call-action">Call RILL</a><a href="'+(isBook?"#rill-booking-form":"/rill-website/rill360/#r360-estimator")+'" class="rn-book-action">'+(isBook?"Book RILL":"Get my estimate")+'</a>';
+bar.innerHTML='<a href="tel:+233531399010" class="rn-call-action">Call RILL</a><a href="'+(isBook?"#rill-booking-form":"/rill-website/book/index.html")+'" class="rn-book-action">Book RILL</a>';
 document.body.appendChild(bar);
 }
 if(!isBook){
