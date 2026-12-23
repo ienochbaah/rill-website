@@ -69,7 +69,6 @@ await fs.cp(path.join(ROOT, "admin"), path.join(DIST, "admin"), { recursive: tru
 await fs.mkdir(path.join(DIST, "assets"), { recursive: true });
 
 await fs.copyFile(path.join(ROOT, "assets/rill-config.js"), path.join(DIST, "assets/rill-config.js"));
-await fs.copyFile(path.join(ROOT, "assets/rill-booking.js"), path.join(DIST, "assets/rill-booking.js"));
 await fs.copyFile(path.join(SRC, "data/pricing.json"), path.join(DIST, "assets/pricing.json"));
 await fs.copyFile(path.join(SRC, "data/services.json"), path.join(DIST, "assets/services.json"));
 
