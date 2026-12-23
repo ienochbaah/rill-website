@@ -57,7 +57,6 @@ function scriptTags(page) {
   tags.push('<script src="' + BASE + 'assets/rill360.js" defer></script>');
   if (page.needsBooking) {
     tags.push('<script src="' + BASE + 'assets/rill-config.js" defer></script>');
-    tags.push('<script src="' + BASE + 'assets/rill-booking.js" defer></script>');
   }
   tags.push('<script src="' + BASE + 'assets/site.js" defer></script>');
   return tags.join("\n  ");
