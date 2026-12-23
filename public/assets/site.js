@@ -133,7 +133,7 @@ function start(){
 var needsPricing=!!(document.getElementById("rill-service-list")||document.getElementById("rill-care-checker"));
 if(!needsPricing){startSite();return;}
 var base=(window.RILL_ROOT||"/rill-website/").replace(/\/?$/,"/");
-fetch(base+"assets/pricing.json").then(function(r){if(!r.ok)throw new Error("Pricing data unavailable");return r.json();}).then(function(data){window.RILL_PRICING=data;rates=data.rates||[];}).catch(function(){rates=[];}).finally(startSite);
+fetch(base+"assets/pricing.json").then(function(r){if(!r.ok)throw new Error("Pricing data unavailable");return r.json();}).then(function(data){window.RILL_PRICING=data;rates=data.rates||[];}).catch(function(){rates=(window.RILL_PRICING&&window.RILL_PRICING.rates)||[];}).finally(startSite);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 
