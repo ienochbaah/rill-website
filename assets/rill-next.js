@@ -34,16 +34,17 @@ var h=document.querySelector(".rill-header-inner"),nav=h&&h.querySelector(".rill
 if(!h||!nav)return;
 var base="/rill-website/";
 var brand=h.querySelector(".brand");
-if(brand){var desc=brand.querySelector(".brand-desc");if(!desc){desc=document.createElement("span");desc.className="brand-desc";brand.append(desc);}desc.textContent="RILL PLUMBING · RILL ELECTRICAL · RILL COOLING";}
+if(brand){var desc=brand.querySelector(".brand-desc");if(!desc){desc=document.createElement("span");desc.className="brand-desc";brand.append(desc);}desc.textContent="PLUMBING · ELECTRICAL · COOLING";}
 nav.id="rn-main-nav";
 nav.innerHTML=
-'<a class="rn-nav-home" href="'+base+'">Home</a>'+
-'<details class="rn-nav-group"><summary>Our divisions</summary><div class="rn-nav-submenu"><a href="'+base+'divisions/plumbing/index.html">RILL Plumbing <small>Operational</small></a><a href="'+base+'divisions/electrical/index.html">RILL Electrical <small>In development</small></a><a href="'+base+'divisions/cooling/index.html">RILL Cooling <small>In development</small></a></div></details>'+
-'<a href="'+base+'rill360/index.html">RILL360</a><a href="'+base+'areas/index.html">Service areas</a>'+
-'<details class="rn-nav-group"><summary>For business</summary><div class="rn-nav-submenu"><a href="'+base+'commercial/index.html">Commercial support</a><a href="'+base+'industries/index.html">Industries</a><a href="'+base+'projects/index.html">Projects</a><a href="'+base+'corporate-capabilities/index.html">Corporate capabilities</a><a href="'+base+'procurement/index.html">Procurement & tenders</a><a href="'+base+'partnerships/index.html">Partners & suppliers</a></div></details>'+
-'<details class="rn-nav-group"><summary>Company</summary><div class="rn-nav-submenu"><a href="'+base+'about/index.html">About RILL</a><a href="'+base+'how-we-work/index.html">How we work</a><a href="'+base+'service-standard/index.html">Service standard</a><a href="'+base+'safety-quality/index.html">Safety & quality</a><a href="'+base+'careers/index.html">Careers</a><a href="'+base+'contact/index.html">Contact</a></div></details>'+
-'<details class="rn-nav-group"><summary>Insights</summary><div class="rn-nav-submenu"><a href="'+base+'learning-centre/index.html">Learning Centre</a><a href="'+base+'faqs/index.html">FAQs</a><a href="'+base+'pricing-guide/index.html">Pricing guide</a></div></details>';
-var cta=h.querySelector(".rill-header-cta,.rill-header-book,.header-btn");if(!cta){cta=document.createElement("a");cta.className="rill-header-cta";h.append(cta);}cta.href=base+"book/index.html";cta.textContent="Book RILL";
+'<a href="'+base+'">Home</a>'+
+'<a href="'+base+'rill360/index.html">RILL360</a>'+
+'<a href="'+base+'rill360/index.html#r360-estimator">Estates & businesses</a>'+
+'<a href="'+base+'rill360/index.html#r360-homeowner">Plumbing Check</a>'+
+'<details class="rn-nav-group"><summary>Our services</summary><div class="rn-nav-submenu"><a href="'+base+'divisions/plumbing/index.html">RILL Plumbing</a><a href="'+base+'divisions/electrical/index.html">RILL Electrical</a><a href="'+base+'divisions/cooling/index.html">RILL Cooling</a></div></details>'+
+'<a href="'+base+'areas/index.html">Coverage areas</a>'+
+'<a href="'+base+'contact/index.html">Contact</a>';
+var cta=h.querySelector(".rill-header-cta,.rill-header-book,.header-btn");if(!cta){cta=document.createElement("a");cta.className="rill-header-cta";h.append(cta);}cta.href=base+"rill360/index.html#r360-estimator";cta.textContent="Get my estimate";
 var b=h.querySelector(".rn-menu-toggle");if(!b){b=document.createElement("button");b.type="button";b.className="rn-menu-toggle";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","rn-main-nav");b.setAttribute("aria-label","Toggle navigation");b.innerHTML="<span></span><span></span><span></span>";h.insertBefore(b,nav);}
 b.onclick=function(){var o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(o));nav.classList.toggle("rn-nav-open",o);};
 nav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){b.setAttribute("aria-expanded","false");nav.classList.remove("rn-nav-open");});});
@@ -119,9 +120,9 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.textContent="
 document.querySelectorAll('a[href*="book/index.html"],a[href*="request-a-quote"],a[href*="property-assessment"]').forEach(function(a){a.href="/rill-website/book/index.html";a.textContent="Book RILL";});
 document.querySelectorAll('a[href="#rill-email-coming-soon"]').forEach(function(a){a.href="tel:+233531399010";a.textContent="Call RILL";});
 document.querySelectorAll("a.rill-btn,a.rn-btn,a.btn,a.btn-primary,a.btn-wa").forEach(function(a){
-if(a.closest("#rn-site-actions")||a.id==="rn-care-book"||a.getAttribute("href")==="#rill-care-checker")return;
+if(a.closest(".r360new")||a.closest("#rn-site-actions")||a.id==="rn-care-book"||a.getAttribute("href")==="#rill-care-checker")return;
 if((a.getAttribute("href")||"").indexOf("tel:")===0){a.textContent="Call RILL";return;}
-if((a.getAttribute("href")||"").indexOf("rill360/index.html")>-1){a.textContent="Book RILL";return;}
+if((a.getAttribute("href")||"").indexOf("rill360/index.html")>-1){return;}
 a.href="/rill-website/book/index.html";a.textContent="Book RILL";
 });
 document.querySelectorAll(".rill-footer-ctas").forEach(function(x){x.innerHTML='<a href="tel:+233531399010">Call RILL</a><a href="/rill-website/book/index.html">Book RILL</a>';});
