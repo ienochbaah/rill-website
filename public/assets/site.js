@@ -118,7 +118,7 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.textContent="
 document.querySelectorAll('a[href*="book/index.html"],a[href*="request-a-quote"],a[href*="property-assessment"]').forEach(function(a){a.href="/rill-website/book/index.html";a.textContent="Book RILL";});
 document.querySelectorAll('a[href="#rill-email-coming-soon"]').forEach(function(a){a.href="tel:+233531399010";a.textContent="Call RILL";});
 document.querySelectorAll("a.rill-btn,a.rn-btn,a.btn,a.btn-primary,a.btn-wa").forEach(function(a){
-if(a.closest(".r360new")||a.closest("#rn-site-actions")||a.id==="rn-care-book"||a.getAttribute("href")==="#rill-care-checker"||(a.getAttribute("href")||"").indexOf("/rill360/")>-1||(a.getAttribute("href")||"").indexOf("rill360/")>-1)return;
+if(a.closest(".r360new")||a.closest("#rn-site-actions")||a.id==="rn-care-book"||a.getAttribute("href")==="#rill-care-checker"||(a.getAttribute("href")||"").indexOf("/rill360/")>-1||(a.getAttribute("href")||"").indexOf("rill360/")>-1||(a.getAttribute("href")||"").indexOf("/property-assessment/")>-1)return;
 if((a.getAttribute("href")||"").indexOf("tel:")===0){a.textContent="Call RILL";return;}
 if((a.getAttribute("href")||"").indexOf("rill360/index.html")>-1){a.textContent="Book RILL";return;}
 a.href="/rill-website/book/index.html";a.textContent="Book RILL";
