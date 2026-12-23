@@ -125,7 +125,8 @@ window.RILL360_BOOT=function(){
   details.querySelectorAll("input,select").forEach(function(x){if(x.id)vals.push(x.id+": "+x.value)});
   vals.push("Current issues: "+Array.from(root.querySelectorAll("#r360-issues input:checked")).map(function(x){return x.value}).join(", "));
   vals.push("Name: "+document.getElementById("r360-name").value,"Phone: "+document.getElementById("r360-phone").value,"Property: "+document.getElementById("r360-property-name").value,"Preferred date: "+document.getElementById("r360-date").value,"Access notes: "+document.getElementById("r360-access").value,"Consent: "+(document.getElementById("r360-consent").checked?"Yes":"No"));
-  return vals.join("\n");
+  return vals.join("
+");
  }
  type.addEventListener("change",renderFields);area.addEventListener("change",update);
  send.addEventListener("click",function(){
