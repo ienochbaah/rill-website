@@ -35,12 +35,12 @@ function init(){
    var base=cfg.supabaseUrl.replace(/\/+$/,"");
    var response=await fetch(base+"/rest/v1/booking_requests",{method:"POST",headers:{"Content-Type":"application/json","apikey":cfg.supabaseAnonKey,"Authorization":"Bearer "+cfg.supabaseAnonKey,"Prefer":"return=minimal"},body:JSON.stringify(payload)});
    if(!response.ok){var detail=await response.text();throw new Error("Request could not be saved ("+response.status+"). "+detail.slice(0,180));}
-   status.textContent="Your request has been received by RILL. We’ll contact you to confirm availability, scope and final price.";
+   var estimateText=!areaKnown?"Final estimate pending area confirmation":(hasQuote?(known.length?"Estimate from GHS "+Math.round(low).toLocaleString("en-GH")+"; remaining work quoted after review":"Quotation after review"):("Estimated total GHS "+Math.round(low).toLocaleString("en-GH")+"–GHS "+Math.round(high).toLocaleString("en-GH")));status.textContent="Your request has been received by RILL. "+estimateText+". Travel allowance included. We’ll contact you to confirm availability, scope and final price.";
    button.textContent="Request sent ✓";form.reset();
   }catch(err){
    status.textContent="We couldn’t submit the online request. Please try WhatsApp instead, or try again shortly.";
    button.disabled=false;button.textContent="Try sending again";
-   var link=document.createElement("a");link.href="https://wa.me/233531399010?text="+encodeURIComponent("RILL booking request\nServices: "+selected.join(", ")+"\nLocation: "+payload.location+"\nAddress: "+payload.address+"\nName: "+payload.name+"\nPhone: "+payload.phone+"\nDetails: "+payload.description);link.target="_blank";link.rel="noopener";link.textContent=" Send via WhatsApp";status.appendChild(link);
+   var link=document.createElement("a");link.href="https://wa.me/233531399010?text="+encodeURIComponent("RILL booking request\nServices: "+selected.join(", ")+"\nLocation: "+payload.location+"\nAddress: "+payload.address+"\nName: "+payload.name+"\nPhone: "+payload.phone+"\nEstimate: "+(areaKnown?("GHS "+Math.round(low).toLocaleString("en-GH")+"–GHS "+Math.round(high).toLocaleString("en-GH")):"To be confirmed after area review")+"\nTravel allowance included.\nDetails: "+payload.description);link.target="_blank";link.rel="noopener";link.textContent=" Send via WhatsApp";status.appendChild(link);
   }
  },true);
 }
