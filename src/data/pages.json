@@ -469,7 +469,7 @@
     "title": "RILL360 | Property Maintenance for Estates & Commercial Buildings",
     "description": "Commercial-first scheduled maintenance for estates, apartment blocks and commercial buildings. One clear Plumbing Check for homeowners.",
     "bodyClass": "rill-inner-page",
-    "needsBooking": false
+    "needsBooking": true
   },
   {
     "route": "book/",
@@ -613,7 +613,7 @@
     "title": "RILL360 | Property Maintenance",
     "description": "Explore RILL360 maintenance agreements for estates and commercial buildings, plus the one-off RILL Plumbing Check.",
     "bodyClass": "rill-inner-page",
-    "needsBooking": false
+    "needsBooking": true
   },
   {
     "route": "tools/maintenance-planner/",
@@ -2133,6 +2133,6 @@
     "title": "RILL360 | Property Maintenance for Estates & Commercial Buildings",
     "description": "Scheduled property maintenance for estates, apartment blocks and commercial buildings. Homeowners can book one RILL Plumbing Check.",
     "bodyClass": "rill-inner-page rill360-page",
-    "needsBooking": false
+    "needsBooking": true
   }
 ]
