@@ -60,7 +60,7 @@ function start(){boot();var root=document.getElementById("bundleRoot")||document
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 
 function enterpriseSitewide(){
-var path=(location.pathname||"").toLowerCase(),isBook=/\/book(?:\/|$)/.test(path),isAdmin=/\/admin(?:\/|$)/.test(path),isEmailPage=/\/(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care)(?:\/|$)/.test(path);
+var path=(decodeURIComponent((location.hash||"").replace(/^#/,"").split("#")[0]||location.pathname||"")).toLowerCase(),isBook=/(^|\/)book(?:\/|$)/.test(path),isAdmin=/(^|\/)admin(?:\/|$)/.test(path),isEmailPage=/(^|\/)(careers|partnerships|procurement|corporate-enquiries|contact|community|rill-care)(?:\/|$)/.test(path);
 if(isAdmin)return;
 var root=document.getElementById("bundleRoot")||document.body;
 if(!root||!root.children.length)return;
