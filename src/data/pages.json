@@ -10,8 +10,8 @@
   {
     "route": "",
     "source": "home.html",
-    "title": "RILL | Property Maintenance for Estates, Businesses & Homes",
-    "description": "RILL360 property maintenance for estates, apartment blocks and commercial buildings, plus the one-off RILL Plumbing Check for homeowners.",
+    "title": "RILL | Property Technical Services in Ghana",
+    "description": "RILL is developing plumbing, electrical and cooling services for homes, estates, commercial properties, developers and renovation projects. Plumbing is the first operating division.",
     "bodyClass": "rill-home-active",
     "needsBooking": false
   },
@@ -26,8 +26,8 @@
   {
     "route": "learning-centre/",
     "source": "learning-centre/index.html",
-    "title": "Learning Centre | RILL — practical property care guides",
-    "description": "Practical guides on plumbing, air conditioning, electrical safety, property care and maintenance planning, written for property owners, landlords and managers in Ghana.",
+    "title": "Maintenance & Technical Guides | RILL",
+    "description": "Practical maintenance and technical guides for homeowners, landlords, property managers, estates and businesses in Ghana.",
     "bodyClass": "",
     "needsBooking": false
   },
@@ -491,7 +491,7 @@
     "route": "careers/",
     "source": "careers/index.html",
     "title": "Careers & Apprenticeships | RILL",
-    "description": "Information about future RILL career and apprenticeship opportunities.",
+    "description": "Current launch-stage opportunities for a Plumbing Technician and Plumbing Apprentice with RILL in Kasoa and Greater Accra.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
