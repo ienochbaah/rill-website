@@ -290,8 +290,8 @@
   {
     "route": "pricing-guide/",
     "source": "pricing-guide/index.html",
-    "title": "RILL360 Pricing Guide | Estates, Commercial & Plumbing Check",
-    "description": "Published RILL360 estate and commercial maintenance prices, RILL Plumbing Check one-off prices, commercial audit fees and travel allowance policy.",
+    "title": "RILL360 | Property Maintenance",
+    "description": "This legacy page now redirects to the central RILL360 programme guide.",
     "bodyClass": "",
     "needsBooking": false
   },
@@ -466,10 +466,10 @@
   {
     "route": "property-maintenance/",
     "source": "property-maintenance/index.html",
-    "title": "RILL360 | Property Maintenance for Estates & Commercial Buildings",
-    "description": "Commercial-first scheduled maintenance for estates, apartment blocks and commercial buildings. One clear Plumbing Check for homeowners.",
+    "title": "RILL360 | Property Maintenance",
+    "description": "This legacy page now redirects to the central RILL360 programme guide.",
     "bodyClass": "rill-inner-page",
-    "needsBooking": true
+    "needsBooking": false
   },
   {
     "route": "book/",
@@ -611,9 +611,9 @@
     "route": "rill-care/",
     "source": "rill-care/index.html",
     "title": "RILL360 | Property Maintenance",
-    "description": "Explore RILL360 maintenance agreements for estates and commercial buildings, plus the one-off RILL Plumbing Check.",
+    "description": "This legacy page now redirects to the central RILL360 programme guide.",
     "bodyClass": "rill-inner-page",
-    "needsBooking": true
+    "needsBooking": false
   },
   {
     "route": "tools/maintenance-planner/",
