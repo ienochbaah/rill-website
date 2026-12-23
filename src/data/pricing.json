@@ -3,15 +3,6 @@
   "currency": "GHS",
   "rates": [
     {
-      "id": "assessment",
-      "label": "Property / plumbing assessment",
-      "low": 150,
-      "high": 250,
-      "group": "Assessment",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
       "id": "tap",
       "label": "Tap / faucet repair",
       "low": 150,
@@ -336,28 +327,10 @@
       "publicNote": "Materials and any additional work are quoted separately."
     },
     {
-      "id": "drain-inspect",
-      "label": "Drain inspection",
-      "low": 200,
-      "high": 350,
-      "group": "Inspection",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
       "id": "cctv",
       "label": "CCTV drain inspection",
       "low": 350,
       "high": 600,
-      "group": "Inspection",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
-      "id": "cctv-report",
-      "label": "CCTV inspection with recorded report",
-      "low": 500,
-      "high": 800,
       "group": "Inspection",
       "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
       "publicNote": "Materials and any additional work are quoted separately."
@@ -489,51 +462,6 @@
       "publicNote": "Materials and any additional work are quoted separately."
     },
     {
-      "id": "maintenance",
-      "label": "General plumbing maintenance visit",
-      "low": 250,
-      "high": 400,
-      "group": "Maintenance",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
-      "id": "maintenance-small",
-      "label": "Small property maintenance",
-      "low": 350,
-      "high": 600,
-      "group": "Maintenance",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
-      "id": "maintenance-medium",
-      "label": "Medium property maintenance",
-      "low": 600,
-      "high": 1000,
-      "group": "Maintenance",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
-      "id": "maintenance-large",
-      "label": "Large property maintenance",
-      "low": 1000,
-      "high": null,
-      "group": "Maintenance",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
-      "id": "preventive",
-      "label": "Preventive plumbing inspection",
-      "low": 250,
-      "high": 450,
-      "group": "Maintenance",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
       "id": "first-fix",
       "label": "Residential plumbing first fix",
       "low": null,
@@ -647,15 +575,6 @@
       "low": null,
       "high": null,
       "group": "Projects",
-      "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
-      "publicNote": "Materials and any additional work are quoted separately."
-    },
-    {
-      "id": "handover",
-      "label": "Property handover plumbing inspection",
-      "low": 300,
-      "high": 600,
-      "group": "Inspection",
       "note": "Indicative service charge. Materials, parts, equipment and unusual access may cost extra.",
       "publicNote": "Materials and any additional work are quoted separately."
     },
