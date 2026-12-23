@@ -18,8 +18,8 @@
   {
     "route": "about/",
     "source": "about/index.html",
-    "title": "About RILL | Property Maintenance & Plumbing",
-    "description": "RILL is being developed around practical property maintenance and plumbing for estates, commercial buildings and homeowners.",
+    "title": "About RILL | Ghana Property Technical Services",
+    "description": "Learn about RILL, its plumbing-first service direction and the customer-first standards it is building.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
@@ -1554,8 +1554,8 @@
   {
     "route": "faqs/",
     "source": "faqs/index.html",
-    "title": "RILL FAQs | RILL360 & Plumbing Check",
-    "description": "Answers about estate and commercial maintenance agreements, Priority Response, travel allowance, audits, CCTV and the RILL Plumbing Check.",
+    "title": "RILL FAQs | Bookings, Plumbing & Coverage",
+    "description": "Answers about RILL Plumbing services, booking requests, estimates, coverage, emergency support and property maintenance.",
     "bodyClass": "rill-inner-page",
     "needsBooking": false
   },
