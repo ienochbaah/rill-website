@@ -74,3 +74,18 @@
 
 /* RILL booking form semantic wrapper */
 .rn-book-main form#rill-booking-form{display:contents}
+
+/* RILL company page layouts */
+.rn-area-detail{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:clamp(24px,5vw,64px);align-items:start}
+.rn-area-detail h2{margin:0 0 14px;font-size:clamp(25px,3vw,38px);letter-spacing:-.04em}
+.rn-area-detail h2:not(:first-child){margin-top:30px}
+.rn-area-status{padding:26px;background:#f2f6f9;border-top:3px solid var(--rn-blue);display:flex;flex-direction:column;gap:10px}
+.rn-area-status>b{font-size:22px;letter-spacing:-.03em}
+.rn-area-status>span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#5b6c79}
+.rn-area-status p{color:#586570;line-height:1.6;margin:0}
+.rn-care-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.rn-care-split article{padding:clamp(22px,4vw,38px);background:#f3f6f8;border-top:3px solid var(--rn-blue)}
+.rn-care-split h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;margin:14px 0}
+.rn-care-split p,.rn-care-split li{color:#53606b;line-height:1.65}
+.rn-care-split ul{padding-left:20px}
+@media(max-width:720px){.rn-area-detail,.rn-care-split{grid-template-columns:1fr}}
