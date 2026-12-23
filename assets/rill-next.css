@@ -71,3 +71,6 @@
 .rn-email-dialog p{color:#53606b;line-height:1.65}
 .rn-email-close{position:absolute;right:12px;top:8px;border:0;background:transparent;font-size:28px;cursor:pointer}
 @media(max-width:640px){.rn-enterprise-note{margin:18px 16px}.rn-site-actions{bottom:10px}.rn-email-dialog{padding:26px 22px}body{padding-bottom:74px}}
+
+/* RILL booking form semantic wrapper */
+.rn-book-main form#rill-booking-form{display:contents}
