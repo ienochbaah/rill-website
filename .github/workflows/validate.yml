@@ -1,0 +1,48 @@
+name: Validate RILL website
+
+on:
+  push:
+    branches:
+      - rill/customer-experience-careers-guides
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build static website
+        run: npm run build
+      - name: Check JavaScript syntax
+        run: |
+          node --check public/assets/site.js
+          node --check public/assets/rill360.js
+      - name: Check generated routes and malformed links
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          const pages = JSON.parse(fs.readFileSync('src/data/pages.json', 'utf8'));
+          for (const page of pages) {
+            const output = page.route === '' ? 'dist/index.html' :
+              page.route.endsWith('.html') ? path.join('dist', page.route) :
+              path.join('dist', page.route, 'index.html');
+            if (!fs.existsSync(output)) throw new Error('Missing generated route: ' + output);
+          }
+          const walk = dir => fs.readdirSync(dir, {withFileTypes:true}).flatMap(e =>
+            e.isDirectory() ? walk(path.join(dir,e.name)) : [path.join(dir,e.name)]);
+          const html = walk('dist').filter(f => f.endsWith('.html'));
+          for (const file of html) {
+            const body = fs.readFileSync(file,'utf8');
+            if (/(?:href|src|action)="[^"\n>]*>/.test(body)) throw new Error('Malformed quoted URL attribute in ' + file);
+          }
+          console.log('Validated ' + pages.length + ' manifest routes and ' + html.length + ' generated HTML files.');
+          NODE

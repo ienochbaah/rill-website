@@ -49,16 +49,15 @@ function rewriteLinks(markup, route) {
 }
 
 function canonical(route) {
+  if (["property-maintenance/", "rill-care/", "pricing-guide/", "tools/maintenance-planner/"].includes(route)) return SITE + BASE + "rill360/";
   return SITE + BASE + route;
 }
 
-function scriptTags(page) {
+function scriptTags() {
   const tags = [];
+  tags.push('<script src="' + BASE + 'assets/rill-config.js" defer></script>');
+  tags.push('<script src="' + BASE + 'assets/rill-pricing.js" defer></script>');
   tags.push('<script src="' + BASE + 'assets/rill360.js" defer></script>');
-  if (page.needsBooking) {
-    tags.push('<script src="' + BASE + 'assets/rill-config.js" defer></script>');
-    tags.push('<script src="' + BASE + 'assets/rill-booking.js" defer></script>');
-  }
   tags.push('<script src="' + BASE + 'assets/site.js" defer></script>');
   return tags.join("\n  ");
 }
@@ -70,15 +69,22 @@ await fs.cp(path.join(ROOT, "admin"), path.join(DIST, "admin"), { recursive: tru
 await fs.mkdir(path.join(DIST, "assets"), { recursive: true });
 
 await fs.copyFile(path.join(ROOT, "assets/rill-config.js"), path.join(DIST, "assets/rill-config.js"));
-await fs.copyFile(path.join(ROOT, "assets/rill-booking.js"), path.join(DIST, "assets/rill-booking.js"));
-await fs.copyFile(path.join(SRC, "data/pricing.json"), path.join(DIST, "assets/pricing.json"));
+const pricing = JSON.parse(await fs.readFile(path.join(SRC, "data/pricing.json"), "utf8"));
+await fs.writeFile(path.join(DIST, "assets/pricing.json"), JSON.stringify(pricing, null, 2) + "\n", "utf8");
+await fs.writeFile(path.join(DIST, "assets/rill-pricing.js"), "window.RILL_PRICING = " + JSON.stringify(pricing) + ";\n", "utf8");
 await fs.copyFile(path.join(SRC, "data/services.json"), path.join(DIST, "assets/services.json"));
 
 const footer = (await fs.readFile(path.join(SRC, "footer.html"), "utf8")).replaceAll("{{BASE}}", BASE);
 const sitemap = [];
 
 for (const page of pages) {
-  const content = await fs.readFile(path.join(SRC, "pages", page.source), "utf8");
+  let content = await fs.readFile(path.join(SRC, "pages", page.source), "utf8");
+  if (page.route.startsWith("areas/") && page.route !== "areas/") {
+    content = content.replace(/travel adjustment/gi, "flat travel allowance");
+    content = content.replaceAll("Request a plumbing visit", "Book RILL").replaceAll("Start a booking", "Book RILL").replaceAll("Get my estimate", "Book RILL");
+    content = content.replace(/This location is listed in RILL’s published service-area directory\.[\s\S]*?RILL confirms availability before accepting a visit\./, "This location has a RILL service-area guide. Each request is checked against the 50 km road-distance coverage limit from Kasoa, the work scope and availability. A listing is not a guarantee of immediate attendance. Areas outside standard coverage require review and a custom quotation before acceptance. One flat travel allowance is included in the final confirmed price for approved covered areas.");
+    content = content.replace(/RILL reviews requests from [^.]+ individually\.[\s\S]*?same-day attendance is guaranteed\./, "Each request is checked against the 50 km road-distance coverage limit from Kasoa, the work scope and availability. Areas outside standard coverage require review and a custom quotation before acceptance. One flat travel allowance is included in the final confirmed price for approved covered areas.");
+  }
   const body = rewriteLinks(content.replaceAll("{{BASE}}", BASE), page.route);
   const output = page.route === ""
     ? "index.html"
@@ -95,7 +101,7 @@ for (const page of pages) {
     .replaceAll("{{BASE}}", BASE)
     .replaceAll("{{CONTENT}}", body)
     .replaceAll("{{FOOTER}}", footer)
-    .replaceAll("{{SCRIPTS}}", scriptTags(page));
+    .replaceAll("{{SCRIPTS}}", scriptTags());
 
   const outputPath = path.join(DIST, output);
   await fs.mkdir(path.dirname(outputPath), { recursive: true });
