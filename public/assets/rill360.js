@@ -2,7 +2,7 @@
 "use strict";
 var cfg=window.RILL360_CONFIG={
  baseLocation:"Kasoa",maxEstimatorRadiusKm:50,discountLabourPercent:10,
- travelAllowancePerVisit:{flat:null},
+ travelAllowancePerVisit:{flat:80},
  estatePlans:[
   {id:"estate-essential",label:"Essential",minUnits:1,maxUnits:10,baseMonthly:1000,visitsPerMonth:1,visitLabel:"Monthly",minorMinutes:60,emergencies:"1 included emergency attendance per quarter"},
   {id:"estate-plus-11-20",label:"Plus",minUnits:11,maxUnits:20,baseMonthly:2400,visitsPerMonth:2,visitLabel:"Every 2 weeks",minorMinutes:90,emergencies:"2 included emergency attendances per quarter"},
@@ -54,7 +54,7 @@ window.RILL360_BOOT=function(){
   return "custom";
  }
  function update(){
-  var t=type.value,z=selectedZone(),zoneFee=0,result={ok:false,price:null,plan:"",html:"",note:"",custom:false};
+  var t=type.value,z=selectedZone(),zoneFee=z==="covered"?cfg.travelAllowancePerVisit.flat:0,result={ok:false,price:null,plan:"",html:"",note:"",custom:false};
   if(!z){result.note="Choose an area to calculate your estimate."}
   else if(z==="unknown"){result.custom=true;result.note="RILL will confirm your area and coverage before giving a final price."}
   else if(z==="custom"){result.custom=true;result.note="This area requires a custom quotation. No automatic final price is shown."}
