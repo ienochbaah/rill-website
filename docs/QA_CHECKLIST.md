@@ -1,6 +1,10 @@
 # QA checklist
 
 ## Automated checks observed
+- [x] Shared pricing engine extracted to `site/pricing.mjs` and used by the browser estimator.
+- [x] Node acceptance tests added for all six required pricing examples, two-visit travel multiplication, extra kitchen calculation, unlisted areas and over-50-km custom quotation.
+- [x] Estimator captures multiple current-issue selections in the structured request payload.
+- [ ] Latest workflow must confirm the new pricing tests and module build before treating them as passed.
 - [x] GitHub Actions production static build completed successfully on the PR branch (Node 20; 82 routes at the successful run; route count increased by two afterwards and the latest run is pending).
 - [x] Build output validation passed for homepage, booking, repairs, projects, RILL360, Learning Centre, Careers, 404, sitemap and robots.
 - [x] Supabase migration applied and new metadata columns confirmed in the live schema.
