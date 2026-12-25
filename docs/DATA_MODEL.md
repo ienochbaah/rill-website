@@ -12,3 +12,17 @@ Bookings, repair/project enquiries, RILL360, partners, careers, feedback, compla
 
 ## Security model
 RLS enabled. Anonymous users can insert new requests with consent and no admin notes; they cannot select customer rows. Authenticated admins are gated by `rill_admins`. Storage remains private; admin-only object reads. Never expose service-role credentials in browser code. Public publishable key is not a secret.
+
+## Environment variable names (names only)
+- `PUBLIC_SUPABASE_URL`
+- `PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+- `TURNSTILE_SITE_KEY` (not configured; anti-spam verification is disabled)
+- `RILL_ALLOWED_ORIGIN`
+- `RILL_ROUTE_BASE_URL`
+- `SUPABASE_URL`
+- `SUPABASE_SERVICE_ROLE_KEY` (server-side Edge Function secret only; never frontend)
+- `RESEND_API_KEY`
+- `RILL_ADMIN_EMAIL`
+- `RILL_FROM_EMAIL`
+
+The current static config still contains the existing public Supabase URL and publishable key for compatibility. No service-role key or secret value was fetched or copied into the repository.
