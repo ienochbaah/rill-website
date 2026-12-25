@@ -5,7 +5,7 @@
 - [x] Node acceptance tests added for all six revised pricing examples with the flat GH₵80-per-visit travel allowance, extra kitchen calculation, unlisted areas and over-50-km custom quotation.
 - [x] Estimator captures multiple current-issue selections in the structured request payload.
 - [x] Latest tested build includes the shared pricing module and estimator test suite.
-- [x] GitHub Actions production static build completed successfully on the PR branch (Node 20; 80 static routes).
+- [x] GitHub Actions production static build completed successfully on the PR branch (Node 20; 81 static routes).
 - [x] Build output validation passed for homepage, booking, repairs, projects, RILL360, Learning Centre, Careers, 404, sitemap and robots.
 - [x] Supabase migration applied and new metadata columns confirmed in the live schema.
 - [x] RLS remains enabled on `public.booking_requests`.
@@ -24,7 +24,7 @@
 - Division detail pages now read availability from central configuration and prefill Electrical/Cooling interest in the booking form.
 
 ## Still required before launch
-- [x] Production build on PR branch: 82 static routes generated successfully (25 Dec 2026).
+- [x] Production build on PR branch: 81 static routes generated successfully (25 Dec 2026).
 - [ ] Lint/type-check (no framework/type system configured).
 - [ ] Broken internal-link crawler and route existence audit.
 - [ ] Mobile and desktop visual inspection on actual devices.
