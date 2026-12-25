@@ -1,5 +1,7 @@
-name: Deploy RILL static website
+name: RILL V2 build and deploy
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -18,31 +20,46 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Build static HTML pages
-        run: npm run build
+      - run: npm test
+      - run: npm run build
       - name: Validate generated routes
         run: |
           test -f dist/index.html
           test -f dist/book/index.html
-          test -f dist/divisions/plumbing/index.html
+          test -f dist/repairs/index.html
+          test -f dist/projects/index.html
+          test -f dist/rill360/index.html
+          test -f dist/learning/index.html
+          test -f dist/careers/index.html
+          test -f dist/careers/apprenticeships/index.html
+          test -f dist/careers/talent-pool/index.html
+          test -f dist/learning/tools/index.html
+          test -f dist/partners/index.html
+          test -f dist/feedback/index.html
+          test -f dist/complaints/index.html
+          test -f dist/admin/index.html
+          test -f dist/assets/rill-config.js
+          test -f dist/assets/pricing.mjs
+          grep -q 'type="module"' dist/rill360/estimator/index.html
           test -f dist/divisions/electrical/index.html
           test -f dist/divisions/cooling/index.html
-          test -f dist/areas/index.html
-          test -f dist/rill360/index.html
           test -f dist/404.html
-          grep -q 'RILL' dist/index.html
-          ! grep -q 'bundleRoot' dist/index.html
+          test -f dist/sitemap.xml
+          test -f dist/robots.txt
+          grep -q 'application/ld+json' dist/index.html
       - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
       - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
         with:
           path: ./dist
   deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Deploy to GitHub Pages
+      - uses: actions/deploy-pages@v4
         id: deployment
-        uses: actions/deploy-pages@v4
