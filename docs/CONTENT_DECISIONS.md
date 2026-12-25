@@ -1,8 +1,8 @@
 # Content decisions
 
 ## VERIFY_BEFORE_LAUNCH
-- All prices and travel allowance amounts/zones.
-- Road distances and area assignments from Kasoa; examples are unverified until measured.
+- Prices are to use the agreed RILL schedule. Travel is a flat GH₵80 per visit, included in the displayed price, within 50 km road distance from Kasoa.
+- Confirm the selected address is within 50 km by road from Kasoa; unlisted addresses require confirmation and locations outside coverage receive a custom quote.
 - Priority Response acknowledgement, triage and attendance targets, service hours and included attendances.
 - Official phone/WhatsApp confirmation; approved email and social handles.
 - Payment account name and technician ID/verification process before publishing.
