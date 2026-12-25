@@ -31,6 +31,12 @@ jobs:
           test -f dist/rill360/index.html
           test -f dist/learning/index.html
           test -f dist/careers/index.html
+          test -f dist/careers/apprenticeships/index.html
+          test -f dist/careers/talent-pool/index.html
+          test -f dist/learning/tools/index.html
+          test -f dist/partners/index.html
+          test -f dist/feedback/index.html
+          test -f dist/complaints/index.html
           test -f dist/admin/index.html
           test -f dist/assets/rill-config.js
           test -f dist/assets/pricing.mjs
