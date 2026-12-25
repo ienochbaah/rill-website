@@ -1,18 +1,30 @@
 # QA checklist
 
-- [ ] Lint/type-check (no framework/type system configured).
-- [ ] Production static build and generated route count.
-- [ ] Broken internal links and required route existence.
-- [ ] Mobile/desktop visual inspection.
-- [ ] Keyboard navigation, focus states and reduced motion.
-- [ ] Form validation, consent and honeypot.
-- [ ] Supabase anonymous insert and admin-only read RLS tests.
-- [ ] Private photo upload and admin signed URL test.
-- [ ] Booking reference and status lookup security test.
-- [ ] Estimator cases: homeowner 3 washrooms + kitchen East Legon GHS 500 one-off; estate 8 units Weija GHS 1,050/month; commercial 5 washrooms Dansoman GHS 1,000/month; high-use school 7–10 Madina fortnightly GHS 2,100/month; estate partner 40 Spintex weekly GHS 5,100/month; salon 2 washrooms Kasoa GHS 450/month.
-- [ ] >50 km custom quotation; not-listed area requires zone confirmation.
-- [ ] Search synonyms WC/toilet, choke/blockage, tap/faucet, polytank/tank, cistern/flush tank, first fix/rough-in, second fix/finishing.
-- [ ] Structured data, sitemap, canonical, share image and favicon.
-- [ ] Performance and low-data review.
+## Automated checks observed
+- [x] GitHub Actions production static build completed successfully on the PR branch (Node 20; 82 routes at the successful run; route count increased by two afterwards and the latest run is pending).
+- [x] Build output validation passed for homepage, booking, repairs, projects, RILL360, Learning Centre, Careers, 404, sitemap and robots.
+- [x] Supabase migration applied and new metadata columns confirmed in the live schema.
+- [x] RLS remains enabled on `public.booking_requests`.
+- [x] Anonymous role has no SELECT privilege; column-level INSERT privileges exist for intake fields.
+- [x] Anonymous INSERT policy was exercised inside a transaction and rolled back; no test customer record was retained.
+- [x] Existing private `booking-photos` bucket and admin-only SELECT policy were verified.
+- [x] Supabase security/performance/health advisor query completed; one warning remains: leaked-password protection is disabled.
 
-Mark only observed tests complete; blocked tests are not passes.
+## Still required before launch
+- [ ] Final production build after the latest commit and route-count check.
+- [ ] Lint/type-check (no framework/type system configured).
+- [ ] Broken internal-link crawler and route existence audit.
+- [ ] Mobile and desktop visual inspection on actual devices.
+- [ ] Keyboard navigation, focus states and screen-reader review.
+- [ ] Full booking form validation and live Supabase insert with a controlled test record.
+- [ ] Photo upload test and signed URL access test from the admin dashboard.
+- [ ] Verify admin authentication and role-based access with real administrator accounts.
+- [ ] Booking reference, customer status lookup and rate-limiting tests; status lookup is not implemented/enabled.
+- [ ] Estimator acceptance cases: homeowner 3 washrooms + kitchen East Legon GHS 500 one-off; estate 8 units Weija GHS 1,050/month; commercial 5 washrooms Dansoman GHS 1,000/month; high-use school 7–10 Madina fortnightly GHS 2,100/month; estate partner 40 Spintex weekly GHS 5,100/month; salon 2 washrooms Kasoa GHS 450/month.
+- [ ] More than 50 km custom quotation; not-listed area requires zone confirmation.
+- [ ] Search synonym tests: WC/toilet, choke/blockage, tap/faucet, polytank/tank, cistern/flush tank, first fix/rough-in, second fix/finishing.
+- [ ] Structured data validation, canonical URL and share image checks.
+- [ ] Performance and low-data review.
+- [ ] Confirm no restricted or superseded offer language appears in generated public pages.
+
+Do not mark a test complete without an observed result. A blocked test is not a pass.
