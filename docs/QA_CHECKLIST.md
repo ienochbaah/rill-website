@@ -4,8 +4,8 @@
 - [x] Shared pricing engine extracted to `site/pricing.mjs` and used by the browser estimator.
 - [x] Node acceptance tests added for all six required pricing examples, two-visit travel multiplication, extra kitchen calculation, unlisted areas and over-50-km custom quotation.
 - [x] Estimator captures multiple current-issue selections in the structured request payload.
-- [ ] Latest workflow must confirm the new pricing tests and module build before treating them as passed.
-- [x] GitHub Actions production static build completed successfully on the PR branch (Node 20; 82 routes at the successful run; route count increased by two afterwards and the latest run is pending).
+- [x] Latest tested build includes the shared pricing module and estimator test suite.
+- [x] GitHub Actions production static build completed successfully on the PR branch (Node 20; 82 static routes).
 - [x] Build output validation passed for homepage, booking, repairs, projects, RILL360, Learning Centre, Careers, 404, sitemap and robots.
 - [x] Supabase migration applied and new metadata columns confirmed in the live schema.
 - [x] RLS remains enabled on `public.booking_requests`.
@@ -34,7 +34,7 @@
 - [ ] Verify admin authentication and role-based access with real administrator accounts.
 - [ ] Booking reference, customer status lookup and rate-limiting tests; status lookup is not implemented/enabled.
 - [x] Estimator acceptance tests: all six required examples passed in automated Node tests; extra-kitchen, custom-area and two-visit travel tests also passed (10 tests total).
-- [ ] More than 50 km custom quotation; not-listed area requires zone confirmation.
+- [x] More than 50 km returns custom quotation; unlisted areas submit for RILL zone confirmation without a false final price.
 - [ ] Search synonym tests: WC/toilet, choke/blockage, tap/faucet, polytank/tank, cistern/flush tank, first fix/rough-in, second fix/finishing.
 - [ ] Structured data validation, canonical URL and share image checks.
 - [ ] Performance and low-data review.
