@@ -24,7 +24,7 @@
 - Division detail pages now read availability from central configuration and prefill Electrical/Cooling interest in the booking form.
 
 ## Still required before launch
-- [ ] Final production build after the latest commit and route-count check.
+- [x] Production build on PR branch: 82 static routes generated successfully (25 Dec 2026).
 - [ ] Lint/type-check (no framework/type system configured).
 - [ ] Broken internal-link crawler and route existence audit.
 - [ ] Mobile and desktop visual inspection on actual devices.
@@ -33,7 +33,7 @@
 - [ ] Photo upload test and signed URL access test from the admin dashboard.
 - [ ] Verify admin authentication and role-based access with real administrator accounts.
 - [ ] Booking reference, customer status lookup and rate-limiting tests; status lookup is not implemented/enabled.
-- [ ] Estimator acceptance cases: homeowner 3 washrooms + kitchen East Legon GHS 500 one-off; estate 8 units Weija GHS 1,050/month; commercial 5 washrooms Dansoman GHS 1,000/month; high-use school 7–10 Madina fortnightly GHS 2,100/month; estate partner 40 Spintex weekly GHS 5,100/month; salon 2 washrooms Kasoa GHS 450/month.
+- [x] Estimator acceptance tests: all six required examples passed in automated Node tests; extra-kitchen, custom-area and two-visit travel tests also passed (10 tests total).
 - [ ] More than 50 km custom quotation; not-listed area requires zone confirmation.
 - [ ] Search synonym tests: WC/toilet, choke/blockage, tap/faucet, polytank/tank, cistern/flush tank, first fix/rough-in, second fix/finishing.
 - [ ] Structured data validation, canonical URL and share image checks.
