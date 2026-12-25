@@ -10,10 +10,9 @@ export function calculateEstimate(config, input) {
   if (!zone) return {status: input.area === "Over 50km" ? "custom" : "confirm_area", area: input.area};
   let base = 0, visits = 1, plan = "", detail = "", includedMinutes = 0;
   if (type === "homeowner") {
-    if (count < 1) return {status:"invalid", message:"Enter at least one washroom."};
+    if (count < 1 || kitchens < 1) return {status:"invalid", message:"Enter at least one washroom and one kitchen."};
     const p = config.pricing.plumbingCheck;
-    base = count <= 1 ? p.base[0] : count === 2 ? p.base[1] : p.base[2] + (count - 3) * p.extraWashroom;
-    base += Math.max(0, kitchens - 1) * p.extraKitchen;
+    base = p.base + Math.max(0, count - p.includesWashrooms) * p.extraWashroom + Math.max(0, kitchens - p.includesKitchens) * p.extraKitchen;
     if (input.annex) base += p.annex;
     if (input.cctv) base += p.cctvFrom;
     plan = "RILL Plumbing Check";
@@ -33,5 +32,5 @@ export function calculateEstimate(config, input) {
   } else return {status:"invalid", message:"Choose a customer type."};
   const travelAllowance = config.coverage.travelAllowancePerVisit * visits;
   const total = base + travelAllowance;
-  return {status:"estimate", customerType:type, count, kitchens, plan, basePrice:base, zone:zone.id, travelAllowance, visitsPerMonth:visits, includedMinutes, finalEstimate:total, frequency:detail, priceType:type==="homeowner"?"one-off":"monthly", display: "Travel allowance included."};
+  return {status:"estimate", customerType:type, count, kitchens, plan, basePrice:base, zone:zone.id, travelAllowance, visitsPerMonth:visits, includedMinutes, finalEstimate:total, frequency:detail, priceType:type==="homeowner"?"one-off":"monthly", display:"Travel allowance included."};
 }
