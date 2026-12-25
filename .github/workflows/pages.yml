@@ -30,9 +30,14 @@ jobs:
           test -f dist/rill360/index.html
           test -f dist/learning/index.html
           test -f dist/careers/index.html
+          test -f dist/admin/index.html
+          test -f dist/assets/rill-config.js
+          test -f dist/divisions/electrical/index.html
+          test -f dist/divisions/cooling/index.html
           test -f dist/404.html
           test -f dist/sitemap.xml
           test -f dist/robots.txt
+          grep -q 'application/ld+json' dist/index.html
       - uses: actions/configure-pages@v5
         if: github.event_name != 'pull_request'
       - uses: actions/upload-pages-artifact@v3
