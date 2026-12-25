@@ -31,7 +31,7 @@ export function calculateEstimate(config, input) {
       if (input.afterHours) base += a.afterHours;
     }
   } else return {status:"invalid", message:"Choose a customer type."};
-  const travelAllowance = zone.allowance * visits;
+  const travelAllowance = config.coverage.travelAllowancePerVisit * visits;
   const total = base + travelAllowance;
   return {status:"estimate", customerType:type, count, kitchens, plan, basePrice:base, zone:zone.id, travelAllowance, visitsPerMonth:visits, includedMinutes, finalEstimate:total, frequency:detail, priceType:type==="homeowner"?"one-off":"monthly", display: "Travel allowance included."};
 }
