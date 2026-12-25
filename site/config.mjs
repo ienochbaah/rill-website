@@ -2,11 +2,11 @@ export const config = {
   brand:{name:"RILL",slogan:"WHEN THINGS GO WRONG, GO RILL.",principle:"POWER UNDERNEATH. SIMPLICITY ON TOP.",blue:"#3E79B8",black:"#070B05"},
   contact:{phone:"+233531399010",displayPhone:"0531 399 010",whatsapp:"233531399010",email:null,base:"Kasoa"},
   supabase:{url:"https://zbkkntisrxoklswjxbbq.supabase.co",key:"sb_publishable_TpK_d8qZuokFk36r3kFOVA_YOUmwCoP"},
-  coverage:{radiusKm:50,zones:[
-    {id:1,allowance:0,areas:["Kasoa","Ofaakor","Akweley","Millennium City","Iron City","Tuba"]},
-    {id:2,allowance:50,areas:["Bawjiase","Kokrobite","Langma","Weija","Gbawe","Mallam","Anyaa","Ablekuma"]},
-    {id:3,allowance:100,areas:["Dansoman","Kaneshie","Circle","Osu","Labone","Cantonments","Airport","Dzorwulu","Achimota","Dome","Taifa","Amasaman","Pokuase"]},
-    {id:4,allowance:150,areas:["East Legon","Legon","Madina","Adenta","Spintex","Sakumono","Teshie","Nungua","Winneba"]}
+  coverage:{radiusKm:50,travelAllowancePerVisit:80,zones:[
+    {id:1,areas:["Kasoa","Ofaakor","Akweley","Millennium City","Iron City","Tuba"]},
+    {id:2,areas:["Bawjiase","Kokrobite","Langma","Weija","Gbawe","Mallam","Anyaa","Ablekuma"]},
+    {id:3,areas:["Dansoman","Kaneshie","Circle","Osu","Labone","Cantonments","Airport","Dzorwulu","Achimota","Dome","Taifa","Amasaman","Pokuase"]},
+    {id:4,areas:["East Legon","Legon","Madina","Adenta","Spintex","Sakumono","Teshie","Nungua"]}
   ],custom:["Tema","Nsawam"]},
   divisions:{plumbing:"accepting_enquiries",electrical:"in_development",cooling:"in_development"},
   pricing:{labourDiscount:10,currency:"GHS",plumbingCheck:{base:[250,300,350],extraWashroom:50,extraKitchen:50,annex:100,cctvFrom:250,deposit:100},
