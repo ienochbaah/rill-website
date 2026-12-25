@@ -14,6 +14,15 @@
 - [x] Existing private `booking-photos` bucket and admin-only SELECT policy were verified.
 - [x] Supabase security/performance/health advisor query completed; one warning remains: leaked-password protection is disabled.
 
+## Additional implementation in this branch
+- Shared estimator calculation is in `site/pricing.mjs`; browser estimator imports the same module.
+- Acceptance tests cover all six supplied examples, two scheduled visits per month, additional kitchen pricing, unlisted areas and over-50-km custom quotation.
+- Booking form now captures project stage, property counts, fixtures, desired start, access and decision-maker details.
+- RILL360 estimator includes selectable issue categories and stores all selected values in the request payload.
+- Added structured partner, feedback, complaint, Ask a Plumber, talent-pool and apprenticeship forms using the existing Supabase intake table.
+- Added a project point counter, fixture checklist and downloadable calendar reminder.
+- Division detail pages now read availability from central configuration and prefill Electrical/Cooling interest in the booking form.
+
 ## Still required before launch
 - [ ] Final production build after the latest commit and route-count check.
 - [ ] Lint/type-check (no framework/type system configured).
