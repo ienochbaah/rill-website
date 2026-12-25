@@ -33,6 +33,8 @@ jobs:
           test -f dist/careers/index.html
           test -f dist/admin/index.html
           test -f dist/assets/rill-config.js
+          test -f dist/assets/pricing.mjs
+          grep -q 'type="module"' dist/rill360/estimator/index.html
           test -f dist/divisions/electrical/index.html
           test -f dist/divisions/cooling/index.html
           test -f dist/404.html
