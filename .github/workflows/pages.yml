@@ -25,6 +25,7 @@ jobs:
       - name: Validate generated routes
         run: |
           test -f dist/index.html
+          test -f dist/admin/index.html
           test -f dist/book/index.html
           test -f dist/plumbing/index.html
           test -f dist/projects/index.html
