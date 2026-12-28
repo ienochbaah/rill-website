@@ -29,7 +29,7 @@ Published site: https://ienochbaah.github.io/rill-website/
 - The database request_type constraint includes the canonical values used by the revised form mapping.
 - Supabase security/performance/health checks report one warning: leaked-password protection is disabled.
 - The notification Edge Function is ACTIVE at version 2 with verify_jwt=false, matching the existing public invocation design; the function checks administrator membership for status-update actions.
-- GitHub Actions run 52354809284 passed npm test (12/12), npm run build, route validation, Pages artifact upload and Pages deployment.
+- GitHub Actions run 52355117895 passed npm test (25/25), npm run build, route validation, Pages artifact upload and Pages deployment. The deployed commit is e909d4f18ae6cd8de447ac7d44f2173375979e1b; GitHub reported the Pages environment URL as https://ienochbaah.github.io/rill-website/.
 
 ## Still blocking a full launch sign-off
 
@@ -47,3 +47,6 @@ Published site: https://ienochbaah.github.io/rill-website/
 ## Readiness
 
 The website's code build and GitHub Pages deployment are passing. The website is not yet approved for a full public operational launch because the live intake-to-admin workflow, email delivery, anti-abuse protections, genuine photo evidence, and several trust/SEO items remain unverified or incomplete.
+
+
+A direct browser/HTTP visual check could not be completed from this inspection environment. The GitHub Pages deployment action itself reported success and the expected environment URL, but final visual confirmation should still be done in a normal browser on desktop and mobile.
