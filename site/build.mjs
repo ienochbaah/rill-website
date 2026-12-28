@@ -52,6 +52,7 @@ for(const [path,page] of Object.entries(pages)){const file=path==='/'?'index.htm
 put('404.html',shell('Page not found','The page could not be found.','<section class="not-found"><p class="eyebrow">404 / NOT FOUND</p><h1>This page<br><em>isn’t here.</em></h1><p>Let’s get you back to the property.</p>'+a('/','Back to RILL','button-dark')+'</section>','/404.html'));
 put('assets/rill-config.js','window.RILL_CONFIG='+JSON.stringify(config)+';');
 copyFileSync(join(root,'site.css'),join(out,'assets/site.css'));copyFileSync(join(root,'app.js'),join(out,'assets/app.js'));copyFileSync(join(root,'pricing.mjs'),join(out,'assets/pricing.mjs'));copyFileSync(join(root,'intake.mjs'),join(out,'assets/intake.mjs'));copyFileSync(join(root,'..','public','assets','rill-logo.png'),join(out,'assets/rill-logo.png'));
+mkdirSync(join(out,'admin'),{recursive:true});copyFileSync(join(root,'..','admin','index.html'),join(out,'admin','index.html'));
 const urls=Object.keys(pages).map(p=>'<url><loc>https://ienochbaah.github.io/rill-website'+(p==='/'?'':p)+'</loc></url>').join('');
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls+'</urlset>');put('robots.txt','User-agent: *\nAllow: /\nSitemap: https://ienochbaah.github.io/rill-website/sitemap.xml\n');
 console.log('Built '+Object.keys(pages).length+' pages into dist');
