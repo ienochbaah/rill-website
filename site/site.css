@@ -130,3 +130,10 @@ footer .contact-options{left:0;right:auto}
 
 /* Launch audit: non-photographic technical hero and founder mark; no fabricated portfolio images. */
 .rill-hero-technical{width:100%;height:100%;min-height:390px;background:linear-gradient(135deg,#111a24,#1e3448 58%,#080b10);border:1px solid #40566b;display:flex;flex-direction:column;justify-content:space-between;padding:30px;position:relative;overflow:hidden}.rill-hero-technical:before,.rill-hero-technical:after{content:'';position:absolute;border:1px solid #8ab7df45;transform:rotate(-28deg);width:130%;height:90px;left:-10%;top:35%}.rill-hero-technical:after{top:58%;left:-25%;border-color:#4385c555}.rill-hero-technical span,.rill-hero-technical small{position:relative;z-index:1;color:#b7cce0;font-size:11px;letter-spacing:.18em}.rill-hero-technical b{position:relative;z-index:1;font:800 clamp(28px,4vw,48px)/1.15 Archivo,Inter,sans-serif;letter-spacing:.06em;color:#fff}.founder-mark{background:#080b10;color:#fff;display:grid;place-items:center;aspect-ratio:3/4;font:900 52px Arial,sans-serif;letter-spacing:-5px;border-left:7px solid #4385c5}
+
+/* Accessibility polish from the independent site audit. */
+.eyebrow{color:#285b8b}
+.rill-hero-copy .eyebrow{color:#91bce5}
+.head nav summary{min-height:44px;display:flex;align-items:center;padding:0 4px}
+.mega a{min-height:44px;display:flex;align-items:center;padding:10px}
+@media(max-width:720px){.head nav summary{min-height:48px;padding:8px 4px}.mega a{min-height:48px;padding:12px}.head nav details{padding:0}}
