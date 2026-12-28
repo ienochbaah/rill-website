@@ -17,9 +17,9 @@ Deno.serve(async (req: Request) => {
   const fromEmail = Deno.env.get("RILL_FROM_EMAIL");
   if (!supabaseUrl || !serviceKey) return reply({ error: "Server database configuration is missing" }, 503);
 
-  let body: { action?: string; booking_id?: string };
+  let body: { action?: string; booking_id?: string; booking_reference?: string };
   try { body = await req.json(); } catch { return reply({ error: "Invalid JSON" }, 400); }
-  if (!body.booking_id || !/^[0-9a-f-]{36}$/i.test(body.booking_id)) return reply({ error: "A valid booking ID is required" }, 400);
+  if (body.booking_id && !/^[0-9a-f-]{36}$/i.test(body.booking_id)) return reply({ error: "A valid booking ID is required" }, 400);\n  if (!body.booking_id && !(body.action === "new_booking" && typeof body.booking_reference === "string" && /^RILL-\\d{8}-[A-F0-9]{12}$/.test(body.booking_reference))) return reply({ error: "A valid booking reference is required" }, 400);
 
   const admin = createClient(supabaseUrl, serviceKey);
   if (body.action === "status_update") {
@@ -31,11 +31,11 @@ Deno.serve(async (req: Request) => {
     if (!membership) return reply({ error: "Not an approved RILL administrator" }, 403);
   } else if (body.action !== "new_booking") return reply({ error: "Unsupported notification action" }, 400);
 
-  const { data: booking, error } = await admin.from("booking_requests").select("*").eq("id", body.booking_id).single();
+  const lookup = admin.from("booking_requests").select("*");\n  const { data: booking, error } = (body.booking_id ? lookup.eq("id", body.booking_id) : lookup.eq("booking_reference", body.booking_reference)).single();
   if (error || !booking) return reply({ error: "Booking not found" }, 404);
   if (body.action === "new_booking" && booking.status !== "new") return reply({ error: "Only new requests can trigger customer notifications" }, 409);
 
-  const reference = "RILL-" + new Date(booking.created_at).toISOString().slice(0,10).replace(/-/g,"") + "-" + booking.id.replace(/-/g,"").slice(-6).toUpperCase();
+  const reference = booking.booking_reference || ("RILL-" + new Date(booking.created_at).toISOString().slice(0,10).replace(/-/g,"") + "-" + booking.id.replace(/-/g,"").slice(-6).toUpperCase());
   if (!resendKey || !adminEmail || !fromEmail) return reply({ error: "Booking saved. Email provider or verified sender is not configured.", reference, email_configured: false }, 503);
 
   const services = Array.isArray(booking.selected_services)
