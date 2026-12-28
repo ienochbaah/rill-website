@@ -26,27 +26,28 @@ jobs:
         run: |
           test -f dist/index.html
           test -f dist/book/index.html
-          test -f dist/repairs/index.html
+          test -f dist/plumbing/index.html
           test -f dist/projects/index.html
           test -f dist/rill360/index.html
-          test -f dist/learning/index.html
-          test -f dist/careers/index.html
-          test -f dist/careers/apprenticeships/index.html
-          test -f dist/careers/talent-pool/index.html
-          test -f dist/learning/tools/index.html
-          test -f dist/partners/index.html
-          test -f dist/feedback/index.html
-          test -f dist/complaints/index.html
-          test -f dist/admin/index.html
-          test -f dist/assets/rill-config.js
-          test -f dist/assets/pricing.mjs
-          grep -q 'type="module"' dist/rill360/estimator/index.html
+          test -f dist/home-plumbing-check/index.html
+          test -f dist/areas/index.html
+          test -f dist/about/index.html
           test -f dist/divisions/electrical/index.html
           test -f dist/divisions/cooling/index.html
+          test -f dist/learning/index.html
+          test -f dist/careers/index.html
+          test -f dist/contact/index.html
+          test -f dist/privacy/index.html
+          test -f dist/assets/rill-config.js
+          test -f dist/assets/site.css
+          test -f dist/assets/app.js
+          test -f dist/assets/rill-logo.png
           test -f dist/404.html
           test -f dist/sitemap.xml
           test -f dist/robots.txt
-          grep -q 'application/ld+json' dist/index.html
+          grep -q 'Making' dist/index.html
+          grep -q 'Book RILL' dist/index.html
+          grep -q 'RILL360' dist/rill360/index.html
       - uses: actions/configure-pages@v5
         if: github.event_name != 'pull_request'
       - uses: actions/upload-pages-artifact@v3
