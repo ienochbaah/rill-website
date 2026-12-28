@@ -53,12 +53,12 @@ Do not mark a test complete without an observed result. A blocked test is not a 
 - [x] Removed the unverified founder portrait sprite from the About page.
 - [x] Removed CSS Google Fonts @import; added font preconnect and a stylesheet link with display=swap.
 - [x] Replaced repeated service-area optgroup labels with named zones.
-- [x] Normalised booking, feedback, complaint and career request types to values permitted by the live database constraint.
+- [x] Normalised booking, feedback, complaint and career request types to values permitted by the live database constraint; added unit tests for all mapped request types.
 - [x] Added Electrical and Cooling interest forms that submit Waitlist requests with the division recorded; they remain unavailable for booking.
 - [x] Wired customer form submissions to call the RILL booking notification Edge Function by high-entropy booking reference; deployed function version 2.
 - [x] Improved base eyebrow-text contrast and mobile navigation tap-target sizes.
 - [x] Aligned About RILL and admin footer language with “Making Properties Work.”
-- [x] Latest GitHub Actions run passed pricing tests, static build, route validation, artifact upload and GitHub Pages deployment (run 52354809284).
+- [x] Latest GitHub Actions run passed all 25 automated tests, static build, route validation, artifact upload and GitHub Pages deployment (run 52355117895; deployed commit e909d4f18ae6cd8de447ac7d44f2173375979e1b).
 - [ ] Live end-to-end booking insert and photo upload test using a controlled test record.
 - [ ] Verify Resend secrets, admin alert delivery and customer acknowledgement delivery with a real controlled test.
 - [ ] Verify administrator sign-in, request status updates and signed photo access with the intended administrator account.
