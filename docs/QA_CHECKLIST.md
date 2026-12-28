@@ -41,3 +41,35 @@
 - [ ] Confirm no restricted or superseded offer language appears in generated public pages.
 
 Do not mark a test complete without an observed result. A blocked test is not a pass.
+
+
+## Manus independent website audit remediation — 28 Dec 2026
+- [x] Generated page-specific meta descriptions for every static route rather than reusing seven repeated descriptions.
+- [x] Added noindex,follow to thank-you, search, sitemap and 404 pages; excluded these utility pages from sitemap and site search.
+- [x] Added sitemap lastmod values.
+- [x] Added homepage Plumber structured data and FAQPage structured data; added Open Graph type and Twitter large-image metadata.
+- [x] Replaced the outdated social-sharing slogan with “Making Properties Work.”
+- [x] Removed the low-resolution sprite from the visible homepage hero and selected-work gallery; replaced it with a non-photographic technical visual until genuine approved project photos are available.
+- [x] Removed the unverified founder portrait sprite from the About page.
+- [x] Removed CSS Google Fonts @import; added font preconnect and a stylesheet link with display=swap.
+- [x] Replaced repeated service-area optgroup labels with named zones.
+- [x] Normalised booking, feedback, complaint and career request types to values permitted by the live database constraint.
+- [x] Added Electrical and Cooling interest forms that submit Waitlist requests with the division recorded; they remain unavailable for booking.
+- [x] Wired customer form submissions to call the RILL booking notification Edge Function by high-entropy booking reference; deployed function version 2.
+- [x] Improved base eyebrow-text contrast and mobile navigation tap-target sizes.
+- [x] Aligned About RILL and admin footer language with “Making Properties Work.”
+- [x] Latest GitHub Actions run passed pricing tests, static build, route validation, artifact upload and GitHub Pages deployment (run 52354809284).
+- [ ] Live end-to-end booking insert and photo upload test using a controlled test record.
+- [ ] Verify Resend secrets, admin alert delivery and customer acknowledgement delivery with a real controlled test.
+- [ ] Verify administrator sign-in, request status updates and signed photo access with the intended administrator account.
+- [ ] Add server-side rate limiting and CAPTCHA/Turnstile protection.
+- [ ] Enable Supabase leaked-password protection (current security advisor warning).
+- [ ] Add favicon.ico and a 180px apple-touch-icon PNG.
+- [ ] Replace SVG social-sharing graphic with a 1200×630 PNG/JPG for broad WhatsApp/social compatibility.
+- [ ] Supply and publish genuine, approved high-resolution project/team photographs; no fabricated portfolio imagery is used.
+- [ ] Expand priority service pages and selected Learning Centre guides with original, service-specific content and FAQs.
+- [ ] Add service-specific structured data and complete local business details only when verified address/opening-hours information is available.
+- [ ] Connect a custom domain and update canonical, sitemap and structured-data URLs after the domain is owned and configured.
+- [ ] Add privacy-respecting analytics and conversion event tracking after privacy notice review.
+- [ ] Add response security headers (CSP, Referrer-Policy, frame protections, Permissions-Policy) via a hosting layer that supports response headers; GitHub Pages alone does not provide custom response-header configuration.
+- [ ] Run Lighthouse/PageSpeed on a real mobile profile, plus full keyboard, screen-reader, link and visual QA on actual devices.
